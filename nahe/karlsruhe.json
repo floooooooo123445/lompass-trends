@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-11-28",
+  "stand": "2026-11-29",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,326 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Achtung Zugdurchfahrt!",
-      "ort": "Pfinzgaumuseum Karlsburg Durlach, Karlsruhe",
-      "beginn": "2026-11-28",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/achtung_zugdurchfahrt",
-      "bild": null
-    },
-    {
-      "titel": "TIERisch gut 2026",
-      "ort": "Messe Karlsruhe",
-      "beginn": "2026-11-28",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/messen_und_kongresse/tierisch_gut2026n",
-      "bild": null
-    },
-    {
-      "titel": "TIERisch gut 2026",
-      "ort": "Messe Karlsruhe, Messe gesamt",
-      "beginn": "2026-11-28T09:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/messen_und_kongresse/tierisch_gut2026n-1",
-      "bild": null
-    },
-    {
-      "titel": "Hidden on Tape",
-      "ort": "Zentrum für Kunst und Medien (ZKM), Karlsruhe",
-      "beginn": "2026-11-28T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/hidden_on_tape",
-      "bild": null
-    },
-    {
-      "titel": "Kunstausstellung mit Hubert Obermanns ~ „Lichtfelder“",
-      "ort": "Karlsruhe",
-      "beginn": "2026-11-28T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kunstausstellung_mit_hubert_obermanns_lichtfelder",
-      "bild": null
-    },
-    {
-      "titel": "NEU: Fritz Fliege fliegt ins Weltall",
-      "ort": "Karlsruhe",
-      "beginn": "2026-11-28T13:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/neu_fritz_fliege_fliegt_ins_weltall-13",
-      "bild": null
-    },
-    {
-      "titel": "Das neue Staatstheater – Baustellenführung durch Modul 1",
-      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
-      "beginn": "2026-11-28T13:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_neue_staatstheater_baustellenfuhrung_durch_modul1n-15",
-      "bild": null
-    },
-    {
-      "titel": "Let’s Talk About Video",
-      "ort": "Zentrum für Kunst und Medien (ZKM) | Medientheater, Karlsruhe",
-      "beginn": "2026-11-28T14:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/lets_talk_about_video",
-      "bild": null
-    },
-    {
-      "titel": "Internationaler Spielenachmittag - gemeinsam statt allein",
-      "ort": "vhs Karlsruhe, Kaiserallee 12e, Hofgebäude",
-      "beginn": "2026-11-28T14:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/internationaler_spielenachmittag_gemeinsam_statt_allein",
-      "bild": null
-    },
-    {
-      "titel": "The Knit and Lit",
-      "ort": "Stadtbibliothek Karlsruhe, Amerikanische Bibliothek",
-      "beginn": "2026-11-28T14:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/the_knit_and_lit-5",
-      "bild": null
-    },
-    {
-      "titel": "Ein Sternbild für Flappi",
-      "ort": "Karlsruhe",
-      "beginn": "2026-11-28T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/ein_sternbild_fur_flappi-95",
-      "bild": null
-    },
-    {
-      "titel": "Sprachcafé & Spielenachmittag auf Deutsch - gemeinsam statt allein",
-      "ort": "vhs Karlsruhe, Kaiserallee 12e, Hofgebäude",
-      "beginn": "2026-11-28T15:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/sprachcafe_spielenachmittag_auf_deutsch-2",
-      "bild": null
-    },
-    {
-      "titel": "Comics & Conversation: Klimaangst – Zeichnen zwischen Krise und Aufbruch.",
-      "ort": "Karlsruhe",
-      "beginn": "2026-11-28T15:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/comics_conversation_klimaangst_zeichnen",
-      "bild": null
-    },
-    {
-      "titel": "Adventskalender",
-      "ort": "Heimatfreunde Grötzingen e.V., Karlsruhe",
-      "beginn": "2026-11-28T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/adventskalender",
-      "bild": null
-    },
-    {
-      "titel": "Europa klingt zusammen",
-      "ort": "Karlsruhe",
-      "beginn": "2026-11-28T16:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/europa_klingt_zusammen",
-      "bild": null
-    },
-    {
-      "titel": "Aurora - Wunder des Nordlichts",
-      "ort": "Karlsruhe",
-      "beginn": "2026-11-28T17:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aurora_wunder_des_nordlichts-131",
-      "bild": null
-    },
-    {
-      "titel": "Grötzingen glüht!",
-      "ort": "Rathausplatz Grötzingen, Karlsruhe",
-      "beginn": "2026-11-28T17:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/grotzingen_gluht",
-      "bild": null
-    },
-    {
-      "titel": "Ey, Alter! (Wiederaufnahme)",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-11-28T17:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/ey_alter_wiederaufnahme",
-      "bild": null
-    },
-    {
-      "titel": "Pride Night – Gala der Vielfalt für ZeSIA",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-11-28T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/pride_night_gala_der_vielfalt_fur_zesia",
-      "bild": null
-    },
-    {
-      "titel": "Zeitreise - Vom Urknall zum Menschen",
-      "ort": "Karlsruhe",
-      "beginn": "2026-11-28T19:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/zeitreise_vom_urknall_zum_menschen-101",
-      "bild": null
-    },
-    {
-      "titel": "Rigoletto (Nur noch wenige Male)",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-11-28T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/rigoletto_nur_noch_wenige_male-1",
-      "bild": null
-    },
-    {
-      "titel": "Advent in Europa",
-      "ort": "Kath. Pfarrkirche St. Cyriakus, Bulach, Karlsruhe",
-      "beginn": "2026-11-28T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/advent_in_europa",
-      "bild": null
-    },
-    {
-      "titel": "New Bands Festival – Finale",
-      "ort": "Substage Karlsruhe e.V.",
-      "beginn": "2026-11-28T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/new_bands_festival_finale",
-      "bild": null
-    },
-    {
-      "titel": "Disco Queen - Im Fieber der 70er",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-11-28T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-71",
-      "bild": null
-    },
-    {
-      "titel": "Raum-Musik für Saxophone",
-      "ort": "Badischer Kunstverein, Karlsruhe",
-      "beginn": "2026-11-28T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/raum_musik_fur_saxophone",
-      "bild": null
-    },
-    {
-      "titel": "The Cat's Back",
-      "ort": "Kulturhaus MIKADO, Karlsruhe",
-      "beginn": "2026-11-28T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/the_cats_back",
-      "bild": null
-    },
-    {
-      "titel": "Kammerorchester des KIT: Wagner - Schönberg - Hofmann",
-      "ort": "Gerthsen-Hörsaal, Engesserstr. 9, KIT Karlsruhe, Campus Süd",
-      "beginn": "2026-11-28T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/kammerorchester_des_kit_wagner_schonberg_hofmann",
-      "bild": null
-    },
-    {
-      "titel": "Lucyna Zwolinska, Luiza Braz Batista & Paul Hess (INT) „DEKAdance“",
-      "ort": "Kulturzentrum Tempel / Scenario Halle, Karlsruhe",
-      "beginn": "2026-11-28T20:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/lucyna_zwolinska_luiza_braz_batista",
-      "bild": null
-    },
-    {
-      "titel": "CAVEWOMAN",
-      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
-      "beginn": "2026-11-28T20:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/cavewoman",
-      "bild": null
-    },
-    {
-      "titel": "GREGOR MEYLE & BAND",
-      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
-      "beginn": "2026-11-28T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/gregor_meyle_band",
-      "bild": null
-    },
-    {
-      "titel": "El Flecha Negra | Support: La Nefera",
-      "ort": "Jubez, Jugend- und Begegnungszentrum, Karlsruhe",
-      "beginn": "2026-11-28T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/el_flecha_negra_support_la_nefera",
-      "bild": null
-    },
-    {
-      "titel": "In annere Umschdänd",
-      "ort": "Badisch Bühn Mundarttheater, Karlsruhe",
-      "beginn": "2026-11-28T20:15",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/in_annere_umschdand-51",
-      "bild": null
-    },
-    {
-      "titel": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz”",
-      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
-      "beginn": "2026-11-28T20:15",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles_ohne_netz-1",
-      "bild": null
-    },
-    {
-      "titel": "Pink Floyd - The DARK SIDE of the MOON",
-      "ort": "Karlsruhe",
-      "beginn": "2026-11-28T21:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/pink_floyd_the_dark_side_of_the_moon-59",
-      "bild": null
-    },
-    {
-      "titel": "Pride Night - Die Party",
-      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
-      "beginn": "2026-11-28T21:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/pride_night_die_party",
-      "bild": null
-    },
-    {
-      "titel": "Schlossgarten-Gelächter Karlsruhe",
-      "ort": "Platz der Grundrechte, Karlsruhe",
-      "beginn": "2026-11-29T11:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/schlossgarten_gelachter_karlsruhe-8",
-      "bild": null
-    },
-    {
-      "titel": "Figurentheater: Der kleine König feiert Weihnachten",
-      "ort": "Bürgerzentrum Südwerk Karlsruhe",
-      "beginn": "2026-11-29T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/figurentheater_der_kleine_konig_feiert_weihnachten",
-      "bild": null
-    },
-    {
-      "titel": "2. Kammerkonzert",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-11-29T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/2_kammerkonzert",
-      "bild": null
-    },
-    {
-      "titel": "Botanische Führung: \"Starke Frauen in der Biologie",
-      "ort": "KIT Botanischer Garten, Karlsruhe",
-      "beginn": "2026-11-29T11:15",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/botanische_fuhrung_starke_frauen_in_der_biologie",
-      "bild": null
-    },
-    {
-      "titel": "Stups, die kleine Sternschnuppe",
-      "ort": "Karlsruhe",
-      "beginn": "2026-11-29T11:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/stups_die_kleine_sternschnuppe-63",
-      "bild": null
-    },
     {
       "titel": "Die Weihnachtsgeschichte",
       "ort": "Karlsruhe",
@@ -375,14 +55,6 @@
       "beginn": "2026-11-29T14:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/wolfgang_rempfer-4",
-      "bild": null
-    },
-    {
-      "titel": "Der Stern von Bethlehem",
-      "ort": "Karlsruhe",
-      "beginn": "2026-11-29T15:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-10",
       "bild": null
     },
     {
@@ -2999,6 +2671,254 @@
       "beginn": "2026-12-12T11:30",
       "kategorie": "konzert",
       "quelle": "https://kalender.karlsruhe.de/db/termine/musik/christmas_jazz",
+      "bild": null
+    },
+    {
+      "titel": "Stups, die kleine Sternschnuppe",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-12T13:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/stups_die_kleine_sternschnuppe-65",
+      "bild": null
+    },
+    {
+      "titel": "Das neue Staatstheater – Baustellenführung durch Modul 1",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2026-12-12T13:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_neue_staatstheater_baustellenfuhrung_durch_modul1n-6",
+      "bild": null
+    },
+    {
+      "titel": "Blick hinter die Kulissen – Theaterführung",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2026-12-12T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/blick_hinter_die_kulissen_theaterfuhrung-1",
+      "bild": null
+    },
+    {
+      "titel": "Weihnachtskonzerte",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-12T15:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtskonzerte",
+      "bild": null
+    },
+    {
+      "titel": "Sprachcafé & Spielenachmittag auf Deutsch - gemeinsam statt allein",
+      "ort": "vhs Karlsruhe, Kaiserallee 12e, Hofgebäude",
+      "beginn": "2026-12-12T15:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/sprachcafe_spielenachmittag_auf_deutsch-1",
+      "bild": null
+    },
+    {
+      "titel": "Incontro di famiglie",
+      "ort": "Centro = Schul- und Kulturzentrum der Deutsch-Italienischen Gesellschaft e.V. Karlsruhe",
+      "beginn": "2026-12-12T15:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/incontro_di_famiglie-17",
+      "bild": null
+    },
+    {
+      "titel": "Johann Sebastian Bach: Weihnachtsoratorium für Kinder",
+      "ort": "Ev. Stadtkirche Karlsruhe",
+      "beginn": "2026-12-12T16:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/johann_sebastian_bach_weihnachtsoratorium_fur_kinder",
+      "bild": null
+    },
+    {
+      "titel": "Der satanarchäolügenialkohöllische Wunschpunsch",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2026-12-12T16:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-13",
+      "bild": null
+    },
+    {
+      "titel": "Adventskonzert",
+      "ort": "Festsaal der Karlsburg Durlach, Karlsruhe",
+      "beginn": "2026-12-12T17:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/adventskonzert-2",
+      "bild": null
+    },
+    {
+      "titel": "Der Stern von Bethlehem",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-12T17:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-13",
+      "bild": null
+    },
+    {
+      "titel": "Weihnachtskonzerte",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-12T18:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtskonzerte-1",
+      "bild": null
+    },
+    {
+      "titel": "Moskitos (Nur noch wenige Male)",
+      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
+      "beginn": "2026-12-12T18:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/moskitos_nur_noch_wenige_male-1",
+      "bild": null
+    },
+    {
+      "titel": "Aurora - Wunder des Nordlichts",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-12T19:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aurora_wunder_des_nordlichts-133",
+      "bild": null
+    },
+    {
+      "titel": "Weihnachts Gospelkonzert",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-12T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachts_gospelkonzert-1",
+      "bild": null
+    },
+    {
+      "titel": "Weihnachtskonzert & Weihnachtsfeier Musikverein Knielingen",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-12T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtskonzert_weihnachtsfeier_musikverein",
+      "bild": null
+    },
+    {
+      "titel": "Hänsel und Gretel (Wiederaufnahme)",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-12T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/hansel_und_gretel_wiederaufnahme",
+      "bild": null
+    },
+    {
+      "titel": "Disco Queen - Im Fieber der 70er",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2026-12-12T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-75",
+      "bild": null
+    },
+    {
+      "titel": "ECHT? ORGEL! – Konzert VII",
+      "ort": "Christuskirche Karlsruhe",
+      "beginn": "2026-12-12T19:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/echt_orgel_konzert_vii",
+      "bild": null
+    },
+    {
+      "titel": "pajazzo goes funk!",
+      "ort": "Kulturzentrum Tempel / Scenario Halle, Karlsruhe",
+      "beginn": "2026-12-12T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/pajazzo_goes_funk",
+      "bild": null
+    },
+    {
+      "titel": "Quiz: Der Wahrhaft Schwache Quizabend im NUN",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-12T20:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/quiz_der_wahrhaft_schwache_quizabend_im_nun-2",
+      "bild": null
+    },
+    {
+      "titel": "pajazzo",
+      "ort": "Kulturzentrum Tempel / Scenario Halle, Karlsruhe",
+      "beginn": "2026-12-12T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/pajazzo",
+      "bild": null
+    },
+    {
+      "titel": "Karlsunruhe special: DIF - Deutsch-italienische Freundschaft",
+      "ort": "Minestrone (ex Substage Café), Karlsruhe",
+      "beginn": "2026-12-12T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/karlsunruhe_special_dif_deutsch_italienische",
+      "bild": null
+    },
+    {
+      "titel": "E vornehme Bagasch",
+      "ort": "Badisch Bühn Mundarttheater, Karlsruhe",
+      "beginn": "2026-12-12T20:15",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/e_vornehme_bagasch-24",
+      "bild": null
+    },
+    {
+      "titel": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz”",
+      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
+      "beginn": "2026-12-12T20:15",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles_ohne_netz-4",
+      "bild": null
+    },
+    {
+      "titel": "Pink Floyd - The DARK SIDE of the MOON",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-12T21:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/pink_floyd_the_dark_side_of_the_moon-61",
+      "bild": null
+    },
+    {
+      "titel": "SMOKE BLOW",
+      "ort": "Substage Karlsruhe e.V.",
+      "beginn": "2026-12-12T21:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/smoke_blow",
+      "bild": null
+    },
+    {
+      "titel": "Karlsruhe Konzerte 3. Konzert",
+      "ort": "Konzerthaus / Kongresszentrum Karlsruhe",
+      "beginn": "2026-12-13",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/karlsruhe_konzerte_3_konzert",
+      "bild": null
+    },
+    {
+      "titel": "Alexander Stevens & Jacqueline Belle 2026",
+      "ort": "Kongresszentrum Karlsruhe",
+      "beginn": "2026-12-13",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/messen_und_kongresse/alexander_stevens_jacqueline_belle2026n",
+      "bild": null
+    },
+    {
+      "titel": "3. Sinfoniekonzert",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-13T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/3_sinfoniekonzert",
+      "bild": null
+    },
+    {
+      "titel": "Botanische Führung: \"Faszination Evolution\"",
+      "ort": "KIT Botanischer Garten, Karlsruhe",
+      "beginn": "2026-12-13T11:15",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/botanische_fuhrung_faszination_evolution",
+      "bild": null
+    },
+    {
+      "titel": "Die Weihnachtsgeschichte",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-13T11:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/die_weihnachtsgeschichte-15",
       "bild": null
     }
   ]
