@@ -1,6 +1,6 @@
 {
   "stadt": "ulm",
-  "stand": "2026-12-01",
+  "stand": "2026-12-03",
   "quellen": [
     {
       "herausgeber": "Stadt Ulm, Digitale Agenda",
@@ -10,41 +10,9 @@
   ],
   "termine": [
     {
-      "titel": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
-      "ort": "Münsterplatz, Ulm",
-      "beginn": "2026-12-01T09:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
-      "bild": null
-    },
-    {
-      "titel": "2. Philharmonisches Konzert 2026",
-      "ort": "Congress Centrum Ulm (CCU)",
-      "beginn": "2026-12-01T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54078/",
-      "bild": null
-    },
-    {
-      "titel": "Ulmer Wochenmarkt | Münsterplatz",
-      "ort": "Münsterplatz Ulm",
-      "beginn": "2026-12-02T07:00",
-      "kategorie": "markt",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/41922/",
-      "bild": null
-    },
-    {
-      "titel": "Neu-Ulmer Wochenmarkt",
-      "ort": "Petrusplatz, Neu-Ulm",
-      "beginn": "2026-12-02T07:00",
-      "kategorie": "markt",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/1050/",
-      "bild": null
-    },
-    {
       "titel": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
       "ort": "Radio freeFM, Ulm",
-      "beginn": "2026-12-02T07:00",
+      "beginn": "2026-12-03T07:00",
       "kategorie": "sonstiges",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53213/",
       "bild": null
@@ -52,289 +20,17 @@
     {
       "titel": "Winterfreude pur beim Eisstockschießen",
       "ort": "Seeberger Genusswelt GmbH, Ulm",
-      "beginn": "2026-12-02T08:00",
+      "beginn": "2026-12-03T08:00",
       "kategorie": "sonstiges",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53840/",
       "bild": null
     },
     {
-      "titel": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
-      "ort": "Stadthaus Ulm",
-      "beginn": "2026-12-02T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52996/",
-      "bild": null
-    },
-    {
-      "titel": "Ulmer Weihnachtsmarkt vom 19.11.26 bis 22.12.26",
-      "ort": "Münsterplatz Ulm",
-      "beginn": "2026-12-02T10:00",
-      "kategorie": "markt",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53157/",
-      "bild": null
-    },
-    {
-      "titel": "40 Jahre Bananensprayer",
-      "ort": "Galerie am Saumarkt, Ulm",
-      "beginn": "2026-12-02T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53776/",
-      "bild": null
-    },
-    {
-      "titel": "GRÜN kann ab und zu auch sehr skurril sein",
-      "ort": "MSZU - Müller Schießzentrum Ulm",
-      "beginn": "2026-12-02T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54072/",
-      "bild": null
-    },
-    {
-      "titel": "Musikalisch durch die Jahreszeiten",
-      "ort": "Naturmuseum Ulm",
-      "beginn": "2026-12-02T10:00",
+      "titel": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
+      "ort": "Münsterplatz, Ulm",
+      "beginn": "2026-12-03T09:00",
       "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54148/",
-      "bild": null
-    },
-    {
-      "titel": "Ausstellung \"Hochschule für Gestaltung Ulm. Von der Stunde Null bis 1968\"",
-      "ort": "HfG-Archiv Ulm",
-      "beginn": "2026-12-02T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/48141/",
-      "bild": null
-    },
-    {
-      "titel": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
-      "ort": "HfG-Archiv Ulm",
-      "beginn": "2026-12-02T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53777/",
-      "bild": null
-    },
-    {
-      "titel": "Die Einsteins - Museum einer Ulmer Familie",
-      "ort": "Museum „Die Einsteins“, Ulm",
-      "beginn": "2026-12-02T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51014/",
-      "bild": null
-    },
-    {
-      "titel": "Stadtgeschichtliche Dauerausstellung",
-      "ort": "Haus der Stadtgeschichte / Stadtarchiv Ulm",
-      "beginn": "2026-12-02T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47192/",
-      "bild": null
-    },
-    {
-      "titel": "Mittelalterlicher Weihnachtsmarkt in Neu-Ulm 2026",
-      "ort": "Rathausplatz Neu-Ulm",
-      "beginn": "2026-12-02T11:30",
-      "kategorie": "markt",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50754/",
-      "bild": null
-    },
-    {
-      "titel": "Mittagtisch \"Gute Stube\" im Cafe Lebenswert",
-      "ort": "Cafe Lebenswert, Neu-Ulm",
-      "beginn": "2026-12-02T12:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51285/",
-      "bild": null
-    },
-    {
-      "titel": "P12 im Advent",
-      "ort": "Ulmer Münster",
-      "beginn": "2026-12-02T12:00",
-      "kategorie": "konzert",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53932/",
-      "bild": null
-    },
-    {
-      "titel": "Louise Stomps. Konturen des Inneren",
-      "ort": "Edwin Scharff MuseumKunstmuseum, Kunstmuseum, Neu-Ulm",
-      "beginn": "2026-12-02T13:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53652/",
-      "bild": null
-    },
-    {
-      "titel": "ARTvent",
-      "ort": "Galerie Tobias Schrade, Ulm",
-      "beginn": "2026-12-02T13:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54145/",
-      "bild": null
-    },
-    {
-      "titel": "Kuschelrobbe - Nähkurs für Anfänger*innen",
-      "ort": "Makerspace Zentralbibliothek Ulm",
-      "beginn": "2026-12-02T13:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53707/",
-      "bild": null
-    },
-    {
-      "titel": "Stadtführung mit Besichtigung des Münsters",
-      "ort": "Tourist-Information, Stadthaus, Ulm",
-      "beginn": "2026-12-02T14:30",
-      "kategorie": "kurs",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/38736/",
-      "bild": null
-    },
-    {
-      "titel": "Sprachcafé für Eltern und Kinder",
-      "ort": "Kinder- und Familienzentrum Schaffnerstraße 18/1, Ulm",
-      "beginn": "2026-12-02T14:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53570/",
-      "bild": null
-    },
-    {
-      "titel": "Café Lebenswert ist geöffnet für Jung und Alt",
-      "ort": "Cafe Lebenswert, Neu-Ulm",
-      "beginn": "2026-12-02T15:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51294/",
-      "bild": null
-    },
-    {
-      "titel": "Lust auf einen Spaziergang?",
-      "ort": "Vor dem REWE in der Virchowstraße am neuen Eselsberg, Ulm",
-      "beginn": "2026-12-02T16:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51889/",
-      "bild": null
-    },
-    {
-      "titel": "Kreativcafé",
-      "ort": "KreativEvents Studio., Ulm",
-      "beginn": "2026-12-02T16:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54124/",
-      "bild": null
-    },
-    {
-      "titel": "Die Jurte auf dem Weihnachtsmarkt",
-      "ort": "Jurte auf dem Ulmer Weihnachtsmarkt",
-      "beginn": "2026-12-02T16:30",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47316/",
-      "bild": null
-    },
-    {
-      "titel": "Der originale Wintertreff im Löwen",
-      "ort": "Klosterhof Söflingen, Ulm",
-      "beginn": "2026-12-02T17:00",
-      "kategorie": "markt",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53938/",
-      "bild": null
-    },
-    {
-      "titel": "Stickmaschinen-Einweisung",
-      "ort": "Makerspace Zentralbibliothek Ulm",
-      "beginn": "2026-12-02T17:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/49489/",
-      "bild": null
-    },
-    {
-      "titel": "Buchclub Spaziergang – jeden Mittwoch",
-      "ort": "Treffpunkt: vor der Stadtbibliothek Ulm",
-      "beginn": "2026-12-02T18:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47799/",
-      "bild": null
-    },
-    {
-      "titel": "Italienisch Spaziergang – jeden Mittwoch",
-      "ort": "Treffpunkt: vor der Stadtbibliothek Ulm",
-      "beginn": "2026-12-02T18:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47144/",
-      "bild": null
-    },
-    {
-      "titel": "Kultur auf Stufen: Adventskonzert mit 8m",
-      "ort": "Freilichtforum der Stadtbibliothek Ulm",
-      "beginn": "2026-12-02T18:30",
-      "kategorie": "konzert",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53494/",
-      "bild": null
-    },
-    {
-      "titel": "Buddhistischer Einführungsvortrag",
-      "ort": "Buddhistisches Zentrum Ulm/Neu-Ulm der Karma Kagyü Linie",
-      "beginn": "2026-12-02T19:00",
-      "kategorie": "kurs",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/40786/",
-      "bild": null
-    },
-    {
-      "titel": "Sänger:innen willkommen - Ulmer Konzertchor S/A/T/B/m/w/d/LGTBQ+",
-      "ort": "Kath. Pfarrheim, Ulm",
-      "beginn": "2026-12-02T19:30",
-      "kategorie": "konzert",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53364/",
-      "bild": null
-    },
-    {
-      "titel": "Abendjurte für Erwachsene",
-      "ort": "Jurte auf dem Ulmer Weihnachtsmarkt",
-      "beginn": "2026-12-02T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47387/",
-      "bild": null
-    },
-    {
-      "titel": "Spaceman",
-      "ort": "Theater UlmPODIUM, PODIUM",
-      "beginn": "2026-12-02T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53679/",
-      "bild": null
-    },
-    {
-      "titel": "Buddhistische Meditation",
-      "ort": "Buddhistisches Zentrum Ulm/Neu-Ulm der Karma Kagyü Linie",
-      "beginn": "2026-12-02T20:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/40823/",
-      "bild": null
-    },
-    {
-      "titel": "KINDERZIMMER PRODUCTIONS",
-      "ort": "ROXY Ulm",
-      "beginn": "2026-12-02T20:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53040/",
-      "bild": null
-    },
-    {
-      "titel": "Kipppunkte",
-      "ort": "Theater UlmGROSSES HAUS, GROSSES HAUS",
-      "beginn": "2026-12-02T20:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53687/",
-      "bild": null
-    },
-    {
-      "titel": "Mittwochsjam",
-      "ort": "Studentencafé, Ulm",
-      "beginn": "2026-12-02T21:00",
-      "kategorie": "festival",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53429/",
-      "bild": null
-    },
-    {
-      "titel": "Nachtwächter-Führung",
-      "ort": "Treffpunkt: Gerberhaus, Weinhofberg, Ulm",
-      "beginn": "2026-12-02T21:00",
-      "kategorie": "kurs",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/38833/",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
       "bild": null
     },
     {
@@ -354,11 +50,107 @@
       "bild": null
     },
     {
+      "titel": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
+      "ort": "Stadthaus Ulm",
+      "beginn": "2026-12-03T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52996/",
+      "bild": null
+    },
+    {
+      "titel": "Ulmer Weihnachtsmarkt vom 19.11.26 bis 22.12.26",
+      "ort": "Münsterplatz Ulm",
+      "beginn": "2026-12-03T10:00",
+      "kategorie": "markt",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53157/",
+      "bild": null
+    },
+    {
+      "titel": "40 Jahre Bananensprayer",
+      "ort": "Galerie am Saumarkt, Ulm",
+      "beginn": "2026-12-03T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53776/",
+      "bild": null
+    },
+    {
+      "titel": "GRÜN kann ab und zu auch sehr skurril sein",
+      "ort": "MSZU - Müller Schießzentrum Ulm",
+      "beginn": "2026-12-03T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54072/",
+      "bild": null
+    },
+    {
+      "titel": "Ausstellung \"Hochschule für Gestaltung Ulm. Von der Stunde Null bis 1968\"",
+      "ort": "HfG-Archiv Ulm",
+      "beginn": "2026-12-03T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/48141/",
+      "bild": null
+    },
+    {
+      "titel": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
+      "ort": "HfG-Archiv Ulm",
+      "beginn": "2026-12-03T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53777/",
+      "bild": null
+    },
+    {
+      "titel": "Die Einsteins - Museum einer Ulmer Familie",
+      "ort": "Museum „Die Einsteins“, Ulm",
+      "beginn": "2026-12-03T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51014/",
+      "bild": null
+    },
+    {
+      "titel": "Stadtgeschichtliche Dauerausstellung",
+      "ort": "Haus der Stadtgeschichte / Stadtarchiv Ulm",
+      "beginn": "2026-12-03T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47192/",
+      "bild": null
+    },
+    {
       "titel": "Mittagtisch \"Gute Stube\" im Cafe Lebenswert",
       "ort": "Cafe Lebenswert, Neu-Ulm",
       "beginn": "2026-12-03T11:30",
       "kategorie": "sonstiges",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/48813/",
+      "bild": null
+    },
+    {
+      "titel": "Mittelalterlicher Weihnachtsmarkt in Neu-Ulm 2026",
+      "ort": "Rathausplatz Neu-Ulm",
+      "beginn": "2026-12-03T11:30",
+      "kategorie": "markt",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50754/",
+      "bild": null
+    },
+    {
+      "titel": "P12 im Advent",
+      "ort": "Ulmer Münster",
+      "beginn": "2026-12-03T12:00",
+      "kategorie": "konzert",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53932/",
+      "bild": null
+    },
+    {
+      "titel": "Louise Stomps. Konturen des Inneren",
+      "ort": "Edwin Scharff MuseumKunstmuseum, Kunstmuseum, Neu-Ulm",
+      "beginn": "2026-12-03T13:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53652/",
+      "bild": null
+    },
+    {
+      "titel": "ARTvent",
+      "ort": "Galerie Tobias Schrade, Ulm",
+      "beginn": "2026-12-03T13:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54145/",
       "bild": null
     },
     {
@@ -375,6 +167,14 @@
       "beginn": "2026-12-03T14:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54173/",
+      "bild": null
+    },
+    {
+      "titel": "Stadtführung mit Besichtigung des Münsters",
+      "ort": "Tourist-Information, Stadthaus, Ulm",
+      "beginn": "2026-12-03T14:30",
+      "kategorie": "kurs",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/38736/",
       "bild": null
     },
     {
@@ -418,6 +218,14 @@
       "bild": null
     },
     {
+      "titel": "Die Jurte auf dem Weihnachtsmarkt",
+      "ort": "Jurte auf dem Ulmer Weihnachtsmarkt",
+      "beginn": "2026-12-03T16:30",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47316/",
+      "bild": null
+    },
+    {
       "titel": "Lasercutter (X-Tool)-Einweisung",
       "ort": "Makerspace Zentralbibliothek Ulm",
       "beginn": "2026-12-03T16:30",
@@ -439,6 +247,14 @@
       "beginn": "2026-12-03T17:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51763/",
+      "bild": null
+    },
+    {
+      "titel": "Der originale Wintertreff im Löwen",
+      "ort": "Klosterhof Söflingen, Ulm",
+      "beginn": "2026-12-03T17:00",
+      "kategorie": "markt",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53938/",
       "bild": null
     },
     {
@@ -682,6 +498,14 @@
       "bild": null
     },
     {
+      "titel": "Ulmer Unke 2026",
+      "ort": "Kinderbibliothek Ulm",
+      "beginn": "2026-12-04T17:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54261/",
+      "bild": null
+    },
+    {
       "titel": "Teatro Offener Treff",
       "ort": "Bürgerhaus MitteSaal (1.OG), Saal (1.OG), Ulm",
       "beginn": "2026-12-04T17:30",
@@ -794,6 +618,14 @@
       "bild": null
     },
     {
+      "titel": "Abendjurte für Erwachsene",
+      "ort": "Jurte auf dem Ulmer Weihnachtsmarkt",
+      "beginn": "2026-12-04T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47387/",
+      "bild": null
+    },
+    {
       "titel": "Radio free FM präsentiert: Autorenlesung und Buchvorstellung mit Florian Schröder",
       "ort": "Jugendhaus Büchsenstadel, Ulm",
       "beginn": "2026-12-04T19:30",
@@ -818,6 +650,14 @@
       "bild": null
     },
     {
+      "titel": "Kipppunkte",
+      "ort": "Theater UlmGROSSES HAUS, GROSSES HAUS",
+      "beginn": "2026-12-04T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53687/",
+      "bild": null
+    },
+    {
       "titel": "Weihnachten mit Sarah Straub",
       "ort": "ROXY UlmWerkhalle, Werkhalle",
       "beginn": "2026-12-04T20:00",
@@ -839,6 +679,22 @@
       "beginn": "2026-12-04T21:00",
       "kategorie": "disko",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53460/",
+      "bild": null
+    },
+    {
+      "titel": "Ulmer Wochenmarkt | Münsterplatz",
+      "ort": "Münsterplatz Ulm",
+      "beginn": "2026-12-05T07:00",
+      "kategorie": "markt",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/41922/",
+      "bild": null
+    },
+    {
+      "titel": "Neu-Ulmer Wochenmarkt",
+      "ort": "Petrusplatz, Neu-Ulm",
+      "beginn": "2026-12-05T07:00",
+      "kategorie": "markt",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/1050/",
       "bild": null
     },
     {
@@ -938,14 +794,6 @@
       "bild": null
     },
     {
-      "titel": "DANCE MASTERS! Best of Irish Dance",
-      "ort": "Edwin-Scharff-Haus, Neu-Ulm",
-      "beginn": "2026-12-05T19:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52737/",
-      "bild": null
-    },
-    {
       "titel": "A Christmas Overture (Vol. 2)",
       "ort": "KornhausKornhaussaal, Kornhaussaal, Ulm",
       "beginn": "2026-12-05T19:00",
@@ -999,6 +847,14 @@
       "beginn": "2026-12-05T19:30",
       "kategorie": "konzert",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53878/",
+      "bild": null
+    },
+    {
+      "titel": "DANCE MASTERS! Best of Irish Dance",
+      "ort": "Edwin-Scharff-Haus, Neu-Ulm",
+      "beginn": "2026-12-05T20:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52737/",
       "bild": null
     },
     {
@@ -1362,14 +1218,6 @@
       "bild": null
     },
     {
-      "titel": "Das Grüffelokind",
-      "ort": "Altes Theater Ulm",
-      "beginn": "2026-12-08T09:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53360/",
-      "bild": null
-    },
-    {
       "titel": "Fasziengymnastik - für jedes Alter",
       "ort": "Johanneshaus, Neu-Ulm",
       "beginn": "2026-12-08T09:30",
@@ -1391,6 +1239,30 @@
       "beginn": "2026-12-08T13:30",
       "kategorie": "sonstiges",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54159/",
+      "bild": null
+    },
+    {
+      "titel": "Café Lebenswert ist geöffnet für Jung und Alt",
+      "ort": "Cafe Lebenswert, Neu-Ulm",
+      "beginn": "2026-12-08T15:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51294/",
+      "bild": null
+    },
+    {
+      "titel": "Gans vergessen",
+      "ort": "Kinderbibliothek Ulm",
+      "beginn": "2026-12-08T15:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54262/",
+      "bild": null
+    },
+    {
+      "titel": "Stickmaschinen-Einweisung",
+      "ort": "Makerspace Zentralbibliothek Ulm",
+      "beginn": "2026-12-08T16:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/49489/",
       "bild": null
     },
     {
@@ -1530,6 +1402,22 @@
       "bild": null
     },
     {
+      "titel": "Musikalisch durch die Jahreszeiten",
+      "ort": "Naturmuseum Ulm",
+      "beginn": "2026-12-09T10:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54148/",
+      "bild": null
+    },
+    {
+      "titel": "Mittagtisch \"Gute Stube\" im Cafe Lebenswert",
+      "ort": "Cafe Lebenswert, Neu-Ulm",
+      "beginn": "2026-12-09T12:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51285/",
+      "bild": null
+    },
+    {
       "titel": "Babytreff",
       "ort": "Kinder- und Familienzentrum Schaffnerstraße 18/1, Ulm",
       "beginn": "2026-12-09T14:00",
@@ -1546,6 +1434,30 @@
       "bild": null
     },
     {
+      "titel": "Lieselotte Weihnachtskuh",
+      "ort": "Kinderbibliothek Ulm",
+      "beginn": "2026-12-09T15:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54263/",
+      "bild": null
+    },
+    {
+      "titel": "Lust auf einen Spaziergang?",
+      "ort": "Vor dem REWE in der Virchowstraße am neuen Eselsberg, Ulm",
+      "beginn": "2026-12-09T16:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51889/",
+      "bild": null
+    },
+    {
+      "titel": "Kreativcafé",
+      "ort": "KreativEvents Studio., Ulm",
+      "beginn": "2026-12-09T16:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54124/",
+      "bild": null
+    },
+    {
       "titel": "Schneideplotter-Einweisung",
       "ort": "Makerspace Zentralbibliothek Ulm",
       "beginn": "2026-12-09T16:00",
@@ -1554,11 +1466,59 @@
       "bild": null
     },
     {
+      "titel": "Buchclub Spaziergang – jeden Mittwoch",
+      "ort": "Treffpunkt: vor der Stadtbibliothek Ulm",
+      "beginn": "2026-12-09T18:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47799/",
+      "bild": null
+    },
+    {
+      "titel": "Italienisch Spaziergang – jeden Mittwoch",
+      "ort": "Treffpunkt: vor der Stadtbibliothek Ulm",
+      "beginn": "2026-12-09T18:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47144/",
+      "bild": null
+    },
+    {
       "titel": "Kultur auf Stufen: Winterjazz mit Klavier und Saxophon",
       "ort": "Freilichtforum der Stadtbibliothek Ulm",
       "beginn": "2026-12-09T18:30",
       "kategorie": "konzert",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54183/",
+      "bild": null
+    },
+    {
+      "titel": "Sänger:innen willkommen - Ulmer Konzertchor S/A/T/B/m/w/d/LGTBQ+",
+      "ort": "Kath. Pfarrheim, Ulm",
+      "beginn": "2026-12-09T19:30",
+      "kategorie": "konzert",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53364/",
+      "bild": null
+    },
+    {
+      "titel": "Buddhistische Meditation",
+      "ort": "Buddhistisches Zentrum Ulm/Neu-Ulm der Karma Kagyü Linie",
+      "beginn": "2026-12-09T20:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/40823/",
+      "bild": null
+    },
+    {
+      "titel": "Mittwochsjam",
+      "ort": "Studentencafé, Ulm",
+      "beginn": "2026-12-09T21:00",
+      "kategorie": "festival",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53429/",
+      "bild": null
+    },
+    {
+      "titel": "Nachtwächter-Führung",
+      "ort": "Treffpunkt: Gerberhaus, Weinhofberg, Ulm",
+      "beginn": "2026-12-09T21:00",
+      "kategorie": "kurs",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/38833/",
       "bild": null
     },
     {
@@ -1783,6 +1743,14 @@
       "beginn": "2026-12-12T11:00",
       "kategorie": "konzert",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53510/",
+      "bild": null
+    },
+    {
+      "titel": "Fantastisches Basteln mit dem Verein Übermorgenwelt Ulm e. V.",
+      "ort": "Kinderbibliothek Ulm",
+      "beginn": "2026-12-12T11:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54265/",
       "bild": null
     },
     {
@@ -2114,6 +2082,14 @@
       "bild": null
     },
     {
+      "titel": "Kuschelrobbe - Nähkurs für Anfänger*innen",
+      "ort": "Makerspace Zentralbibliothek Ulm",
+      "beginn": "2026-12-15T14:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53707/",
+      "bild": null
+    },
+    {
       "titel": "Wissenschaftscafé – Science Slam interaktiv",
       "ort": "Zentralbibliothek Ulm",
       "beginn": "2026-12-15T16:30",
@@ -2151,6 +2127,22 @@
       "beginn": "2026-12-15T20:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53037/",
+      "bild": null
+    },
+    {
+      "titel": "Sprachcafé für Eltern und Kinder",
+      "ort": "Kinder- und Familienzentrum Schaffnerstraße 18/1, Ulm",
+      "beginn": "2026-12-16T14:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53570/",
+      "bild": null
+    },
+    {
+      "titel": "Bridgerton",
+      "ort": "Edwin-Scharff-Haus, Neu-Ulm",
+      "beginn": "2026-12-16T19:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52991/",
       "bild": null
     }
   ]

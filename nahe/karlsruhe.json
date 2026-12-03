@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-01",
+  "stand": "2026-12-03",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,206 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Stadtführung Karlsruhe",
-      "ort": "City Tour durch Karlsruhe",
-      "beginn": "2026-12-01T14:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/stadtfuhrung_karlsruhe-239",
-      "bild": null
-    },
-    {
-      "titel": "Stadtrundfahrt mit der Tram von Karlsruhe nach Durlach",
-      "ort": "City Tour durch Karlsruhe",
-      "beginn": "2026-12-01T14:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/stadtrundfahrt_mit_der_tram_von_karlsruhe_nach_durlach",
-      "bild": null
-    },
-    {
-      "titel": "Stadtführung Durlach",
-      "ort": "City Tour durch Karlsruhe",
-      "beginn": "2026-12-01T14:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/stadtfuhrung_durlach",
-      "bild": null
-    },
-    {
-      "titel": "Rundgang Areal Alter Schlachthof Karlsruhe",
-      "ort": "Karlsruher Oststadt",
-      "beginn": "2026-12-01T15:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/rundgang_areal_alter_schlachthof_karlsruhe-305",
-      "bild": null
-    },
-    {
-      "titel": "Workshop \"Kompensationsflächenmanagement\"",
-      "ort": "Konzerthaus / Kongresszentrum Karlsruhe",
-      "beginn": "2026-12-02",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/messen_und_kongresse/workshop_kompensationsflachenmanagement",
-      "bild": null
-    },
-    {
-      "titel": "Die drei ??? Record Release Party",
-      "ort": "Konzerthaus / Kongresszentrum Karlsruhe",
-      "beginn": "2026-12-02",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/die_drei_record_release_party",
-      "bild": null
-    },
-    {
-      "titel": "Ey, Alter!",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-12-02T09:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/ey_alter-2",
-      "bild": null
-    },
-    {
-      "titel": "Religion und Politik",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-02T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/religion_und_politik",
-      "bild": null
-    },
-    {
-      "titel": "Onleihe Sprechstunde",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-02T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/onleihe_sprechstunde-129",
-      "bild": null
-    },
-    {
-      "titel": "Orgelpunkt",
-      "ort": "Kleine Kirche Karlsruhe",
-      "beginn": "2026-12-02T12:15",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/orgelpunkt-11",
-      "bild": null
-    },
-    {
-      "titel": "Denkmalstammtisch Karlsruhe",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-02T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/architektur/denkmalstammtisch_karlsruhe-2",
-      "bild": null
-    },
-    {
-      "titel": "Ein Sternbild für Flappi",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-02T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/ein_sternbild_fur_flappi-96",
-      "bild": null
-    },
-    {
-      "titel": "Workshop (6–7 Jahre): Das Museums-Weihnachtsbasteln",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-02T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/workshop_67_jahre_das_museums_weihnachtsbasteln",
-      "bild": null
-    },
-    {
-      "titel": "Science in the Box",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-02T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/science_in_the_box",
-      "bild": null
-    },
-    {
-      "titel": "Handmade – der Handarbeitstreff",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-02T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/handmade_der_handarbeitstreff-13",
-      "bild": null
-    },
-    {
-      "titel": "VORLESEZEIT in der Kinder- & Jugendbibliothek",
-      "ort": "Stadtbibliothek Karlsruhe, Kinder- und Jugendbibliothek Karlsruhe im Prinz-Max-Palais",
-      "beginn": "2026-12-02T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_kinder_jugendbibliothek-61",
-      "bild": null
-    },
-    {
-      "titel": "Trotz allem: Kuratorische Perspektiven aus der Ukraine",
-      "ort": "Zentrum für Kunst und Medien (ZKM) | Medialounge, Karlsruhe",
-      "beginn": "2026-12-02T17:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/trotz_allem_kuratorische_perspektiven_aus_der_ukraine",
-      "bild": null
-    },
-    {
-      "titel": "Linedance - kostenloses Schnuppertraining",
-      "ort": "Tanzsportzentrum des TSC Rot-Weiss Karlsruhe e.V.",
-      "beginn": "2026-12-02T17:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/linedance_kostenloses_schnuppertraining",
-      "bild": null
-    },
-    {
-      "titel": "Offene Bibliotheksführung",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-02T17:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/offene_bibliotheksfuhrung",
-      "bild": null
-    },
-    {
-      "titel": "Wie können Kinder besser schwimmen lernen?",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-02T18:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/wie_konnen_kinder_besser_schwimmen_lernen",
-      "bild": null
-    },
-    {
-      "titel": "PRIMA Abend Klavier",
-      "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
-      "beginn": "2026-12-02T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_klavier-4",
-      "bild": null
-    },
-    {
-      "titel": "HOPE Charity Rock",
-      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
-      "beginn": "2026-12-02T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/hope_charity_rock",
-      "bild": null
-    },
-    {
-      "titel": "Ach, diese Lücke, diese entsetzliche Lücke (Wiederaufnahme)",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-12-02T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/ach_diese_lucke_diese_entsetzliche_lucke_wiederaufnahme",
-      "bild": null
-    },
-    {
-      "titel": "music makes friends – Eine jugendliche Konzertreihe",
-      "ort": "Kleine Kirche Karlsruhe",
-      "beginn": "2026-12-02T19:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/music_makes_friends_eine_jugendliche_konzertreihe-1",
-      "bild": null
-    },
-    {
-      "titel": "Durchatmen. Loslassen. Ankommen.",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-02T20:00",
-      "kategorie": "sport",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/durchatmen_loslassen_ankommen-1",
-      "bild": null
-    },
     {
       "titel": "Der Zauberer von Oz",
       "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
@@ -255,14 +55,6 @@
       "beginn": "2026-12-03T15:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/wolkenwandern_inklusives_theater-4",
-      "bild": null
-    },
-    {
-      "titel": "Lars - der kleine Eisbär",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-03T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/lars_der_kleine_eisbar-81",
       "bild": null
     },
     {
@@ -898,14 +690,6 @@
       "bild": null
     },
     {
-      "titel": "Karlsunruhe: alljoines, Still Boys & Stikkie",
-      "ort": "Minestrone (ex Substage Café), Karlsruhe",
-      "beginn": "2026-12-05T19:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/karlsunruhe_alljoines_still_boys_stikkie",
-      "bild": null
-    },
-    {
       "titel": "Disco Queen - Im Fieber der 70er",
       "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
       "beginn": "2026-12-05T19:30",
@@ -919,6 +703,22 @@
       "beginn": "2026-12-05T19:30",
       "kategorie": "sonstiges",
       "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/kostumfuhrung-1",
+      "bild": null
+    },
+    {
+      "titel": "Karlsunruhe: alljoines, Still Boys & Stikkie",
+      "ort": "Minestrone (ex Substage Café), Karlsruhe",
+      "beginn": "2026-12-05T19:45",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/karlsunruhe_alljoines_still_boys_stikkie-1",
+      "bild": null
+    },
+    {
+      "titel": "FATCAT",
+      "ort": "Jubez, Jugend- und Begegnungszentrum, Karlsruhe",
+      "beginn": "2026-12-05T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/fatcat-2",
       "bild": null
     },
     {
@@ -1674,6 +1474,14 @@
       "bild": null
     },
     {
+      "titel": "Aliens: Ferne Welten - fremdes Leben?",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-09T19:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aliens_ferne_welten_fremdes_leben-19",
+      "bild": null
+    },
+    {
       "titel": "PRIMA Abend Klavier",
       "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
       "beginn": "2026-12-09T19:00",
@@ -1759,6 +1567,14 @@
       "beginn": "2026-12-09T20:00",
       "kategorie": "konzert",
       "quelle": "https://kalender.karlsruhe.de/db/termine/musik/circus_open_stage",
+      "bild": null
+    },
+    {
+      "titel": "Weihnachtsmesse 2026",
+      "ort": "Regierungspräsidium Karlsruhe am Rondellplatz",
+      "beginn": "2026-12-10",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/weihnachtsmesse2026n",
       "bild": null
     },
     {
@@ -1871,14 +1687,6 @@
       "beginn": "2026-12-10T17:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/onleihe_sprechstunde-181",
-      "bild": null
-    },
-    {
-      "titel": "Colloquium Fundamentale: Wenn KI Therapien empfiehlt: Wie gerecht ist die Medizin der Zukunft?",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-10T18:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/colloquium_fundamentale_wenn_ki_therapien",
       "bild": null
     },
     {
@@ -2023,6 +1831,14 @@
       "beginn": "2026-12-11T11:12",
       "kategorie": "sonstiges",
       "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/wundertute",
+      "bild": null
+    },
+    {
+      "titel": "Die himmlische Wundertüte: Schnuppen, Sterne und Planeten",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-11T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/die_himmlische_wundertute_schnuppen_sterne_und_planeten",
       "bild": null
     },
     {
@@ -2239,6 +2055,14 @@
       "beginn": "2026-12-12T11:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/puzzletreff-4",
+      "bild": null
+    },
+    {
+      "titel": "Die himmlische Wundertüte: Schnuppen, Sterne und Planeten",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-12T11:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/die_himmlische_wundertute_schnuppen_sterne_und_planeten-1",
       "bild": null
     },
     {
@@ -2927,6 +2751,190 @@
       "beginn": "2026-12-15T19:30",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_badische_bluesverschworung",
+      "bild": null
+    },
+    {
+      "titel": "Q-Revival-Band",
+      "ort": "Konzerthaus / Kongresszentrum Karlsruhe",
+      "beginn": "2026-12-16",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/q_revival_band",
+      "bild": null
+    },
+    {
+      "titel": "Wandern für Seniorinnen und Senioren",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-16T08:50",
+      "kategorie": "sport",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/wandern_fur_seniorinnen_und_senioren-19",
+      "bild": null
+    },
+    {
+      "titel": "Alemannisches und Besinnliches",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-16T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/alemannisches_und_besinnliches",
+      "bild": null
+    },
+    {
+      "titel": "familienalbum.karlsruhe",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2026-12-16T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/familienalbumkarlsruhe-1",
+      "bild": null
+    },
+    {
+      "titel": "Lesecafé",
+      "ort": "Stadtbibliothek Karlsruhe, Stadtteilbibliothek Durlach",
+      "beginn": "2026-12-16T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/lesecafe-3",
+      "bild": null
+    },
+    {
+      "titel": "Onleihe Sprechstunde",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-16T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/onleihe_sprechstunde-131",
+      "bild": null
+    },
+    {
+      "titel": "Ganzkörperparty (Premiere)",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2026-12-16T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/ganzkorperparty_premiere",
+      "bild": null
+    },
+    {
+      "titel": "Der Zauberer von Oz",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-16T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-15",
+      "bild": null
+    },
+    {
+      "titel": "Känguru-Tour! Mit Baby in die Ausstellung mit Dr. Hannah Reisinger",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-16T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kanguru_tour_mit_baby_in_die_ausstellung-20",
+      "bild": null
+    },
+    {
+      "titel": "Orgelpunkt",
+      "ort": "Kleine Kirche Karlsruhe",
+      "beginn": "2026-12-16T12:15",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/orgelpunkt-13",
+      "bild": null
+    },
+    {
+      "titel": "Workshop (8–10 Jahre): Das Museums-Weihnachtsbasteln",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2026-12-16T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/workshop_810_jahre_das_museums_weihnachtsbasteln",
+      "bild": null
+    },
+    {
+      "titel": "VORLESEZEIT in der Kinder- & Jugendbibliothek",
+      "ort": "Stadtbibliothek Karlsruhe, Kinder- und Jugendbibliothek Karlsruhe im Prinz-Max-Palais",
+      "beginn": "2026-12-16T16:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_kinder_jugendbibliothek-63",
+      "bild": null
+    },
+    {
+      "titel": "Linedance - kostenloses Schnuppertraining",
+      "ort": "Tanzsportzentrum des TSC Rot-Weiss Karlsruhe e.V.",
+      "beginn": "2026-12-16T17:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/linedance_kostenloses_schnuppertraining-1",
+      "bild": null
+    },
+    {
+      "titel": "Mittwochs um 5",
+      "ort": "Badische Landesbibliothek, Karlsruhe",
+      "beginn": "2026-12-16T17:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/mittwochs_um5n-1",
+      "bild": null
+    },
+    {
+      "titel": "C.G. Jung: Das göttliche Kind",
+      "ort": "vhs Karlsruhe",
+      "beginn": "2026-12-16T17:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/cg_jung_das_gottliche_kind",
+      "bild": null
+    },
+    {
+      "titel": "Adventskonzert des Fakultätschors Mathematik",
+      "ort": "Gerthsen-Hörsaal, Engesserstr. 9, KIT Karlsruhe, Campus Süd",
+      "beginn": "2026-12-16T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/adventskonzert_des_fakultatschors_mathematik",
+      "bild": null
+    },
+    {
+      "titel": "Der Stern von Bethlehem",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-16T19:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-14",
+      "bild": null
+    },
+    {
+      "titel": "PRIMA Abend Fagott",
+      "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
+      "beginn": "2026-12-16T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_fagott",
+      "bild": null
+    },
+    {
+      "titel": "Jazz Session",
+      "ort": "Hemingway Lounge in Karlsruhe",
+      "beginn": "2026-12-16T19:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/jazz_session-9",
+      "bild": null
+    },
+    {
+      "titel": "Der Stern von Bempflingen",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2026-12-16T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_stern_von_bempflingen",
+      "bild": null
+    },
+    {
+      "titel": "Sunset Boulevard",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-16T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/sunset_boulevard-5",
+      "bild": null
+    },
+    {
+      "titel": "Durchatmen. Loslassen. Ankommen.",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-16T20:00",
+      "kategorie": "sport",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/durchatmen_loslassen_ankommen-2",
+      "bild": null
+    },
+    {
+      "titel": "God save the Queen",
+      "ort": "Konzerthaus, Karlsruhe",
+      "beginn": "2026-12-16T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/god_save_the_queen",
       "bild": null
     }
   ]
