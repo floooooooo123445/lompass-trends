@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-04",
+  "stand": "2026-12-05",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,342 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Kazel Expo Karlsruhe 2026",
-      "ort": "Messe Karlsruhe",
-      "beginn": "2026-12-04",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/messen_und_kongresse/kazel_expo_karlsruhe2026n",
-      "bild": null
-    },
-    {
-      "titel": "Karlsruher Engagement-Campus",
-      "ort": "Rathaus Karlsruhe",
-      "beginn": "2026-12-04",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/messen_und_kongresse/karlsruher_engagement_campus",
-      "bild": null
-    },
-    {
-      "titel": "Fächerpalast",
-      "ort": "Karlsruhe Messplatz",
-      "beginn": "2026-12-04",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/facherpalast",
-      "bild": null
-    },
-    {
-      "titel": "Der satanarchäolügenialkohöllische Wunschpunsch",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-12-04T09:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-10",
-      "bild": null
-    },
-    {
-      "titel": "Der satanarchäolügenialkohöllische Wunschpunsch",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-12-04T11:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-3",
-      "bild": null
-    },
-    {
-      "titel": "Second-Hand-Basar und Flohmarkt",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-04T12:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/second_hand_basar_und_flohmarkt",
-      "bild": null
-    },
-    {
-      "titel": "Captain Schnuppes Weltraumreise",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-04T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/captain_schnuppes_weltraumreise-51",
-      "bild": null
-    },
-    {
-      "titel": "Kurs (ab 8 Jahre): Wintervögel",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-04T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kurs_ab_8_jahre_wintervogel",
-      "bild": null
-    },
-    {
-      "titel": "Führung in leichter Sprache 15 Uhr „Martin Parr. Parrathon“mit Christina Korzen",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-04T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_in_leichter_sprache_15_uhr_martin",
-      "bild": null
-    },
-    {
-      "titel": "Heller Lichterglanz",
-      "ort": "Naturschutzzentrum Karlsruhe-Rappenwört",
-      "beginn": "2026-12-04T15:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/heller_lichterglanz",
-      "bild": null
-    },
-    {
-      "titel": "Frag den Direktor!",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-04T15:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/frag_den_direktor-1",
-      "bild": null
-    },
-    {
-      "titel": "Führung „Martin Parr. Parrathon“",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-04T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-1",
-      "bild": null
-    },
-    {
-      "titel": "Lyrik im Ausnahmezustand?",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-04T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/lyrik_im_ausnahmezustand",
-      "bild": null
-    },
-    {
-      "titel": "Abfahrten von Durlach",
-      "ort": "Orgelfabrik Halle, Karlsruhe",
-      "beginn": "2026-12-04T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/abfahrten_von_durlach",
-      "bild": null
-    },
-    {
-      "titel": "Markgrafenstraße 41 – Das Feuer, das immer noch brennt",
-      "ort": "Kinemathek Karlsruhe",
-      "beginn": "2026-12-04T18:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/markgrafenstrae_41_das_feuer_das_immer_noch_brennt",
-      "bild": null
-    },
-    {
-      "titel": "Aurora - Wunder des Nordlichts",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-04T19:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aurora_wunder_des_nordlichts-132",
-      "bild": null
-    },
-    {
-      "titel": "Mein Land. Meine Geschichte: Von den Philippinen nach Karlsruhe - mit Enny Wünnemann",
-      "ort": "vhs Karlsruhe, Kaiserallee 12e, Hofgebäude",
-      "beginn": "2026-12-04T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/mein_land_meine_geschichte_von_den_philippinen",
-      "bild": null
-    },
-    {
-      "titel": "1984 / 2052 (Wiederaufnahme)",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-12-04T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/1984_2052_wiederaufnahme",
-      "bild": null
-    },
-    {
-      "titel": "TERROR",
-      "ort": "Substage Karlsruhe e.V.",
-      "beginn": "2026-12-04T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/terror",
-      "bild": null
-    },
-    {
-      "titel": "„Lichtersingen”",
-      "ort": "Kleine Kirche Karlsruhe",
-      "beginn": "2026-12-04T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/lichtersingen",
-      "bild": null
-    },
-    {
-      "titel": "Spieleabend für Neulinge / Newbie Game Night (de/en)",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-04T19:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/spieleabend_fur_neulinge_newbie_game_night_deen",
-      "bild": null
-    },
-    {
-      "titel": "Schwarze Löcher - was steckt dahinter?",
-      "ort": "vhs Karlsruhe, Kaiserallee 12e, Hofgebäude",
-      "beginn": "2026-12-04T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/schwarze_locher_was_steckt_dahinter",
-      "bild": null
-    },
-    {
-      "titel": "Disco Queen - Im Fieber der 70er",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-04T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-74",
-      "bild": null
-    },
-    {
-      "titel": "Manhattan Suite . Trio Kircher & Lehel & Nuss",
-      "ort": "Hemingway Lounge in Karlsruhe",
-      "beginn": "2026-12-04T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/manhattan_suite_trio_kircher_lehel_nuss-1",
-      "bild": null
-    },
-    {
-      "titel": "Kiss Me Deadly (35mm OV)",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-04T20:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/kiss_me_deadly_35mm_ov",
-      "bild": null
-    },
-    {
-      "titel": "Rabbitears",
-      "ort": "Kulturhaus MIKADO, Karlsruhe",
-      "beginn": "2026-12-04T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/rabbitears",
-      "bild": null
-    },
-    {
-      "titel": "GANES",
-      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
-      "beginn": "2026-12-04T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/ganes",
-      "bild": null
-    },
-    {
-      "titel": "SEBASTIAN 23",
-      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
-      "beginn": "2026-12-04T20:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/sebastian23n",
-      "bild": null
-    },
-    {
-      "titel": "E vornehme Bagasch",
-      "ort": "Badisch Bühn Mundarttheater, Karlsruhe",
-      "beginn": "2026-12-04T20:15",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/e_vornehme_bagasch-21",
-      "bild": null
-    },
-    {
-      "titel": "Queen Tribute Show",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-04T20:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/queen_tribute_show",
-      "bild": null
-    },
-    {
-      "titel": "Konzert: Low Key Orchestra | Café NUN",
-      "ort": "Café NUN, Karlsruhe",
-      "beginn": "2026-12-04T20:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/konzert_low_key_orchestra_cafe_nun",
-      "bild": null
-    },
-    {
-      "titel": "Pink Floyd - The DARK SIDE of the MOON",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-04T21:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/pink_floyd_the_dark_side_of_the_moon-60",
-      "bild": null
-    },
-    {
-      "titel": "Die Welt-ABBA-Show",
-      "ort": "Kongresszentrum Karlsruhe",
-      "beginn": "2026-12-05",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/die_welt_abba_show",
-      "bild": null
-    },
-    {
-      "titel": "Zur Seeweihnacht am Breitnauer See",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-05T08:00",
-      "kategorie": "sport",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/zur_seeweihnacht_am_breitnauer_see",
-      "bild": null
-    },
-    {
-      "titel": "City-Flohmarkt",
-      "ort": "Stephanplatz, Karlsruhe",
-      "beginn": "2026-12-05T08:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/city_flohmarkt-18",
-      "bild": null
-    },
-    {
-      "titel": "Physikalische Experimente kinderleicht - Magisches Wasser",
-      "ort": "Stadtbibliothek Karlsruhe, Kinder- und Jugendbibliothek Karlsruhe im Prinz-Max-Palais",
-      "beginn": "2026-12-05T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/physikalische_experimente_kinderleicht_magisches_wasser",
-      "bild": null
-    },
-    {
-      "titel": "\"Lasst uns froh und munter sein ...\"",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-05T11:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/lasst_uns_froh_und_munter_sein",
-      "bild": null
-    },
-    {
-      "titel": "Der Zauberer von Oz",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-05T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-5",
-      "bild": null
-    },
-    {
-      "titel": "Schmuck-Workshop",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-05T11:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/schmuck_workshop",
-      "bild": null
-    },
-    {
-      "titel": "Stups, die kleine Sternschnuppe",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-05T11:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/stups_die_kleine_sternschnuppe-64",
-      "bild": null
-    },
-    {
-      "titel": "jazz market . Good Old New Orleans . Jazz Boys Rastatt",
-      "ort": "Hemingway Lounge in Karlsruhe",
-      "beginn": "2026-12-05T11:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/jazz_market_good_old_new_orleans_jazz_boys_rastatt-1",
-      "bild": null
-    },
-    {
-      "titel": "Spiele-Nachmittag in der Kulturküche",
-      "ort": "Kaiserstraße 47, Kulturküche, Karlsruhe",
-      "beginn": "2026-12-05T13:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/spiele_nachmittag_in_der_kulturkuche",
-      "bild": null
-    },
     {
       "titel": "Dinosaurier - die Geschichte des Überlebens",
       "ort": "Karlsruhe",
@@ -1474,6 +1138,14 @@
       "bild": null
     },
     {
+      "titel": "Klingende Weihnachtszeit",
+      "ort": "Christuskirche Karlsruhe",
+      "beginn": "2026-12-10T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/klingende_weihnachtszeit",
+      "bild": null
+    },
+    {
       "titel": "Unser exotisches Universum - zum diesjährigen Physik-Nobelpreis!",
       "ort": "Karlsruhe",
       "beginn": "2026-12-10T19:00",
@@ -1919,6 +1591,14 @@
       "beginn": "2026-12-12T17:00",
       "kategorie": "sonstiges",
       "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-13",
+      "bild": null
+    },
+    {
+      "titel": "REVIVAL Party",
+      "ort": "Badnerlandhalle Neureut, Karlsruhe",
+      "beginn": "2026-12-12T18:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/revival_party",
       "bild": null
     },
     {
@@ -2558,7 +2238,7 @@
       "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
       "beginn": "2026-12-16T10:00",
       "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/familienalbumkarlsruhe-1",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/familienalbumkarlsruhe",
       "bild": null
     },
     {
@@ -2647,6 +2327,14 @@
       "beginn": "2026-12-16T17:30",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/cg_jung_das_gottliche_kind",
+      "bild": null
+    },
+    {
+      "titel": "Was sehen wir? Raumgreifender Umbruch des Denkens: Von der Zentralperspektive zur Momentfotografie",
+      "ort": "Badischer Kunstverein, Karlsruhe",
+      "beginn": "2026-12-16T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/was_sehen_wir_raumgreifender_umbruch",
       "bild": null
     },
     {
@@ -2898,6 +2586,14 @@
       "bild": null
     },
     {
+      "titel": "Gurbet Tracks",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-18",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/gurbet_tracks",
+      "bild": null
+    },
+    {
       "titel": "Der Herr der Ringe und der Hobbit & The Music of Hans Zimmer",
       "ort": "Konzerthaus / Kongresszentrum Karlsruhe",
       "beginn": "2026-12-18",
@@ -2911,6 +2607,238 @@
       "beginn": "2026-12-18",
       "kategorie": "sonstiges",
       "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/weihnachtscircus_karlsruhe",
+      "bild": null
+    },
+    {
+      "titel": "Die Welle",
+      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
+      "beginn": "2026-12-18T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_welle-1",
+      "bild": null
+    },
+    {
+      "titel": "Weihnachtswerkstatt³",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-18T14:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtswerkstatt3",
+      "bild": null
+    },
+    {
+      "titel": "Jugendbeirat: Artenkenntis für Alle. Entdecke die Natur",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2026-12-18T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/jugendbeirat_artenkenntis_fur_alle_entdecke_die_natur-2",
+      "bild": null
+    },
+    {
+      "titel": "Kuscheltierübernachtung zur Vorweihnachtszeit",
+      "ort": "Stadtbibliothek Karlsruhe, Kinder- und Jugendbibliothek Karlsruhe im Prinz-Max-Palais",
+      "beginn": "2026-12-18T16:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/kuscheltierubernachtung_zur_vorweihnachtszeit",
+      "bild": null
+    },
+    {
+      "titel": "Führung „Martin Parr. Parrathon“",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-18T16:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-6",
+      "bild": null
+    },
+    {
+      "titel": "DENNIS & JESKO BAND",
+      "ort": "Substage Karlsruhe e.V.",
+      "beginn": "2026-12-18T17:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/dennis_jesko_band",
+      "bild": null
+    },
+    {
+      "titel": "Niemandsland - Über die Deportationen von 1940",
+      "ort": "Rathaus am Marktplatz, Bürgersaal, Karlsruhe",
+      "beginn": "2026-12-18T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/niemandsland_uber_die_deportationen_von1940n",
+      "bild": null
+    },
+    {
+      "titel": "Karneval der Tiere",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2026-12-18T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere-8",
+      "bild": null
+    },
+    {
+      "titel": "Riesen Probleme (Staatstheater entspannt)",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2026-12-18T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/riesen_probleme_staatstheater_entspannt",
+      "bild": null
+    },
+    {
+      "titel": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2026-12-18T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-11",
+      "bild": null
+    },
+    {
+      "titel": "Black Marble - Die Erde bei Nacht",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-18T19:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/black_marble_die_erde_bei_nacht-4",
+      "bild": null
+    },
+    {
+      "titel": "PRIMA Abend Gesang",
+      "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
+      "beginn": "2026-12-18T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_gesang-1",
+      "bild": null
+    },
+    {
+      "titel": "PRIMA Abend Flöte",
+      "ort": "Hochschule für Musik, Genuit-Saal, Karlsruhe",
+      "beginn": "2026-12-18T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_flote",
+      "bild": null
+    },
+    {
+      "titel": "Der zerbrochne Krug",
+      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
+      "beginn": "2026-12-18T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zerbrochne_krug",
+      "bild": null
+    },
+    {
+      "titel": "#Grundrechte – Wie wehrhaft sind unsere Grundrechte?",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2026-12-18T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/grundrechte_wie_wehrhaft_sind_unsere_grundrechte",
+      "bild": null
+    },
+    {
+      "titel": "MUEL @ im Jazzclub Karlsruhe e.V. am 18.12.",
+      "ort": "JAZZ‐Club, Karlsruhe",
+      "beginn": "2026-12-18T19:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/muel_im_jazzclub_karlsruhe_ev_am1812n",
+      "bild": null
+    },
+    {
+      "titel": "12 tote Hühner",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2026-12-18T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/12_tote_huhner-6",
+      "bild": null
+    },
+    {
+      "titel": "Jahresabschlussshow mit den Wahrhaft Schwachen & Friends",
+      "ort": "Café NUN, Karlsruhe",
+      "beginn": "2026-12-18T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/jahresabschlussshow_mit_den_wahrhaft_schwachen_friends-1",
+      "bild": null
+    },
+    {
+      "titel": "Karneval der Tiere",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2026-12-18T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere-9",
+      "bild": null
+    },
+    {
+      "titel": "Night on Earth (35mm OmU)",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-18T20:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/night_on_earth_35mm_omu",
+      "bild": null
+    },
+    {
+      "titel": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2026-12-18T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-12",
+      "bild": null
+    },
+    {
+      "titel": "KATRIN BAUERFEIND",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2026-12-18T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/katrin_bauerfeind",
+      "bild": null
+    },
+    {
+      "titel": "E vornehme Bagasch",
+      "ort": "Badisch Bühn Mundarttheater, Karlsruhe",
+      "beginn": "2026-12-18T20:15",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/e_vornehme_bagasch-26",
+      "bild": null
+    },
+    {
+      "titel": "Frank Sauer - Süßer der Sauer nie klingelt",
+      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
+      "beginn": "2026-12-18T20:15",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/frank_sauer_suer_der_sauer_nie_klingelt",
+      "bild": null
+    },
+    {
+      "titel": "Pink Floyd - The DARK SIDE of the MOON",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-18T21:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/pink_floyd_the_dark_side_of_the_moon-62",
+      "bild": null
+    },
+    {
+      "titel": "Dschungelbuch - Das Musical",
+      "ort": "Kongresszentrum Karlsruhe",
+      "beginn": "2026-12-19",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/dschungelbuch_das_musical",
+      "bild": null
+    },
+    {
+      "titel": "PRIMA Matinee Violine",
+      "ort": "Hochschule für Musik, Genuit-Saal, Karlsruhe",
+      "beginn": "2026-12-19T11:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_matinee_violine",
+      "bild": null
+    },
+    {
+      "titel": "NEU: Fritz Fliege fliegt ins Weltall",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-19T11:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/neu_fritz_fliege_fliegt_ins_weltall-14",
+      "bild": null
+    },
+    {
+      "titel": "christmas market . Besingliches zu Weihnachten",
+      "ort": "Hemingway Lounge in Karlsruhe",
+      "beginn": "2026-12-19T11:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/christmas_market_besingliches_zu_weihnachten",
       "bild": null
     }
   ]
