@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-06",
+  "stand": "2026-12-07",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -10,235 +10,11 @@
   ],
   "termine": [
     {
-      "titel": "Ein Sternbild für Flappi",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-06T13:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/ein_sternbild_fur_flappi-97",
-      "bild": null
-    },
-    {
-      "titel": "Adventskalender",
-      "ort": "Heimatfreunde Grötzingen e.V., Karlsruhe",
-      "beginn": "2026-12-06T14:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/adventskalender-1",
-      "bild": null
-    },
-    {
-      "titel": "Wolfgang Rempfer",
-      "ort": "Galerie Kunstfachwerk N6, Karlsruhe",
-      "beginn": "2026-12-06T14:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/wolfgang_rempfer-5",
-      "bild": null
-    },
-    {
-      "titel": "Karlsruhe mit anderen Augen entdecken: Unterwegs mit Juliana Molnar",
-      "ort": "Zoologischer Stadtgarten, Karlsruhe",
-      "beginn": "2026-12-06T14:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/karlsruhe_mit_anderen_augen_entdecken-1",
-      "bild": null
-    },
-    {
-      "titel": "Die Weihnachtsgeschichte",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-06T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/die_weihnachtsgeschichte-14",
-      "bild": null
-    },
-    {
-      "titel": "Nikolaus-Special im Pfinzgaumuseum",
-      "ort": "Pfinzgaumuseum Karlsburg Durlach, Karlsruhe",
-      "beginn": "2026-12-06T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/nikolaus_special_im_pfinzgaumuseum",
-      "bild": null
-    },
-    {
-      "titel": "Finissage der Ausstellung LOTUS von Valentina Jaffé",
-      "ort": "Galerie YVONNE HOHNER CONTEMPORARY, Karlsruhe",
-      "beginn": "2026-12-06T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/finissage_der_ausstellung_lotus_von_valentina_jaffe",
-      "bild": null
-    },
-    {
-      "titel": "Adventsfahrt mit der Straßenbahn (mit Glühwein, Punsch und Lebkuchen)",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-06T15:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/adventsfahrt_mit_der_straenbahn_mit",
-      "bild": null
-    },
-    {
-      "titel": "Stapeln",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-12-06T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/stapeln-5",
-      "bild": null
-    },
-    {
-      "titel": "Kinderwerkstatt „Tierisch lustig – Auf Safari mit Martin Parr“",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-06T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kinderwerkstatt_tierisch_lustig_auf",
-      "bild": null
-    },
-    {
-      "titel": "Führung „Martin Parr. Parrathon“",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-06T15:15",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-3",
-      "bild": null
-    },
-    {
-      "titel": "Waldweihnacht im Karlsruher Hardtwald",
-      "ort": "Waldwiese hinter dem Waldklassenzimmer, Karlsruhe",
-      "beginn": "2026-12-06T15:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/waldweihnacht_im_karlsruher_hardtwald-1",
-      "bild": null
-    },
-    {
-      "titel": "Adventliche Orgelmusik",
-      "ort": "Katholische Stadtkirche St. Stephan Karlsruhe",
-      "beginn": "2026-12-06T16:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/adventliche_orgelmusik-2",
-      "bild": null
-    },
-    {
-      "titel": "European Outdoor Film Tour 26/27 - EOFT",
-      "ort": "Filmtheater Schauburg, Marienstraße 16, 76137 Karlsruhe",
-      "beginn": "2026-12-06T16:30",
-      "kategorie": "sport",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/european_outdoor_film_tour_2627_eoft-3",
-      "bild": null
-    },
-    {
-      "titel": "Der Stern von Bethlehem",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-06T17:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-11",
-      "bild": null
-    },
-    {
-      "titel": "Winterkonzert des Collegium a Rhythmicum",
-      "ort": "Evang. Lutherkirche Karlsruhe",
-      "beginn": "2026-12-06T17:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/winterkonzert_des_collegium_a_rhythmicum",
-      "bild": null
-    },
-    {
-      "titel": "Klangräume – mit Schlagzeug zum Advent",
-      "ort": "Ev. Stadtkirche Karlsruhe",
-      "beginn": "2026-12-06T17:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/klangraume_mit_schlagzeug_zum_advent",
-      "bild": null
-    },
-    {
-      "titel": "Christmas Jazz . Christoph Georgii Trio",
-      "ort": "Hemingway Lounge in Karlsruhe",
-      "beginn": "2026-12-06T18:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/christmas_jazz_christoph_georgii_trio",
-      "bild": null
-    },
-    {
-      "titel": "Prima Facie (Staatstheater entspannt)",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-12-06T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/prima_facie_staatstheater_entspannt",
-      "bild": null
-    },
-    {
-      "titel": "Die tote Stadt (Premiere)",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-06T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_tote_stadt_premiere",
-      "bild": null
-    },
-    {
-      "titel": "Freies Tanzen Karlsruhe",
-      "ort": "Anne-Frank-Haus, Karlsruhe",
-      "beginn": "2026-12-06T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/freies_tanzen_karlsruhe-142",
-      "bild": null
-    },
-    {
-      "titel": "Regenbogenhummel",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-06T18:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/regenbogenhummel",
-      "bild": null
-    },
-    {
-      "titel": "Von der Erde zum Universum",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-06T19:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/von_der_erde_zum_universum-47",
-      "bild": null
-    },
-    {
-      "titel": "Anders - Wir schenken uns nix",
-      "ort": "Kulturzentrum Tempel / Scenario Halle, Karlsruhe",
-      "beginn": "2026-12-06T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/anders_wir_schenken_uns_nix",
-      "bild": null
-    },
-    {
-      "titel": "DAS VEREINSHEIM",
-      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
-      "beginn": "2026-12-06T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/das_vereinsheim",
-      "bild": null
-    },
-    {
-      "titel": "European Outdoor Film Tour 26/27 - EOFT",
-      "ort": "Filmtheater Schauburg, Marienstraße 16, 76137 Karlsruhe",
-      "beginn": "2026-12-06T20:00",
-      "kategorie": "sport",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/european_outdoor_film_tour_2627_eoft-4",
-      "bild": null
-    },
-    {
-      "titel": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz”",
-      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
-      "beginn": "2026-12-06T20:15",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles_ohne_netz-2",
-      "bild": null
-    },
-    {
       "titel": "Wie geht es Dir? Zeichner:innen gegen Antisemitismus, Hass und Rassismus",
       "ort": "Pädagogische Hochschule Karlsruhe (PHKA)",
       "beginn": "2026-12-07",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/wie_geht_es_dir_zeichnerinnen_gegen",
-      "bild": null
-    },
-    {
-      "titel": "Der Zauberer von Oz",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-07T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-6",
       "bild": null
     },
     {
@@ -2074,14 +1850,6 @@
       "bild": null
     },
     {
-      "titel": "Was sehen wir? Raumgreifender Umbruch des Denkens: Von der Zentralperspektive zur Momentfotografie",
-      "ort": "Badischer Kunstverein, Karlsruhe",
-      "beginn": "2026-12-16T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/was_sehen_wir_raumgreifender_umbruch",
-      "bild": null
-    },
-    {
       "titel": "Adventskonzert des Fakultätschors Mathematik",
       "ort": "Gerthsen-Hörsaal, Engesserstr. 9, KIT Karlsruhe, Campus Süd",
       "beginn": "2026-12-16T19:00",
@@ -2839,6 +2607,214 @@
       "beginn": "2026-12-20T12:45",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/your_turn",
+      "bild": null
+    },
+    {
+      "titel": "Stups, die kleine Sternschnuppe",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-20T13:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/stups_die_kleine_sternschnuppe-66",
+      "bild": null
+    },
+    {
+      "titel": "Adventspilze",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-20T13:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/adventspilze-1",
+      "bild": null
+    },
+    {
+      "titel": "Adventskalender",
+      "ort": "Heimatfreunde Grötzingen e.V., Karlsruhe",
+      "beginn": "2026-12-20T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/adventskalender-2",
+      "bild": null
+    },
+    {
+      "titel": "WIE DAS KUSCHELN ERFUNDEN WURDE",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-20T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/wie_das_kuscheln_erfunden_wurde-1",
+      "bild": null
+    },
+    {
+      "titel": "Die Weihnachtsgeschichte",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-20T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/die_weihnachtsgeschichte-17",
+      "bild": null
+    },
+    {
+      "titel": "Sonntagstanz für Senioren",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-20T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/sonntagstanz_fur_senioren-1",
+      "bild": null
+    },
+    {
+      "titel": "We wish you a merry Christmas",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-20T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/we_wish_you_a_merry_christmas",
+      "bild": null
+    },
+    {
+      "titel": "Kinderwerkstatt „Schnipp Schnapp Scherenschnitt – Kunst für den Weihnachtsbaum“",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-20T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kinderwerkstatt_schnipp_schnapp_scherenschnitt-1",
+      "bild": null
+    },
+    {
+      "titel": "Führung „Martin Parr. Parrathon“",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-20T15:15",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-7",
+      "bild": null
+    },
+    {
+      "titel": "Bu sözler bizim – Die Worte gehören uns",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2026-12-20T16:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/bu_sozler_bizim_die_worte_gehoren_uns-10",
+      "bild": null
+    },
+    {
+      "titel": "Der Stern von Bethlehem",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-20T17:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-16",
+      "bild": null
+    },
+    {
+      "titel": "Klänge der Hoffnung – Lichterzeit mit Harfe und Klarinette",
+      "ort": "Ev. Stadtkirche Karlsruhe",
+      "beginn": "2026-12-20T17:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/klange_der_hoffnung_lichterzeit_mit",
+      "bild": null
+    },
+    {
+      "titel": "Der rote Fächer",
+      "ort": "Jakobus-Theater im Theaterhaus Karlsruhe",
+      "beginn": "2026-12-20T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_rote_facher-1",
+      "bild": null
+    },
+    {
+      "titel": "CHAOSTHEATER OROPAX",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2026-12-20T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/chaostheater_oropax",
+      "bild": null
+    },
+    {
+      "titel": "La-La-Lametta",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2026-12-20T18:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-5",
+      "bild": null
+    },
+    {
+      "titel": "Macbeth",
+      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
+      "beginn": "2026-12-20T18:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/macbeth-3",
+      "bild": null
+    },
+    {
+      "titel": "We wish you a merry Christmas",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-20T18:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/we_wish_you_a_merry_christmas-1",
+      "bild": null
+    },
+    {
+      "titel": "Kirchenkonzert",
+      "ort": "Auferstehungskirche Rüppurr, Karlsruhe",
+      "beginn": "2026-12-20T18:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/kirchenkonzert",
+      "bild": null
+    },
+    {
+      "titel": "Musik & Kosmos: \"Stars of Classic\"",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-20T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/musik_kosmos_stars_of_classic-60",
+      "bild": null
+    },
+    {
+      "titel": "MENTAL CRUELTY",
+      "ort": "Substage Karlsruhe e.V.",
+      "beginn": "2026-12-20T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/mental_cruelty",
+      "bild": null
+    },
+    {
+      "titel": "TANIA GIANNOULI + NILS PETTER MOLVÆR",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2026-12-20T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/tania_giannouli_nils_petter_molvr",
+      "bild": null
+    },
+    {
+      "titel": "Are Women People?",
+      "ort": "Orgelfabrik Durlach, Karlsruhe",
+      "beginn": "2026-12-20T19:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/are_women_people-1",
+      "bild": null
+    },
+    {
+      "titel": "Are Women People?",
+      "ort": "Orgelfabrik Halle, Karlsruhe",
+      "beginn": "2026-12-20T19:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/are_women_people",
+      "bild": null
+    },
+    {
+      "titel": "Bu sözler bizim – Die Worte gehören uns",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2026-12-21T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/bu_sozler_bizim_die_worte_gehoren_uns-11",
+      "bild": null
+    },
+    {
+      "titel": "Der Zauberer von Oz",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-21T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-16",
+      "bild": null
+    },
+    {
+      "titel": "BLB4Teacher",
+      "ort": "Badische Landesbibliothek, Karlsruhe",
+      "beginn": "2026-12-21T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/blb4teacher-3",
       "bild": null
     }
   ]
