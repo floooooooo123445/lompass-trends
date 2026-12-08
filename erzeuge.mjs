@@ -423,6 +423,27 @@ function hatJson(text) {
   return text.includes('{') && text.lastIndexOf('}') > text.indexOf('{');
 }
 
+// Runde 67 (08.12.2026) — der Monatslauf endete wieder mit „Antwort ohne JSON
+// (stop_reason tool_use)" und leerem Text: die Antwort trug keinen eigenen
+// `tool_use`-Block. Die Websuche (Version 20260209 filtert in einer
+// Code-Umgebung beim Anbieter) kann einen `server_tool_use` ohne Ergebnis offen
+// lassen; der wird wie `pause_turn` fortgesetzt — die Antwort anhängen, ohne
+// neue Nachricht. Das Protokoll nennt seither die Blockarten jeder Antwort, die
+// nicht fertig ist (`bloeckeVon`).
+function offeneServerWerkzeuge(inhalt) {
+  const beantwortet = new Set(
+    inhalt.filter((block) => istObjekt(block) && typeof block.tool_use_id === 'string').map((block) => block.tool_use_id),
+  );
+  return inhalt.filter((block) => istObjekt(block) && block.type === 'server_tool_use' && !beantwortet.has(block.id));
+}
+
+export function bloeckeVon(daten) {
+  const inhalt = Array.isArray(daten?.content) ? daten.content : [];
+  return inhalt
+    .map((block) => (istObjekt(block) ? (typeof block.name === 'string' ? `${block.type}:${block.name}` : String(block.type)) : typeof block))
+    .join(', ');
+}
+
 export function naechsterSchritt(nachrichten, daten) {
   const inhalt = Array.isArray(daten?.content) ? daten.content : [];
   const mitAntwort = [...nachrichten, { role: 'assistant', content: inhalt }];
@@ -441,6 +462,9 @@ export function naechsterSchritt(nachrichten, daten) {
         },
       ],
     };
+  }
+  if (daten?.stop_reason === 'tool_use' && offeneServerWerkzeuge(inhalt).length > 0) {
+    return { art: 'weiter', nachrichten: mitAntwort };
   }
   const text = inhalt
     .filter((block) => istObjekt(block) && block.type === 'text' && typeof block.text === 'string')
@@ -482,13 +506,13 @@ async function frageAnthropic(schluessel, monat, inhalt = auftrag(monat), domain
     const schritt = naechsterSchritt(nachrichten, daten);
     if (schritt.art === 'fertig') return schritt.text;
     if (schritt.art === 'weiter') {
-      if (daten?.stop_reason !== 'pause_turn') console.log(`Runde ${runde + 1}: stop_reason ${daten?.stop_reason}, offene Werkzeuge beantwortet.`);
+      if (daten?.stop_reason !== 'pause_turn') console.log(`Runde ${runde + 1}: stop_reason ${daten?.stop_reason}, weiter (${bloeckeVon(daten)}).`);
       nachrichten = schritt.nachrichten;
       continue;
     }
     // Runde 39: Die vierte Probe endete mit Text ohne JSON. Dann geht dieselbe
     // Unterhaltung weiter mit der Bitte um nur das JSON.
-    console.log(`Antwort ohne JSON (stop_reason ${daten?.stop_reason}): ${schritt.text.slice(0, 800)}`);
+    console.log(`Antwort ohne JSON (stop_reason ${daten?.stop_reason}; Blöcke ${bloeckeVon(daten)}): ${schritt.text.slice(0, 800)}`);
     if (nachgefragt === NACHFRAGEN_MAX) return schritt.text;
     nachgefragt += 1;
     nachrichten = schritt.nachrichten;
