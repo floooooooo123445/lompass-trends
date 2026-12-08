@@ -415,7 +415,12 @@ async function holeMitWiederholung(adresse, optionen) {
 // Code-Umgebung), geht seine Kennung mit jeder weiteren Frage mit.
 const RUNDEN_MAX = 10;
 const NACHFRAGEN_MAX = 2;
-const NUR_JSON = 'Antworte jetzt nur mit dem JSON im verlangten Format, ohne Text davor oder danach. Answer now with the JSON only.';
+// Runde 67 (08.12.2026) — der Monatslauf endete ohne Text: Das Modell schreibt
+// Text zwischen Werkzeugaufrufen als Fortschrittsblock (`thinking`, ohne
+// Inhalt zurückgegeben), auch ein JSON, auf das noch eine Suche folgen sollte.
+// Die Bitte nennt deshalb die Suchen oben und das ganze JSON.
+const NUR_JSON =
+  'Antworte jetzt nur mit dem JSON im verlangten Format, vollständig, mit allen Trends aus deinen Suchen oben, ohne Text davor oder danach. Answer now with the complete JSON only, with all trends from your searches above.';
 const KEIN_WERKZEUG =
   'Dieses Werkzeug gibt es hier nicht; nutze nur web_search und antworte danach nur mit dem JSON. This tool does not exist here; use web_search only, then answer with the JSON only.';
 
@@ -700,6 +705,26 @@ async function lauf(probe = null) {
   }
   const jetzt = new Date();
   const monat = jetzt.toISOString().slice(0, 7);
+  // Runde 67 (08.12.2026) — **ein zweiter Versuch.** Der Lauf vom 08.12. brachte
+  // nach der Bitte um nur das JSON keinen Trend, die Probe eine Stunde davor
+  // vier. Bleibt im ersten Versuch nichts Brauchbares, fragt der Job einmal neu,
+  // mit frischer Unterhaltung; das Protokoll zeigt, woran der erste scheiterte.
+  let fehler = null;
+  for (let versuch = 1; versuch <= VERSUCHE_MAX; versuch += 1) {
+    try {
+      await einVersuch(schluessel, monat, jetzt, probe);
+      return;
+    } catch (grund) {
+      fehler = grund;
+      console.log(`Versuch ${versuch}: ${grund.message}`);
+    }
+  }
+  throw fehler;
+}
+
+const VERSUCHE_MAX = 2;
+
+async function einVersuch(schluessel, monat, jetzt, probe) {
   const roh = jsonAus(await frageAnthropic(schluessel, monat));
   await videosErgaenzen(schluessel, monat, roh);
 
@@ -715,8 +740,9 @@ async function lauf(probe = null) {
   });
   if (vorab === null) {
     // Runde 39: In der Probe zeigt das Protokoll, woran es lag — die rohe Antwort
-    // (ohne Schlüssel) und je Trend der erste Grund, aus dem er fiel.
-    if (probe !== null) console.log(probeBefund(roh));
+    // (ohne Schlüssel) und je Trend der erste Grund, aus dem er fiel. Seit
+    // Runde 67 auch im vollen Lauf (die Antwort des Modells trägt nichts Geheimes).
+    console.log(probeBefund(roh));
     throw new Error('Die Antwort trägt keinen brauchbaren Trend.');
   }
 
