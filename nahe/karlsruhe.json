@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-07",
+  "stand": "2026-12-08",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,134 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Wie geht es Dir? Zeichner:innen gegen Antisemitismus, Hass und Rassismus",
-      "ort": "Pädagogische Hochschule Karlsruhe (PHKA)",
-      "beginn": "2026-12-07",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/wie_geht_es_dir_zeichnerinnen_gegen",
-      "bild": null
-    },
-    {
-      "titel": "Die Lebensweisen - eine Generation steuert auf die Rente zu",
-      "ort": "Kulturküche Karlsruhe",
-      "beginn": "2026-12-07T17:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/die_lebensweisen_eine_generation_steuert-4",
-      "bild": null
-    },
-    {
-      "titel": "Öffentliche Entzündung der 4. Chanukka-Kerze auf dem Marktplatz",
-      "ort": "Auf dem Marktplatz, Karlsruhe",
-      "beginn": "2026-12-07T18:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/offentliche_entzundung_der_4_chanukka-1",
-      "bild": null
-    },
-    {
-      "titel": "Nicht privat - Häusliche Gewalt geht uns alle an",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-07T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/nicht_privat_hausliche_gewalt_geht_uns_alle_an",
-      "bild": null
-    },
-    {
-      "titel": "Resilienz der Energieversorgung",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-07T18:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/resilienz_der_energieversorgung",
-      "bild": null
-    },
-    {
-      "titel": "PRIMA Abend Klavier",
-      "ort": "Hochschule für Musik, Genuit-Saal, Karlsruhe",
-      "beginn": "2026-12-07T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_klavier-5",
-      "bild": null
-    },
-    {
-      "titel": "7. Alumni Konzert",
-      "ort": "Hochschule für Musik Karlsruhe, CampusOne, Wolfgang-Rihm-Forum",
-      "beginn": "2026-12-07T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/7_alumni_konzert",
-      "bild": null
-    },
-    {
-      "titel": "Singer Club Feierabendchor",
-      "ort": "Ziegler Saal Restaurant Akropolis, Karlsruhe",
-      "beginn": "2026-12-07T19:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/singer_club_feierabendchor-30",
-      "bild": null
-    },
-    {
-      "titel": "Kinderballett – Der Nussknacker",
-      "ort": "Konzerthaus / Kongresszentrum Karlsruhe",
-      "beginn": "2026-12-08",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/kinderballett_der_nussknacker",
-      "bild": null
-    },
-    {
-      "titel": "Der Zauberer von Oz",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-08T09:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-7",
-      "bild": null
-    },
-    {
-      "titel": "Leggiamo i giornali",
-      "ort": "Centro = Schul- und Kulturzentrum der Deutsch-Italienischen Gesellschaft e.V. Karlsruhe",
-      "beginn": "2026-12-08T10:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/leggiamo_i_giornali",
-      "bild": null
-    },
-    {
-      "titel": "Sprechstunde: Einfach digital!",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-08T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/sprechstunde_einfach_digital-61",
-      "bild": null
-    },
-    {
-      "titel": "Der Zauberer von Oz",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-08T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-8",
-      "bild": null
-    },
-    {
-      "titel": "Seniorenweihnachtsfeier",
-      "ort": "Festhalle Durlach, Karlsruhe",
-      "beginn": "2026-12-08T14:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/seniorenweihnachtsfeier-1",
-      "bild": null
-    },
-    {
-      "titel": "Experimente (5–7 Jahre): Licht",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-08T14:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/experimente_57_jahre_licht",
-      "bild": null
-    },
-    {
-      "titel": "Experimente (5–7 Jahre): Licht",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-08T15:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/experimente_57_jahre_licht-1",
-      "bild": null
-    },
     {
       "titel": "Buchclub Buchtipps - zu Gast in Durlach -",
       "ort": "Stadtbibliothek Karlsruhe, Stadtteilbibliothek Durlach",
@@ -207,14 +79,6 @@
       "beginn": "2026-12-08T18:00",
       "kategorie": "konzert",
       "quelle": "https://kalender.karlsruhe.de/db/termine/musik/stimmen_verbinden_stimm_werkstatt_fur_frauen-1",
-      "bild": null
-    },
-    {
-      "titel": "Die Seidenstraße",
-      "ort": "vhs Karlsruhe",
-      "beginn": "2026-12-08T18:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/die_seidenstrae",
       "bild": null
     },
     {
@@ -647,6 +511,14 @@
       "beginn": "2026-12-10T17:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/onleihe_sprechstunde-181",
+      "bild": null
+    },
+    {
+      "titel": "Noble Prize Special: \"Chasing the Ghost Particle\" (in English)",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-10T17:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/noble_prize_special_chasing_the_ghost",
       "bild": null
     },
     {
@@ -1138,6 +1010,14 @@
       "bild": null
     },
     {
+      "titel": "blasenwerf / Von Ranzmayr",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-12T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/blasenwerf_von_ranzmayr",
+      "bild": null
+    },
+    {
       "titel": "Aurora - Wunder des Nordlichts",
       "ort": "Karlsruhe",
       "beginn": "2026-12-12T19:00",
@@ -1474,6 +1354,14 @@
       "bild": null
     },
     {
+      "titel": "Ein Tabou-Abend mit Ulrich TUKUR ohne Tabus",
+      "ort": "Tabou-Lounge – Weinbrenner-Caveau, Karlsruhe",
+      "beginn": "2026-12-13T18:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/ein_tabou_abend_mit_ulrich_tukur_ohne_tabus",
+      "bild": null
+    },
+    {
       "titel": "Disco Queen - Im Fieber der 70er",
       "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
       "beginn": "2026-12-13T18:30",
@@ -1687,6 +1575,14 @@
       "beginn": "2026-12-15T18:30",
       "kategorie": "sonstiges",
       "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/checkpoint_karlsruhe15122026n",
+      "bild": null
+    },
+    {
+      "titel": "Weihnukka mit Tatjana Davis und Alexander Estis",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-15T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnukka_mit_tatjana_davis_und_alexander_estis",
       "bild": null
     },
     {
@@ -2202,6 +2098,14 @@
       "bild": null
     },
     {
+      "titel": "blasenwerf / Videoscreening",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-18T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/blasenwerf_videoscreening",
+      "bild": null
+    },
+    {
       "titel": "Black Marble - Die Erde bei Nacht",
       "ort": "Karlsruhe",
       "beginn": "2026-12-18T19:00",
@@ -2471,6 +2375,14 @@
       "beginn": "2026-12-19T18:30",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/souvenir_premiere",
+      "bild": null
+    },
+    {
+      "titel": "blasenwerf / Der CIRCUS3000-WALTZ",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-19T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/blasenwerf_der_circus3000_waltz",
       "bild": null
     },
     {
@@ -2754,6 +2666,14 @@
       "bild": null
     },
     {
+      "titel": "blasenwerf / Lesung ONDINE DIETZ",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-20T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/blasenwerf_lesung_ondine_dietz",
+      "bild": null
+    },
+    {
       "titel": "Musik & Kosmos: \"Stars of Classic\"",
       "ort": "Karlsruhe",
       "beginn": "2026-12-20T19:00",
@@ -2815,6 +2735,22 @@
       "beginn": "2026-12-21T14:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/blb4teacher-3",
+      "bild": null
+    },
+    {
+      "titel": "PRIMA Abend Gesang „Bereite dich, Zion“ Gesang zum Advent",
+      "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
+      "beginn": "2026-12-21T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_gesang_bereite_dich_zion_gesang_zum_advent",
+      "bild": null
+    },
+    {
+      "titel": "Sprechstunde: Einfach digital!",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-22T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/sprechstunde_einfach_digital-63",
       "bild": null
     }
   ]
