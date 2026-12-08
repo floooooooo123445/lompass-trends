@@ -22,6 +22,17 @@
 //   node erzeuge.mjs --creator -     liest `{ plattform, antwort }` von stdin
 //                                    und schreibt den Creator, den der Job aus
 //                                    dieser oEmbed-Antwort nimmt (ohne Netz)
+//   node erzeuge.mjs --schritt -     liest `{ nachrichten, antwort }` von stdin
+//                                    und schreibt den nächsten Schritt der
+//                                    Unterhaltung (Stufe 999, ohne Netz)
+//   node erzeuge.mjs --inhaltmonat <Zeitpunkt>
+//                                    schreibt den Monat des Inhalts eines
+//                                    Laufs zu diesem Zeitpunkt (Stufe 999)
+//
+// Stufe 999 (08.12.2026): Die Datei trägt `inhaltMonat` — den Monat, aus dem
+// die Trends stammen (die App nennt ihn in der Überschrift); und die Schleife
+// der Unterhaltung beantwortet `tool_use` und setzt `pause_turn` fort (der Lauf
+// vom 02.12.2026 brach mit 400 ab, siehe `naechsterSchritt`).
 //
 // **Die Regeln sind eine Kopie** von `src/domain/trends-datei.ts` in der App.
 // Der Test `src/domain/__tests__/trends-datei-vorlage.test.ts` im Hauptrepo
@@ -231,6 +242,23 @@ function pruefeTrendListe(wert, bis = null) {
   return trends;
 }
 
+// Stufe 999 — der Monat des Inhalts, dieselbe Regel wie `inhaltMonatAus` in
+// `src/domain/trends-datei.ts`: ein Monat `JJJJ-MM`, nicht nach `monat`.
+// „bei „trends" hat es die Überschrift „trends im november" aber es werden mir
+// trends vom oktober angezeigt" (der Nutzer, 08.12.2026)
+function inhaltMonatAus(wert, monat) {
+  return typeof wert === 'string' && MONAT.test(wert) && wert <= monat ? wert : null;
+}
+
+/**
+ * Stufe 999 — der Monat, aus dem die Trends eines Laufs stammen: gefragt wird
+ * nach den letzten vier Wochen, ihre Mitte liegt 14 Tage vor dem Lauf. Am 1.
+ * Dezember ist das der November, bei einem Lauf von Hand am 20. der Dezember.
+ */
+function inhaltMonatVon(jetzt) {
+  return new Date(jetzt.getTime() - 14 * 24 * 60 * 60 * 1000).toISOString().slice(0, 7);
+}
+
 function pruefeDatei(json) {
   if (!istObjekt(json) || json.version !== GRENZEN.version) {
     return null;
@@ -251,9 +279,12 @@ function pruefeDatei(json) {
   }
   // Stufe 528 — das optionale Feld `playlists`; leer steht es nicht da.
   const playlists = pruefePlaylists(json.playlists);
+  // Stufe 999 — der Monat des Inhalts, optional; ein schiefer fällt allein.
+  const inhaltMonat = inhaltMonatAus(json.inhaltMonat, json.monat);
   return {
     version: 1,
     monat: json.monat,
+    ...(inhaltMonat === null ? {} : { inhaltMonat }),
     erzeugtAm: json.erzeugtAm,
     plattformen: { tiktok, instagram },
     ...(playlists.length === 0 ? {} : { playlists }),
@@ -363,13 +394,71 @@ async function holeMitWiederholung(adresse, optionen) {
   }
 }
 
+// Stufe 999 — **die Schleife der Unterhaltung.** Der Lauf vom 02.12.2026
+// brach ab: erst „Antwort ohne JSON (stop_reason tool_use)", dann 400
+// „tool_use ids were found without tool_result blocks". Die Antwort trug einen
+// `tool_use`-Block, und die Schleife hängte dahinter nur die Bitte um JSON —
+// die API verlangt aber direkt nach jedem `tool_use` sein `tool_result`.
+// Seither entscheidet `naechsterSchritt` (rein, ohne Netz; der Test im
+// Hauptrepo ruft ihn über `--schritt -`):
+//
+// - `pause_turn` (die Websuche hat eine lange Runde unterbrochen): die Antwort
+//   anhängen und ohne neue Nachricht weiterfragen — der Anbieter setzt fort;
+// - offene `tool_use`-Blöcke (`stop_reason` `tool_use`): die Antwort anhängen
+//   und je Block ein `tool_result` mit `is_error` — der Job führt selbst kein
+//   Werkzeug aus, die Websuche läuft beim Anbieter; die Nachricht trägt nur
+//   diese Ergebnisse;
+// - Text mit JSON: fertig;
+// - Text ohne JSON: um nur das JSON bitten (Runde 39), höchstens zweimal.
+//
+// Trägt eine Antwort einen `container` (die Websuche filtert in einer
+// Code-Umgebung), geht seine Kennung mit jeder weiteren Frage mit.
+const RUNDEN_MAX = 10;
+const NACHFRAGEN_MAX = 2;
+const NUR_JSON = 'Antworte jetzt nur mit dem JSON im verlangten Format, ohne Text davor oder danach. Answer now with the JSON only.';
+const KEIN_WERKZEUG =
+  'Dieses Werkzeug gibt es hier nicht; nutze nur web_search und antworte danach nur mit dem JSON. This tool does not exist here; use web_search only, then answer with the JSON only.';
+
+function hatJson(text) {
+  return text.includes('{') && text.lastIndexOf('}') > text.indexOf('{');
+}
+
+export function naechsterSchritt(nachrichten, daten) {
+  const inhalt = Array.isArray(daten?.content) ? daten.content : [];
+  const mitAntwort = [...nachrichten, { role: 'assistant', content: inhalt }];
+  if (daten?.stop_reason === 'pause_turn') {
+    return { art: 'weiter', nachrichten: mitAntwort };
+  }
+  const offen = inhalt.filter((block) => istObjekt(block) && block.type === 'tool_use');
+  if (offen.length > 0) {
+    return {
+      art: 'weiter',
+      nachrichten: [
+        ...mitAntwort,
+        {
+          role: 'user',
+          content: offen.map((block) => ({ type: 'tool_result', tool_use_id: block.id, is_error: true, content: KEIN_WERKZEUG })),
+        },
+      ],
+    };
+  }
+  const text = inhalt
+    .filter((block) => istObjekt(block) && block.type === 'text' && typeof block.text === 'string')
+    .map((block) => block.text)
+    .join('');
+  if (hatJson(text)) {
+    return { art: 'fertig', text };
+  }
+  return { art: 'nachfragen', text, nachrichten: [...mitAntwort, { role: 'user', content: NUR_JSON }] };
+}
+
 // Runde 39: `inhalt` und `domains` für den zweiten Schritt (Videos je Trend),
 // sonst wie bisher der Auftrag des Monats ohne Domänen-Grenze.
 async function frageAnthropic(schluessel, monat, inhalt = auftrag(monat), domains = null) {
-  const nachrichten = [{ role: 'user', content: inhalt }];
-  // `pause_turn`: Die Websuche hat eine lange Runde unterbrochen — dieselbe
-  // Unterhaltung geht weiter, höchstens dreimal.
-  for (let runde = 0; runde < 4; runde += 1) {
+  let nachrichten = [{ role: 'user', content: inhalt }];
+  let behaelter = null;
+  let nachgefragt = 0;
+  for (let runde = 0; runde < RUNDEN_MAX; runde += 1) {
     const antwort = await holeMitWiederholung(ANTHROPIC, {
       method: 'POST',
       headers: {
@@ -381,6 +470,7 @@ async function frageAnthropic(schluessel, monat, inhalt = auftrag(monat), domain
         model: MODELL,
         max_tokens: 16000,
         tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: domains ? VIDEO_SUCHEN_MAX : SUCHEN_MAX, ...(domains ? { allowed_domains: domains } : {}) }],
+        ...(behaelter === null ? {} : { container: behaelter }),
         messages: nachrichten,
       }),
     });
@@ -388,23 +478,22 @@ async function frageAnthropic(schluessel, monat, inhalt = auftrag(monat), domain
       throw new Error(`Anthropic antwortet ${antwort.status}: ${(await antwort.text()).slice(0, 300)}`);
     }
     const daten = await antwort.json();
-    if (daten.stop_reason === 'pause_turn') {
-      nachrichten.push({ role: 'assistant', content: daten.content });
+    if (typeof daten?.container?.id === 'string') behaelter = daten.container.id;
+    const schritt = naechsterSchritt(nachrichten, daten);
+    if (schritt.art === 'fertig') return schritt.text;
+    if (schritt.art === 'weiter') {
+      if (daten?.stop_reason !== 'pause_turn') console.log(`Runde ${runde + 1}: stop_reason ${daten?.stop_reason}, offene Werkzeuge beantwortet.`);
+      nachrichten = schritt.nachrichten;
       continue;
     }
-    const text = daten.content
-      .filter((block) => block.type === 'text')
-      .map((block) => block.text)
-      .join('');
     // Runde 39: Die vierte Probe endete mit Text ohne JSON. Dann geht dieselbe
-    // Unterhaltung einmal weiter mit der Bitte um nur das JSON.
-    if (text.includes('{') && text.lastIndexOf('}') > text.indexOf('{')) return text;
-    console.log(`Antwort ohne JSON (stop_reason ${daten.stop_reason}): ${text.slice(0, 800)}`);
-    if (runde === 3) return text;
-    nachrichten.push({ role: 'assistant', content: daten.content });
-    nachrichten.push({ role: 'user', content: 'Antworte jetzt nur mit dem JSON im verlangten Format, ohne Text davor oder danach. Answer now with the JSON only.' });
+    // Unterhaltung weiter mit der Bitte um nur das JSON.
+    console.log(`Antwort ohne JSON (stop_reason ${daten?.stop_reason}): ${schritt.text.slice(0, 800)}`);
+    if (nachgefragt === NACHFRAGEN_MAX) return schritt.text;
+    nachgefragt += 1;
+    nachrichten = schritt.nachrichten;
   }
-  throw new Error('Die Websuche kam in vier Runden nicht zu Ende.');
+  throw new Error(`Die Websuche kam in ${RUNDEN_MAX} Runden nicht zu Ende.`);
 }
 
 function jsonAus(text) {
@@ -593,6 +682,8 @@ async function lauf(probe = null) {
   const vorab = pruefeDatei({
     version: 1,
     monat,
+    // Stufe 999 — der Monat des Inhalts für die Überschrift der App.
+    inhaltMonat: inhaltMonatVon(jetzt),
     erzeugtAm: jetzt.toISOString(),
     plattformen: { tiktok: roh.tiktok, instagram: roh.instagram },
     // Stufe 528
@@ -663,6 +754,18 @@ async function auftragAusgeben() {
   process.stdout.write(auftrag(process.argv[3] ?? new Date().toISOString().slice(0, 7)));
 }
 
+// Stufe 999 — der nächste Schritt der Unterhaltung zu `{ nachrichten, antwort }`
+// von stdin, und der Monat des Inhalts zu einem Zeitpunkt; beides ohne Netz,
+// für den Test im Hauptrepo.
+async function schrittStdin() {
+  const { nachrichten, antwort } = JSON.parse(readFileSync(0, 'utf8'));
+  process.stdout.write(JSON.stringify(naechsterSchritt(nachrichten, antwort)));
+}
+
+async function inhaltMonatAusgeben() {
+  process.stdout.write(inhaltMonatVon(new Date(process.argv[3] ?? Date.now())));
+}
+
 const ablauf =
   process.argv[2] === '--pruefe'
     ? pruefeStdin()
@@ -670,9 +773,13 @@ const ablauf =
       ? creatorStdin()
       : process.argv[2] === '--auftrag'
         ? auftragAusgeben()
-        : process.argv[2] === '--probe'
-          ? lauf(process.argv[3] ?? '')
-          : lauf();
+        : process.argv[2] === '--schritt'
+          ? schrittStdin()
+          : process.argv[2] === '--inhaltmonat'
+            ? inhaltMonatAusgeben()
+            : process.argv[2] === '--probe'
+              ? lauf(process.argv[3] ?? '')
+              : lauf();
 ablauf.catch((fehler) => {
   console.error(fehler instanceof Error ? fehler.message : fehler);
   process.exit(1);
