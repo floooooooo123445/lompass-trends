@@ -1,146 +1,271 @@
 {
   "version": 1,
-  "monat": "2026-11",
-  "erzeugtAm": "2026-11-01T22:06:52.646Z",
+  "monat": "2026-12",
+  "inhaltMonat": "2026-11",
+  "erzeugtAm": "2026-12-08T20:24:34.559Z",
   "plattformen": {
     "tiktok": [
       {
-        "id": "costume-loading",
+        "id": "i-am-so-sorry-fotokarussell",
         "bereich": "format",
         "titel": {
-          "de": "Costume loading: Kostüm-Reveal",
-          "en": "Costume loading: costume reveal"
+          "de": "„I am soooo sorry“-Fotokarussell",
+          "en": "“I am soooo sorry” photo carousel"
         },
         "beschreibung": {
-          "de": "Man filmt sich in Alltagskleidung, blendet „costume loading“ ein, friert das Bild ein und schneidet beim Bass-Drop auf das fertige Halloween-Kostüm.",
-          "en": "Creators film themselves in everyday clothes, add “costume loading”, freeze the frame and cut to the finished Halloween costume on the bass drop."
+          "de": "Ein Foto-Karussell beginnt mit einem KI-geschönten Bild und zeigt beim Weiterwischen Schritt für Schritt das ungeschönte Original, unterlegt mit dem Sound „I am soooo sorry“.",
+          "en": "A photo carousel opens with an AI-polished picture and swipe by swipe shows the unedited original, set to the sound “I am soooo sorry”."
         },
-        "quelle": "https://www.berliner-zeitung.de/article/halloween-am-samstag-und-noch-kein-kostuem-diese-tiktok-looks-schafft-man-in-zwei-stunden-10547016",
-        "quelleName": "Berliner Zeitung",
-        "quelleDatum": "2026-10-30",
+        "quelle": "https://www.heute.at/s/viral-auf-tiktok-darum-entschuldigen-sich-jetzt-alle-120283170",
+        "quelleName": "heute.at",
+        "quelleDatum": "2026-11-17",
         "videos": [
           {
             "plattform": "youtube",
-            "url": "https://www.youtube.com/shorts/eud7CE6MsB8",
-            "id": "eud7CE6MsB8",
-            "creator": "Madie P"
+            "url": "https://www.youtube.com/shorts/nGztHuzpw-0",
+            "id": "nGztHuzpw-0",
+            "creator": "DrDoomStark"
           },
           {
             "plattform": "youtube",
-            "url": "https://www.youtube.com/shorts/Gw_teR1vZCM",
-            "id": "Gw_teR1vZCM",
-            "creator": "Jebadits"
+            "url": "https://www.youtube.com/shorts/h2ToxiLMTgk",
+            "id": "h2ToxiLMTgk",
+            "creator": "Ocean Donut"
           },
           {
             "plattform": "youtube",
-            "url": "https://www.youtube.com/shorts/L9L15ziLBIQ",
-            "id": "L9L15ziLBIQ",
-            "creator": "TopRanking"
+            "url": "https://www.youtube.com/watch?v=SQPRKuHuCIQ",
+            "id": "SQPRKuHuCIQ",
+            "creator": "MrToucan Explains Memes"
           }
         ]
       },
       {
-        "id": "ramalama-walk",
-        "bereich": "bewegung",
+        "id": "silent-walking",
+        "bereich": "verhalten",
         "titel": {
-          "de": "Ramalama-Walk",
-          "en": "Ramalama walk"
+          "de": "Silent Walking",
+          "en": "Silent walking"
         },
         "beschreibung": {
-          "de": "Halloween-Kostüm-Walk zum Song „Ramalama (Bang Bang)“ von Róisín Murphy: Beim Refrain steht das ganze Kostüm im Bild.",
-          "en": "A Halloween costume walk to Róisín Murphy's “Ramalama (Bang Bang)”, where the full costume appears in frame when the chorus starts."
+          "de": "Unter #SilentWalking zeigen Creator Spaziergänge von 30 bis 60 Minuten ohne Musik, Podcast, Telefonat oder Blick aufs Display und berichten, wie sich das anfühlt.",
+          "en": "Under #SilentWalking, creators film 30 to 60 minute walks without music, podcasts, calls or screens and talk about how it feels."
         },
-        "quelle": "https://www.berliner-zeitung.de/article/halloween-am-samstag-und-noch-kein-kostuem-diese-tiktok-looks-schafft-man-in-zwei-stunden-10547016",
-        "quelleName": "Berliner Zeitung",
-        "quelleDatum": "2026-10-30",
+        "quelle": "https://www.heute.at/s/neuer-tiktok-hype-darum-gehen-nun-alle-stumm-spazieren-120283677",
+        "quelleName": "heute.at",
+        "quelleDatum": "2026-11-18",
         "videos": [
           {
             "plattform": "youtube",
-            "url": "https://www.youtube.com/shorts/2oA1TRf4VYk",
-            "id": "2oA1TRf4VYk",
-            "creator": "am curious 🤔"
+            "url": "https://www.youtube.com/watch?v=eu7PmpydngI",
+            "id": "eu7PmpydngI",
+            "creator": "Rob & Sherry's Country Living Homestead"
           },
           {
             "plattform": "youtube",
-            "url": "https://www.youtube.com/shorts/26TTOaRPs74",
-            "id": "26TTOaRPs74",
-            "creator": "ZACK FAHMY"
+            "url": "https://www.youtube.com/watch?v=sx7G0z-aq-Y",
+            "id": "sx7G0z-aq-Y",
+            "creator": "FOX 26 Houston"
           },
           {
             "plattform": "youtube",
-            "url": "https://www.youtube.com/shorts/VJ-uVIB-lbY",
-            "id": "VJ-uVIB-lbY",
-            "creator": "Teastcommentz"
+            "url": "https://www.youtube.com/watch?v=Y0ogJ2BoH4w",
+            "id": "Y0ogJ2BoH4w",
+            "creator": "Healthy Life Sphere"
           },
           {
             "plattform": "tiktok",
-            "url": "https://www.tiktok.com/@sisa_solymosyova/video/7696235885234457878",
-            "id": "7696235885234457878",
+            "url": "https://www.tiktok.com/@dearmedia/video/7218666267048185131",
+            "id": "7218666267048185131",
             "creator": null
           },
           {
             "plattform": "tiktok",
-            "url": "https://www.tiktok.com/@theycallmekara8/video/7568571619354938654",
-            "id": "7568571619354938654",
+            "url": "https://www.tiktok.com/@cnnindonesia/video/7421075821990825223",
+            "id": "7421075821990825223",
             "creator": null
           }
         ]
       },
       {
-        "id": "pumpkin-head-illusion",
-        "bereich": "format",
+        "id": "weihnachtshits-als-tiktok-sound",
+        "bereich": "sound",
         "titel": {
-          "de": "Kürbis-Kopf-Illusion",
-          "en": "Pumpkin head illusion"
+          "de": "Weihnachtshits als TikTok-Sounds",
+          "en": "Christmas hits as TikTok sounds"
         },
         "beschreibung": {
-          "de": "Statt eines Kostüms sitzt per Kameraperspektive ein Kürbis scheinbar anstelle des Kopfs einer Person, ein Halloween-Format auf TikTok.",
-          "en": "Instead of a costume, camera perspective makes a pumpkin appear in place of a person's head, a Halloween format on TikTok."
+          "de": "In der Adventszeit laufen „All I Want for Christmas Is You“ und „Last Christmas“ wieder als Sound in Memes, Couple- und Holiday-Vlogs sowie Dance-Videos.",
+          "en": "In Advent, “All I Want for Christmas Is You” and “Last Christmas” are back as sounds in memes, couple and holiday vlogs and dance videos."
         },
-        "quelle": "https://www.berliner-zeitung.de/article/halloween-am-samstag-und-noch-kein-kostuem-diese-tiktok-looks-schafft-man-in-zwei-stunden-10547016",
-        "quelleName": "Berliner Zeitung",
-        "quelleDatum": "2026-10-30",
+        "quelle": "https://www.familie.de/familienleben/nostalgie-trifft-tiktok-diese-weihnachtshits-hoert-gen-z--01KC19GK96FTY6MKZ179AAB2R3",
+        "quelleName": "familie.de",
+        "quelleDatum": "2026-12-06",
         "videos": [
           {
             "plattform": "youtube",
-            "url": "https://www.youtube.com/shorts/uWJDlyQyWqo",
-            "id": "uWJDlyQyWqo",
-            "creator": "Clip Orbit"
+            "url": "https://www.youtube.com/shorts/d6QOdT0IIpk",
+            "id": "d6QOdT0IIpk",
+            "creator": "DiLi Play"
           },
           {
             "plattform": "youtube",
-            "url": "https://www.youtube.com/shorts/jFCbEVqscgw",
-            "id": "jFCbEVqscgw",
-            "creator": "Where Is Briggs"
+            "url": "https://www.youtube.com/shorts/kcf5DYMSOjA",
+            "id": "kcf5DYMSOjA",
+            "creator": "Nikoork"
+          },
+          {
+            "plattform": "youtube",
+            "url": "https://www.youtube.com/watch?v=matRcwQgY68",
+            "id": "matRcwQgY68",
+            "creator": "WhamVEVO"
+          },
+          {
+            "plattform": "tiktok",
+            "url": "https://www.tiktok.com/@justneto/video/7440391973166402871",
+            "id": "7440391973166402871",
+            "creator": null
+          },
+          {
+            "plattform": "tiktok",
+            "url": "https://www.tiktok.com/@justneto/video/7707404908466556168",
+            "id": "7707404908466556168",
+            "creator": null
           }
         ]
       }
     ],
-    "instagram": []
+    "instagram": [
+      {
+        "id": "spotify-wrapped-in-stories",
+        "bereich": "verhalten",
+        "titel": {
+          "de": "Spotify Wrapped in den Stories",
+          "en": "Spotify Wrapped in Stories"
+        },
+        "beschreibung": {
+          "de": "Seit dem Start des Jahresrückblicks am 2. Dezember teilen Nutzer ihre Wrapped-Karten mit Top-Songs und Hörzeiten direkt aus der Spotify-App in ihren Instagram-Stories.",
+          "en": "Since the annual recap launched on 2 December, users share their Wrapped cards with top songs and listening time from the Spotify app straight to Instagram Stories."
+        },
+        "quelle": "https://www.giga.de/entertainment/spotify-wrapped-2026-ist-da-so-seht-ihr-euren-persoenlichen-jahresrueckblick--01K8B2XQX15HV2GHREYPC7A7HP",
+        "quelleName": "GIGA",
+        "quelleDatum": "2026-12-02",
+        "videos": [
+          {
+            "plattform": "youtube",
+            "url": "https://www.youtube.com/watch?v=tAYeA9tCmpg",
+            "id": "tAYeA9tCmpg",
+            "creator": "TECH GIANT"
+          }
+        ]
+      },
+      {
+        "id": "adventskalender-unboxing",
+        "bereich": "format",
+        "titel": {
+          "de": "Adventskalender-Unboxing",
+          "en": "Advent calendar unboxing"
+        },
+        "beschreibung": {
+          "de": "Creator packen Adventskalender mit Beauty, Dosenfisch oder Wein vor der Kamera aus und posten Türchen für Türchen als Serie auf Instagram und TikTok.",
+          "en": "Creators unbox advent calendars filled with beauty items, tinned fish or wine on camera and post them door by door as a series on Instagram and TikTok."
+        },
+        "quelle": "https://www.axios.com/2026/12/06/advent-calendar-viral-videos-beauty",
+        "quelleName": "Axios",
+        "quelleDatum": "2026-12-06",
+        "videos": [
+          {
+            "plattform": "youtube",
+            "url": "https://www.youtube.com/watch?v=8VZ1gNKZNPQ",
+            "id": "8VZ1gNKZNPQ",
+            "creator": "Schikitas Place"
+          },
+          {
+            "plattform": "youtube",
+            "url": "https://www.youtube.com/watch?v=8IT7X5oiEak",
+            "id": "8IT7X5oiEak",
+            "creator": "Helga Mua"
+          },
+          {
+            "plattform": "youtube",
+            "url": "https://www.youtube.com/watch?v=EICFmV4BqAE",
+            "id": "EICFmV4BqAE",
+            "creator": "We Food Hard"
+          },
+          {
+            "plattform": "tiktok",
+            "url": "https://www.tiktok.com/@adorable_caro/video/7446792116056968470",
+            "id": "7446792116056968470",
+            "creator": null
+          },
+          {
+            "plattform": "tiktok",
+            "url": "https://www.tiktok.com/@ponyhofsiegert/video/7420759240144358688",
+            "id": "7420759240144358688",
+            "creator": null
+          },
+          {
+            "plattform": "tiktok",
+            "url": "https://www.tiktok.com/@selina.dlc/video/7423805645809388833",
+            "id": "7423805645809388833",
+            "creator": null
+          }
+        ]
+      },
+      {
+        "id": "silent-walking-instagram",
+        "bereich": "verhalten",
+        "titel": {
+          "de": "Silent Walking auf Instagram",
+          "en": "Silent walking on Instagram"
+        },
+        "beschreibung": {
+          "de": "Das Spazierengehen ohne Kopfhörer und Display wird laut heute.at auf TikTok und Instagram als „Life-Hack“ gezeigt und von Millionen angesehen.",
+          "en": "According to heute.at, walking without headphones or screen is shown as a “life hack” on TikTok and Instagram and watched by millions."
+        },
+        "quelle": "https://www.heute.at/s/neuer-tiktok-hype-darum-gehen-nun-alle-stumm-spazieren-120283677",
+        "quelleName": "heute.at",
+        "quelleDatum": "2026-11-18",
+        "videos": [
+          {
+            "plattform": "youtube",
+            "url": "https://www.youtube.com/watch?v=THslUBb1_Kk",
+            "id": "THslUBb1_Kk",
+            "creator": "The Project"
+          },
+          {
+            "plattform": "youtube",
+            "url": "https://www.youtube.com/shorts/l5FjvJj0JQw",
+            "id": "l5FjvJj0JQw",
+            "creator": "news.com.au"
+          },
+          {
+            "plattform": "tiktok",
+            "url": "https://www.tiktok.com/@calm/video/7273556893010873606",
+            "id": "7273556893010873606",
+            "creator": null
+          }
+        ]
+      }
+    ]
   },
   "playlists": [
     {
-      "titel": "Top 50 Meistgehörte Deutschrap Lieder 2026",
+      "titel": "TikTok Deutsch Pop 2026",
       "anbieter": "spotify",
-      "url": "https://open.spotify.com/playlist/2a42jh6MG87bZ0vyLXSN8x",
+      "url": "https://open.spotify.com/playlist/6Nu8cwffCVViVPcq64D9NQ",
       "bild": null
     },
     {
-      "titel": "Charts 2026 · Pop & Dance Charts Oktober 2026",
+      "titel": "TikTok Trending Songs 2026 📈 December 2026",
       "anbieter": "spotify",
-      "url": "https://open.spotify.com/playlist/6J6voWW0vwz3TYuHaL88f6",
+      "url": "https://open.spotify.com/playlist/73y4ViOS1jO6kae3JZAyjG",
       "bild": null
     },
     {
-      "titel": "Top 2026 Songs 🔥🔥 Popular HITS 2026 ( October 2026 Hits )",
+      "titel": "Instagram Trending Songs : Top Reels Music December 2026",
       "anbieter": "spotify",
-      "url": "https://open.spotify.com/playlist/4hMcqod7ERKJ9mtjgdimeV",
-      "bild": null
-    },
-    {
-      "titel": "Lo Mas Escuchado 2026 : Éxitos Octubre 2026",
-      "anbieter": "spotify",
-      "url": "https://open.spotify.com/playlist/1sAVKbeZfl9IjAST4MNnYb",
+      "url": "https://open.spotify.com/playlist/6eua7KzznvPLmyWIDozafS",
       "bild": null
     }
   ]
