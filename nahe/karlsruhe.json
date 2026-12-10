@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-09",
+  "stand": "2026-12-10",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -10,102 +10,6 @@
   ],
   "termine": [
     {
-      "titel": "Unkaputtbar",
-      "ort": "Kammertheater Karlsruhe",
-      "beginn": "2026-12-09T14:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/unkaputtbar-1",
-      "bild": null
-    },
-    {
-      "titel": "PRIMA Abend Klavier",
-      "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
-      "beginn": "2026-12-09T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_klavier-6",
-      "bild": null
-    },
-    {
-      "titel": "PRIMA Abend SchlagArt",
-      "ort": "Hochschule für Musik Karlsruhe, CampusOne, Wolfgang-Rihm-Forum",
-      "beginn": "2026-12-09T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_schlagart",
-      "bild": null
-    },
-    {
-      "titel": "Unkaputtbar",
-      "ort": "Kammertheater Karlsruhe",
-      "beginn": "2026-12-09T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/unkaputtbar",
-      "bild": null
-    },
-    {
-      "titel": "EVERGREY",
-      "ort": "Substage Karlsruhe e.V.",
-      "beginn": "2026-12-09T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/evergrey",
-      "bild": null
-    },
-    {
-      "titel": "Let's Talk About Recht",
-      "ort": "Stiftung Forum Recht, Karlsruhe",
-      "beginn": "2026-12-09T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/lets_talk_about_recht-4",
-      "bild": null
-    },
-    {
-      "titel": "Vorweihnachtliches Chorkonzert",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-09T19:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/vorweihnachtliches_chorkonzert",
-      "bild": null
-    },
-    {
-      "titel": "Die Wut, die bleibt (Im Rahmen der Orange Days)",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-12-09T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_wut_die_bleibt_im_rahmen_der_orange_days",
-      "bild": null
-    },
-    {
-      "titel": "Die Comedian Harmonists",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-09T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_comedian_harmonists-3",
-      "bild": null
-    },
-    {
-      "titel": "Die Herrenkapelle",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-09T19:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/die_herrenkapelle",
-      "bild": null
-    },
-    {
-      "titel": "10 Jahre opera on tap . Opernarien frisch gezapft",
-      "ort": "Hemingway Lounge in Karlsruhe",
-      "beginn": "2026-12-09T19:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/10_jahre_opera_on_tap_opernarien_frisch_gezapft",
-      "bild": null
-    },
-    {
-      "titel": "CIRCUS OPEN STAGE",
-      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
-      "beginn": "2026-12-09T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/circus_open_stage",
-      "bild": null
-    },
-    {
       "titel": "Weihnachtsmesse 2026",
       "ort": "Regierungspräsidium Karlsruhe am Rondellplatz",
       "beginn": "2026-12-10",
@@ -114,203 +18,11 @@
       "bild": null
     },
     {
-      "titel": "Wohnen in Karlsruhe: Bürgerbeteiligung am Werderplatz",
-      "ort": "Werderplatz, Karlsruhe",
-      "beginn": "2026-12-10T09:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/architektur/wohnen_in_karlsruhe_burgerbeteiligung_am_werderplatz",
-      "bild": null
-    },
-    {
-      "titel": "Der Zauberer von Oz",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-10T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-11",
-      "bild": null
-    },
-    {
-      "titel": "Einfach singen! – Ein Angebot für Menschen mit und ohne Demenz",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-10T10:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/einfach_singen_ein_angebot_fur_menschen-8",
-      "bild": null
-    },
-    {
-      "titel": "Wandern für Junggebliebene",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-10T11:00",
-      "kategorie": "sport",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/wandern_fur_junggebliebene",
-      "bild": null
-    },
-    {
       "titel": "KUNST HANDWERK DESIGN",
       "ort": "Regierungspräsidium Karlsruhe am Rondellplatz",
       "beginn": "2026-12-10T11:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kunst_handwerk_design-1",
-      "bild": null
-    },
-    {
-      "titel": "Wohnen in Karlsruhe: Bürgerbeteiligung am Kronenplatz",
-      "ort": "Kronenplatz, Karlsruhe",
-      "beginn": "2026-12-10T13:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/architektur/wohnen_in_karlsruhe_burgerbeteiligung_am_kronenplatz",
-      "bild": null
-    },
-    {
-      "titel": "Experimente (5–7 Jahre): Licht",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-10T14:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/experimente_57_jahre_licht-2",
-      "bild": null
-    },
-    {
-      "titel": "Wolkenwandern: Inklusives Theater",
-      "ort": "Kaiserstraße 47, Kulturküche, Karlsruhe",
-      "beginn": "2026-12-10T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/wolkenwandern_inklusives_theater-5",
-      "bild": null
-    },
-    {
-      "titel": "Das neue Staatstheater – Baustellenführung durch Modul 1",
-      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
-      "beginn": "2026-12-10T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_neue_staatstheater_baustellenfuhrung_durch_modul1n-1",
-      "bild": null
-    },
-    {
-      "titel": "Forschungskurs (9–11 Jahre): Fossilien – eine Reise durch die Erdgeschichte",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-10T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/forschungskurs_911_jahre_fossilien_eine",
-      "bild": null
-    },
-    {
-      "titel": "Experimente (5–7 Jahre): Licht",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-10T15:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/experimente_57_jahre_licht-3",
-      "bild": null
-    },
-    {
-      "titel": "Der Stern von Bethlehem",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-10T17:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-12",
-      "bild": null
-    },
-    {
-      "titel": "Lichterreise am Waldklassenzimmer",
-      "ort": "Waldklassenzimmer, Karlsruhe",
-      "beginn": "2026-12-10T17:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/lichterreise_am_waldklassenzimmer-2",
-      "bild": null
-    },
-    {
-      "titel": "Onleihe Sprechstunde",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-10T17:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/onleihe_sprechstunde-181",
-      "bild": null
-    },
-    {
-      "titel": "Noble Prize Special: \"Chasing the Ghost Particle\" (in English)",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-10T17:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/noble_prize_special_chasing_the_ghost",
-      "bild": null
-    },
-    {
-      "titel": "Mitsingen",
-      "ort": "Kulturküche Karlsruhe",
-      "beginn": "2026-12-10T18:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/mitsingen-9",
-      "bild": null
-    },
-    {
-      "titel": "Klingende Weihnachtszeit",
-      "ort": "Christuskirche Karlsruhe",
-      "beginn": "2026-12-10T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/klingende_weihnachtszeit",
-      "bild": null
-    },
-    {
-      "titel": "Unser exotisches Universum - zum diesjährigen Physik-Nobelpreis!",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-10T19:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/unser_exotisches_universum_zum_diesjahrigen-1",
-      "bild": null
-    },
-    {
-      "titel": "Sonic Experiments – Resonating Futures",
-      "ort": "Zentrum für Kunst und Medien (ZKM) | Kubus, Karlsruhe",
-      "beginn": "2026-12-10T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/sonic_experiments_resonating_futures",
-      "bild": null
-    },
-    {
-      "titel": "Vorhang auf - Bühne frei!",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-10T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/vorhang_auf_buhne_frei",
-      "bild": null
-    },
-    {
-      "titel": "PRIMA Abend Bläserkammermusik",
-      "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
-      "beginn": "2026-12-10T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_blaserkammermusik",
-      "bild": null
-    },
-    {
-      "titel": "Karneval der Tiere",
-      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
-      "beginn": "2026-12-10T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere-4",
-      "bild": null
-    },
-    {
-      "titel": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-10T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience",
-      "bild": null
-    },
-    {
-      "titel": "Swingin' Christmas Time",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-10T19:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/swingin_christmas_time",
-      "bild": null
-    },
-    {
-      "titel": "Die tote Stadt",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-10T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_tote_stadt",
       "bild": null
     },
     {
@@ -1802,14 +1514,6 @@
       "bild": null
     },
     {
-      "titel": "Niemandsland - Über die Deportationen von 1940",
-      "ort": "Rathaus am Marktplatz, Bürgersaal, Karlsruhe",
-      "beginn": "2026-12-18T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/niemandsland_uber_die_deportationen_von1940n",
-      "bild": null
-    },
-    {
       "titel": "Karneval der Tiere",
       "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
       "beginn": "2026-12-18T18:00",
@@ -2567,6 +2271,62 @@
       "beginn": "2026-12-23T16:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_kinder_jugendbibliothek-64",
+      "bild": null
+    },
+    {
+      "titel": "Die Wut, die bleibt (Nur noch wenige Male)",
+      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
+      "beginn": "2026-12-23T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_wut_die_bleibt_nur_noch_wenige_male",
+      "bild": null
+    },
+    {
+      "titel": "We wish you a merry Christmas",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-23T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/we_wish_you_a_merry_christmas-3",
+      "bild": null
+    },
+    {
+      "titel": "Buchi trifft...Cool Breeze.",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2026-12-23T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/buchi_trifftcool_breeze",
+      "bild": null
+    },
+    {
+      "titel": "STUFENTREFFEN für ALLE!",
+      "ort": "Die Stadtmitte, Karlsruhe",
+      "beginn": "2026-12-23T22:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/stufentreffen_fur_alle-3",
+      "bild": null
+    },
+    {
+      "titel": "Weihnachtsklänge an Heiligabend auf den Karlsruher Friedhöfen",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-24T14:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtsklange_an_heiligabend_auf",
+      "bild": null
+    },
+    {
+      "titel": "Weihnachten gemeinsam erleben – Weihnachtskonzerte auf den Friedhöfen der Ortsverwaltungen",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-24T15:15",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachten_gemeinsam_erleben_weihnachtskonzerte",
+      "bild": null
+    },
+    {
+      "titel": "Weihnachtssingen",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-24T15:15",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtssingen",
       "bild": null
     }
   ]
