@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-10",
+  "stand": "2026-12-11",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,230 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Weihnachtsmesse 2026",
-      "ort": "Regierungspräsidium Karlsruhe am Rondellplatz",
-      "beginn": "2026-12-10",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/weihnachtsmesse2026n",
-      "bild": null
-    },
-    {
-      "titel": "KUNST HANDWERK DESIGN",
-      "ort": "Regierungspräsidium Karlsruhe am Rondellplatz",
-      "beginn": "2026-12-10T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kunst_handwerk_design-1",
-      "bild": null
-    },
-    {
-      "titel": "Glühwein zum Frühstück - In 24 Schlückchen zur Besinnlichkeit",
-      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
-      "beginn": "2026-12-10T20:15",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/gluhwein_zum_fruhstuck_in_24_schluckchen-3",
-      "bild": null
-    },
-    {
-      "titel": "Queen Heaven - das Original!",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-10T21:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/queen_heaven_das_original-26",
-      "bild": null
-    },
-    {
-      "titel": "Karneval der Tiere",
-      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
-      "beginn": "2026-12-10T21:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere-5",
-      "bild": null
-    },
-    {
-      "titel": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-10T21:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-1",
-      "bild": null
-    },
-    {
-      "titel": "Begegnungscafé für Jung und Alt",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-11T09:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/begegnungscafe_fur_jung_und_alt-7",
-      "bild": null
-    },
-    {
-      "titel": "Der satanarchäolügenialkohöllische Wunschpunsch",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-12-11T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-12",
-      "bild": null
-    },
-    {
-      "titel": "Die Physiker (Wiederaufnahme)",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-12-11T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_physiker_wiederaufnahme",
-      "bild": null
-    },
-    {
-      "titel": "WUNDERTÜTE",
-      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
-      "beginn": "2026-12-11T11:12",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/wundertute",
-      "bild": null
-    },
-    {
-      "titel": "Die himmlische Wundertüte: Schnuppen, Sterne und Planeten",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-11T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/die_himmlische_wundertute_schnuppen_sterne_und_planeten",
-      "bild": null
-    },
-    {
-      "titel": "„Mit Kindern Ansehen“ Interkultureller Museumsnachmittag für Eltern und Kinder (3–12 Jahre) mit Eva Wittig",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-11T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/mit_kindern_ansehen_interkultureller-33",
-      "bild": null
-    },
-    {
-      "titel": "Bilderbuchkino in der Kinemathek: \"Dr. Brumm feiert Weihnachten\"",
-      "ort": "Kinemathek Karlsruhe",
-      "beginn": "2026-12-11T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/bilderbuchkino_in_der_kinemathek_dr",
-      "bild": null
-    },
-    {
-      "titel": "Führung „Martin Parr. Parrathon“",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-11T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-4",
-      "bild": null
-    },
-    {
-      "titel": "Umsonstflohmarkt",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-11T16:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/umsonstflohmarkt-2",
-      "bild": null
-    },
-    {
-      "titel": "vhs-SprachenTreff After Work",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-11T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/vhs_sprachentreff_after_work-6",
-      "bild": null
-    },
-    {
-      "titel": "Zeitreise - Vom Urknall zum Menschen",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-11T19:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/zeitreise_vom_urknall_zum_menschen-103",
-      "bild": null
-    },
-    {
-      "titel": "PRIMA Abend Gesang",
-      "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
-      "beginn": "2026-12-11T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_gesang",
-      "bild": null
-    },
-    {
-      "titel": "2. Liederabend – Anastasiya Taratorkina",
-      "ort": "Badisches Staatstheater, STUDIO, Karlsruhe",
-      "beginn": "2026-12-11T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/2_liederabend_anastasiya_taratorkina",
-      "bild": null
-    },
-    {
-      "titel": "Karneval der Tiere",
-      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
-      "beginn": "2026-12-11T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere-6",
-      "bild": null
-    },
-    {
-      "titel": "Geschichten aus dem Wiener Wald",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-12-11T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/geschichten_aus_dem_wiener_wald-3",
-      "bild": null
-    },
-    {
-      "titel": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-11T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-2",
-      "bild": null
-    },
-    {
-      "titel": "Klangwerk (Jamsession) | Café NUN",
-      "ort": "Café NUN, Karlsruhe",
-      "beginn": "2026-12-11T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/klangwerk_jamsession_cafe_nun-9",
-      "bild": null
-    },
-    {
-      "titel": "SELF DECEPTION // ANKOR",
-      "ort": "Substage Karlsruhe e.V.",
-      "beginn": "2026-12-11T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/self_deception_ankor",
-      "bild": null
-    },
-    {
-      "titel": "La-La-Lametta",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-11T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-4",
-      "bild": null
-    },
-    {
-      "titel": "loKAlz Nequendum + Skullrose",
-      "ort": "Jubez, Jugend- und Begegnungszentrum, Karlsruhe",
-      "beginn": "2026-12-11T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/lokalz_nequendum_skullrose",
-      "bild": null
-    },
-    {
-      "titel": "E vornehme Bagasch",
-      "ort": "Badisch Bühn Mundarttheater, Karlsruhe",
-      "beginn": "2026-12-11T20:15",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/e_vornehme_bagasch-23",
-      "bild": null
-    },
-    {
-      "titel": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz”",
-      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
-      "beginn": "2026-12-11T20:15",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles_ohne_netz-3",
-      "bild": null
-    },
     {
       "titel": "Karaoke Nacht in der KinoBar",
       "ort": "Kinemathek Karlsruhe e.V.",
@@ -298,6 +74,14 @@
       "bild": null
     },
     {
+      "titel": "Weihnachten bei Opa Franz (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-12T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/weihnachten_bei_opa_franz_ab_4_jahren",
+      "bild": null
+    },
+    {
       "titel": "Kunst kaufen! Unser Förderkreis verwandelt den Museumsshop in eine kleine Kunstbörse.",
       "ort": "Karlsruhe",
       "beginn": "2026-12-12T11:00",
@@ -351,6 +135,14 @@
       "beginn": "2026-12-12T13:30",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_neue_staatstheater_baustellenfuhrung_durch_modul1n-6",
+      "bild": null
+    },
+    {
+      "titel": "Weihnachten bei Opa Franz (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-12T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/weihnachten_bei_opa_franz_ab_4_jahren-1",
       "bild": null
     },
     {
@@ -498,6 +290,14 @@
       "bild": null
     },
     {
+      "titel": "Eine Weihnachtsgeschichte (Gastspiel)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-12T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/eine_weihnachtsgeschichte_gastspiel-1",
+      "bild": null
+    },
+    {
       "titel": "pajazzo goes funk!",
       "ort": "Kulturzentrum Tempel / Scenario Halle, Karlsruhe",
       "beginn": "2026-12-12T20:00",
@@ -578,6 +378,14 @@
       "bild": null
     },
     {
+      "titel": "Der kleine Weihnachtsmann (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-13T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_weihnachtsmann_ab_4_jahren-3",
+      "bild": null
+    },
+    {
       "titel": "3. Sinfoniekonzert",
       "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
       "beginn": "2026-12-13T11:00",
@@ -615,6 +423,14 @@
       "beginn": "2026-12-13T13:30",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/lars_der_kleine_eisbar-83",
+      "bild": null
+    },
+    {
+      "titel": "Der kleine Weihnachtsmann (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-13T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_weihnachtsmann_ab_4_jahren-4",
       "bild": null
     },
     {
@@ -703,6 +519,14 @@
       "beginn": "2026-12-13T15:15",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-5",
+      "bild": null
+    },
+    {
+      "titel": "Der kleine Weihnachtsmann (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-13T16:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_weihnachtsmann_ab_4_jahren",
       "bild": null
     },
     {
@@ -842,6 +666,22 @@
       "bild": null
     },
     {
+      "titel": "Der kleine Weihnachtsmann (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-14T09:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_weihnachtsmann_ab_4_jahren-5",
+      "bild": null
+    },
+    {
+      "titel": "Der kleine Weihnachtsmann (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-14T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_weihnachtsmann_ab_4_jahren-6",
+      "bild": null
+    },
+    {
       "titel": "Der Zauberer von Oz (Mit Live-DGS-Verdolmetschung durch Taube Performer:innen)",
       "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
       "beginn": "2026-12-14T11:00",
@@ -954,11 +794,27 @@
       "bild": null
     },
     {
+      "titel": "Der kleine König feiert Weihnachten (ab 3 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-15T09:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_konig_feiert_weihnachten_ab_3_jahren",
+      "bild": null
+    },
+    {
       "titel": "Sprechstunde: Einfach digital!",
       "ort": "Karlsruhe",
       "beginn": "2026-12-15T10:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/sprechstunde_einfach_digital-62",
+      "bild": null
+    },
+    {
+      "titel": "Der kleine König feiert Weihnachten (ab 3 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-15T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_konig_feiert_weihnachten_ab_3_jahren-1",
       "bild": null
     },
     {
@@ -1082,6 +938,14 @@
       "bild": null
     },
     {
+      "titel": "Schöne Bescherung, Olchis (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-16T09:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/schone_bescherung_olchis_ab_5_jahren",
+      "bild": null
+    },
+    {
       "titel": "Alemannisches und Besinnliches",
       "ort": "Karlsruhe",
       "beginn": "2026-12-16T10:00",
@@ -1111,6 +975,14 @@
       "beginn": "2026-12-16T10:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/onleihe_sprechstunde-131",
+      "bild": null
+    },
+    {
+      "titel": "Schöne Bescherung, Olchis (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-16T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/schone_bescherung_olchis_ab_5_jahren-1",
       "bild": null
     },
     {
@@ -1258,11 +1130,27 @@
       "bild": null
     },
     {
+      "titel": "Schöne Bescherung, Olchis (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-17T09:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/schone_bescherung_olchis_ab_5_jahren-2",
+      "bild": null
+    },
+    {
       "titel": "Der satanarchäolügenialkohöllische Wunschpunsch",
       "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
       "beginn": "2026-12-17T10:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-14",
+      "bild": null
+    },
+    {
+      "titel": "Schöne Bescherung, Olchis (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-17T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/schone_bescherung_olchis_ab_5_jahren-3",
       "bild": null
     },
     {
@@ -1466,6 +1354,22 @@
       "bild": null
     },
     {
+      "titel": "Die Weihnachtsgeschichte (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-18T09:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren",
+      "bild": null
+    },
+    {
+      "titel": "Die Weihnachtsgeschichte (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-18T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-1",
+      "bild": null
+    },
+    {
       "titel": "Die Welle",
       "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
       "beginn": "2026-12-18T11:00",
@@ -1534,7 +1438,7 @@
       "ort": "Staatliches Museum für Naturkunde Karlsruhe",
       "beginn": "2026-12-18T18:00",
       "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-11",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-4",
       "bild": null
     },
     {
@@ -1630,7 +1534,7 @@
       "ort": "Staatliches Museum für Naturkunde Karlsruhe",
       "beginn": "2026-12-18T20:00",
       "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-12",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-5",
       "bild": null
     },
     {
@@ -1674,6 +1578,14 @@
       "bild": null
     },
     {
+      "titel": "Schöne Bescherung, Olchis (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-19T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/schone_bescherung_olchis_ab_5_jahren-4",
+      "bild": null
+    },
+    {
       "titel": "PRIMA Matinee Violine",
       "ort": "Hochschule für Musik, Genuit-Saal, Karlsruhe",
       "beginn": "2026-12-19T11:00",
@@ -1711,6 +1623,14 @@
       "beginn": "2026-12-19T13:30",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_neue_staatstheater_baustellenfuhrung_durch_modul1n-7",
+      "bild": null
+    },
+    {
+      "titel": "Schöne Bescherung, Olchis (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-19T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/schone_bescherung_olchis_ab_5_jahren-5",
       "bild": null
     },
     {
@@ -1922,6 +1842,14 @@
       "bild": null
     },
     {
+      "titel": "Die Weihnachtsgeschichte (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-20T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-2",
+      "bild": null
+    },
+    {
       "titel": "1. Kammerkonzert Extra",
       "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
       "beginn": "2026-12-20T11:00",
@@ -1975,6 +1903,14 @@
       "beginn": "2026-12-20T13:30",
       "kategorie": "sonstiges",
       "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/adventspilze-1",
+      "bild": null
+    },
+    {
+      "titel": "Die Weihnachtsgeschichte (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-20T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-3",
       "bild": null
     },
     {
@@ -2162,11 +2098,27 @@
       "bild": null
     },
     {
+      "titel": "Die Weihnachtsgeschichte (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-21T09:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-4",
+      "bild": null
+    },
+    {
       "titel": "Bu sözler bizim – Die Worte gehören uns",
       "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
       "beginn": "2026-12-21T10:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/bu_sozler_bizim_die_worte_gehoren_uns-11",
+      "bild": null
+    },
+    {
+      "titel": "Die Weihnachtsgeschichte (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-21T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-5",
       "bild": null
     },
     {
@@ -2194,11 +2146,27 @@
       "bild": null
     },
     {
+      "titel": "Die Weihnachtsgeschichte (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-22T09:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-6",
+      "bild": null
+    },
+    {
       "titel": "Sprechstunde: Einfach digital!",
       "ort": "Karlsruhe",
       "beginn": "2026-12-22T10:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/sprechstunde_einfach_digital-63",
+      "bild": null
+    },
+    {
+      "titel": "Die Weihnachtsgeschichte (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-22T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-7",
       "bild": null
     },
     {
@@ -2247,6 +2215,14 @@
       "beginn": "2026-12-23T10:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/onleihe_sprechstunde-132",
+      "bild": null
+    },
+    {
+      "titel": "Die Weihnachtsgeschichte (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-23T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-8",
       "bild": null
     },
     {
@@ -2306,6 +2282,22 @@
       "bild": null
     },
     {
+      "titel": "Weihnachten bei Opa Franz (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-24T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/weihnachten_bei_opa_franz_ab_4_jahren-2",
+      "bild": null
+    },
+    {
+      "titel": "Weihnachten bei Opa Franz (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-24T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/weihnachten_bei_opa_franz_ab_4_jahren-3",
+      "bild": null
+    },
+    {
       "titel": "Weihnachtsklänge an Heiligabend auf den Karlsruher Friedhöfen",
       "ort": "Karlsruhe",
       "beginn": "2026-12-24T14:30",
@@ -2327,6 +2319,62 @@
       "beginn": "2026-12-24T15:15",
       "kategorie": "konzert",
       "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtssingen",
+      "bild": null
+    },
+    {
+      "titel": "AKZENTE an Heiligabend - Die Nacht der Lichter",
+      "ort": "Evangelische Stadtkirche am Marktplatz Karlsruhe",
+      "beginn": "2026-12-24T23:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/akzente_an_heiligabend_die_nacht_der_lichter",
+      "bild": null
+    },
+    {
+      "titel": "Wie weihnachtelt man (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-25T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/wie_weihnachtelt_man_ab_4_jahren",
+      "bild": null
+    },
+    {
+      "titel": "La-La-Lametta",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2026-12-25T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-6",
+      "bild": null
+    },
+    {
+      "titel": "Das Mädchen & Der Nussknacker (Nur noch wenige Male)",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-25T16:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_madchen_amp_der_nussknacker_nur_noch_wenige_male",
+      "bild": null
+    },
+    {
+      "titel": "Moskitos (Zum vorletzten Mal)",
+      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
+      "beginn": "2026-12-25T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/moskitos_zum_vorletzten_mal",
+      "bild": null
+    },
+    {
+      "titel": "La-La-Lametta",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2026-12-25T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-7",
+      "bild": null
+    },
+    {
+      "titel": "Das Mädchen & Der Nussknacker (Nur noch wenige Male)",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-25T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_madchen_amp_der_nussknacker_nur_noch_wenige_male-1",
       "bild": null
     }
   ]
