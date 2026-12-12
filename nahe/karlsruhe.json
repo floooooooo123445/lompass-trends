@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-11",
+  "stand": "2026-12-12",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -10,283 +10,11 @@
   ],
   "termine": [
     {
-      "titel": "Karaoke Nacht in der KinoBar",
-      "ort": "Kinemathek Karlsruhe e.V.",
-      "beginn": "2026-12-11T21:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/karaoke_nacht_in_der_kinobar-2",
-      "bild": null
-    },
-    {
-      "titel": "Das Phantom des Universums",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-11T21:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/das_phantom_des_universums-11",
-      "bild": null
-    },
-    {
-      "titel": "Karneval der Tiere",
-      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
-      "beginn": "2026-12-11T21:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere-7",
-      "bild": null
-    },
-    {
-      "titel": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-11T21:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-3",
-      "bild": null
-    },
-    {
       "titel": "17. Knock-Out-Festival",
       "ort": "Kongresszentrum Karlsruhe",
       "beginn": "2026-12-12",
       "kategorie": "konzert",
       "quelle": "https://kalender.karlsruhe.de/db/termine/musik/17_knock_out_festival",
-      "bild": null
-    },
-    {
-      "titel": "Hommage an Ludovico Einaudi",
-      "ort": "Konzerthaus / Kongresszentrum Karlsruhe",
-      "beginn": "2026-12-12",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/hommage_an_ludovico_einaudi",
-      "bild": null
-    },
-    {
-      "titel": "Everybody move now! Yoga im Museum",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-12T09:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/everybody_move_now_yoga_im_museum-1",
-      "bild": null
-    },
-    {
-      "titel": "Hörspiel Workshop mit der Kollektiven Kinder-Kassette",
-      "ort": "Stadtbibliothek Karlsruhe, Kinder- und Jugendbibliothek Karlsruhe im Prinz-Max-Palais",
-      "beginn": "2026-12-12T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/horspiel_workshop_mit_der_kollektiven_kinder_kassette",
-      "bild": null
-    },
-    {
-      "titel": "Weihnachten bei Opa Franz (ab 4 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-12T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/weihnachten_bei_opa_franz_ab_4_jahren",
-      "bild": null
-    },
-    {
-      "titel": "Kunst kaufen! Unser Förderkreis verwandelt den Museumsshop in eine kleine Kunstbörse.",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-12T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kunst_kaufen_unser_forderkreis_verwandelt",
-      "bild": null
-    },
-    {
-      "titel": "Räuchern in den Raunächten",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-12T11:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/rauchern_in_den_raunachten",
-      "bild": null
-    },
-    {
-      "titel": "Puzzletreff",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-12T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/puzzletreff-4",
-      "bild": null
-    },
-    {
-      "titel": "Die himmlische Wundertüte: Schnuppen, Sterne und Planeten",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-12T11:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/die_himmlische_wundertute_schnuppen_sterne_und_planeten-1",
-      "bild": null
-    },
-    {
-      "titel": "christmas jazz",
-      "ort": "Hemingway Lounge in Karlsruhe",
-      "beginn": "2026-12-12T11:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/christmas_jazz",
-      "bild": null
-    },
-    {
-      "titel": "Stups, die kleine Sternschnuppe",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-12T13:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/stups_die_kleine_sternschnuppe-65",
-      "bild": null
-    },
-    {
-      "titel": "Das neue Staatstheater – Baustellenführung durch Modul 1",
-      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
-      "beginn": "2026-12-12T13:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_neue_staatstheater_baustellenfuhrung_durch_modul1n-6",
-      "bild": null
-    },
-    {
-      "titel": "Weihnachten bei Opa Franz (ab 4 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-12T14:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/weihnachten_bei_opa_franz_ab_4_jahren-1",
-      "bild": null
-    },
-    {
-      "titel": "Blick hinter die Kulissen – Theaterführung",
-      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
-      "beginn": "2026-12-12T14:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/blick_hinter_die_kulissen_theaterfuhrung-1",
-      "bild": null
-    },
-    {
-      "titel": "Weihnachtskonzerte",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-12T15:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtskonzerte",
-      "bild": null
-    },
-    {
-      "titel": "Sprachcafé & Spielenachmittag auf Deutsch - gemeinsam statt allein",
-      "ort": "vhs Karlsruhe, Kaiserallee 12e, Hofgebäude",
-      "beginn": "2026-12-12T15:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/sprachcafe_spielenachmittag_auf_deutsch-1",
-      "bild": null
-    },
-    {
-      "titel": "Incontro di famiglie",
-      "ort": "Centro = Schul- und Kulturzentrum der Deutsch-Italienischen Gesellschaft e.V. Karlsruhe",
-      "beginn": "2026-12-12T15:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/incontro_di_famiglie-17",
-      "bild": null
-    },
-    {
-      "titel": "Johann Sebastian Bach: Weihnachtsoratorium für Kinder",
-      "ort": "Ev. Stadtkirche Karlsruhe",
-      "beginn": "2026-12-12T16:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/johann_sebastian_bach_weihnachtsoratorium_fur_kinder",
-      "bild": null
-    },
-    {
-      "titel": "Der satanarchäolügenialkohöllische Wunschpunsch",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-12-12T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-13",
-      "bild": null
-    },
-    {
-      "titel": "Adventskonzert",
-      "ort": "Festsaal der Karlsburg Durlach, Karlsruhe",
-      "beginn": "2026-12-12T17:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/adventskonzert-2",
-      "bild": null
-    },
-    {
-      "titel": "Der Stern von Bethlehem",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-12T17:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-13",
-      "bild": null
-    },
-    {
-      "titel": "REVIVAL Party",
-      "ort": "Badnerlandhalle Neureut, Karlsruhe",
-      "beginn": "2026-12-12T18:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/revival_party",
-      "bild": null
-    },
-    {
-      "titel": "Weihnachtskonzerte",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-12T18:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtskonzerte-1",
-      "bild": null
-    },
-    {
-      "titel": "Moskitos (Nur noch wenige Male)",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-12-12T18:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/moskitos_nur_noch_wenige_male-1",
-      "bild": null
-    },
-    {
-      "titel": "blasenwerf / Von Ranzmayr",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-12T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/blasenwerf_von_ranzmayr",
-      "bild": null
-    },
-    {
-      "titel": "Aurora - Wunder des Nordlichts",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-12T19:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aurora_wunder_des_nordlichts-133",
-      "bild": null
-    },
-    {
-      "titel": "Weihnachts Gospelkonzert",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-12T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachts_gospelkonzert-1",
-      "bild": null
-    },
-    {
-      "titel": "Weihnachtskonzert & Weihnachtsfeier Musikverein Knielingen",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-12T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtskonzert_weihnachtsfeier_musikverein",
-      "bild": null
-    },
-    {
-      "titel": "Hänsel und Gretel (Wiederaufnahme)",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-12T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/hansel_und_gretel_wiederaufnahme",
-      "bild": null
-    },
-    {
-      "titel": "Disco Queen - Im Fieber der 70er",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-12T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-75",
-      "bild": null
-    },
-    {
-      "titel": "ECHT? ORGEL! – Konzert VII",
-      "ort": "Christuskirche Karlsruhe",
-      "beginn": "2026-12-12T19:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/echt_orgel_konzert_vii",
       "bild": null
     },
     {
@@ -1610,14 +1338,6 @@
       "bild": null
     },
     {
-      "titel": "Dinosaurier - die Geschichte des Überlebens",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-19T13:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/dinosaurier_die_geschichte_des_uberlebens-112",
-      "bild": null
-    },
-    {
       "titel": "Das neue Staatstheater – Baustellenführung durch Modul 1",
       "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
       "beginn": "2026-12-19T13:30",
@@ -2375,6 +2095,70 @@
       "beginn": "2026-12-25T20:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_madchen_amp_der_nussknacker_nur_noch_wenige_male-1",
+      "bild": null
+    },
+    {
+      "titel": "Last Christmas Miracle",
+      "ort": "Schwarzwaldhalle / Kongresszentrum Karlsruhe",
+      "beginn": "2026-12-26",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/last_christmas_miracle",
+      "bild": null
+    },
+    {
+      "titel": "Wie weihnachtelt man (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-26T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/wie_weihnachtelt_man_ab_4_jahren-1",
+      "bild": null
+    },
+    {
+      "titel": "Stapeln (Staatstheater entspannt)",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2026-12-26T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/stapeln_staatstheater_entspannt-1",
+      "bild": null
+    },
+    {
+      "titel": "La-La-Lametta",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2026-12-26T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-8",
+      "bild": null
+    },
+    {
+      "titel": "Hänsel und Gretel",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-26T17:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/hansel_und_gretel",
+      "bild": null
+    },
+    {
+      "titel": "Geschichten aus dem Wiener Wald (Nur noch wenige Male)",
+      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
+      "beginn": "2026-12-26T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/geschichten_aus_dem_wiener_wald_nur_noch_wenige_male",
+      "bild": null
+    },
+    {
+      "titel": "J. S. Bach – Weihnachtsoratorium Teil IV-VI, BWV 248",
+      "ort": "Christuskirche Karlsruhe",
+      "beginn": "2026-12-26T18:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/j_s_bach_weihnachtsoratorium_teil_iv_vi_bwv248n",
+      "bild": null
+    },
+    {
+      "titel": "La-La-Lametta",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2026-12-26T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-9",
       "bild": null
     }
   ]
