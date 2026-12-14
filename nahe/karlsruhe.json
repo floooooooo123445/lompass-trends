@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-13",
+  "stand": "2026-12-14",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,142 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Karlsruhe Konzerte - Weltstars & Internationale Spitzenorchester",
-      "ort": "Konzerthaus Karlsruhe",
-      "beginn": "2026-12-13T19:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/karlsruhe_konzerte_weltstars_internationale-2",
-      "bild": null
-    },
-    {
-      "titel": "European Outdoor Film Tour 26/27 - EOFT",
-      "ort": "Filmtheater Schauburg, Marienstraße 16, 76137 Karlsruhe",
-      "beginn": "2026-12-13T20:00",
-      "kategorie": "sport",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/european_outdoor_film_tour_2627_eoft-6",
-      "bild": null
-    },
-    {
-      "titel": "Der Zauberer von Oz",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-14T09:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-12",
-      "bild": null
-    },
-    {
-      "titel": "Der kleine Weihnachtsmann (ab 4 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-14T09:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_weihnachtsmann_ab_4_jahren-5",
-      "bild": null
-    },
-    {
-      "titel": "Der kleine Weihnachtsmann (ab 4 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-14T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_weihnachtsmann_ab_4_jahren-6",
-      "bild": null
-    },
-    {
-      "titel": "Der Zauberer von Oz (Mit Live-DGS-Verdolmetschung durch Taube Performer:innen)",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-14T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz_mit_live_dgs_verdolmetschung-1",
-      "bild": null
-    },
-    {
-      "titel": "VORLESEZEIT in der Waldstadt",
-      "ort": "Stadtbibliothek Karlsruhe, Stadtteilbibliothek Waldstadt",
-      "beginn": "2026-12-14T15:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_waldstadt-25",
-      "bild": null
-    },
-    {
-      "titel": "Frau Grashalm kommt: „Leuchtende Zuckerschlösser“",
-      "ort": "Stadtbibliothek Karlsruhe, Stadtteilbibliothek Mühlburg",
-      "beginn": "2026-12-14T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/frau_grashalm_kommt_leuchtende_zuckerschlosser",
-      "bild": null
-    },
-    {
-      "titel": "Vorlesezeit in Grötzingen",
-      "ort": "Stadtbibliothek Karlsruhe, Stadtteilbibliothek Grötzingen",
-      "beginn": "2026-12-14T16:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_grotzingen-3",
-      "bild": null
-    },
-    {
-      "titel": "Weihnachtliches Wandelkonzert",
-      "ort": "Pädagogische Hochschule Karlsruhe (PHKA)",
-      "beginn": "2026-12-14T18:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtliches_wandelkonzert",
-      "bild": null
-    },
-    {
-      "titel": "PRIMA Abend Kontrabass",
-      "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
-      "beginn": "2026-12-14T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_kontrabass",
-      "bild": null
-    },
-    {
-      "titel": "PRIMA Abend Harfe",
-      "ort": "Hochschule für Musik, Genuit-Saal, Karlsruhe",
-      "beginn": "2026-12-14T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_harfe",
-      "bild": null
-    },
-    {
-      "titel": "Drei Haselnüsse für Aschenbrödel (TheaterFilm)",
-      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
-      "beginn": "2026-12-14T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/drei_haselnusse_fur_aschenbrodel_theaterfilm",
-      "bild": null
-    },
-    {
-      "titel": "3. Sinfoniekonzert",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-14T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/3_sinfoniekonzert-1",
-      "bild": null
-    },
-    {
-      "titel": "Matthias Meier: Weltall der Wellen – Eine kurze Geschichte der Radioastronomie",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-14T20:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/matthias_meier_weltall_der_wellen_eine",
-      "bild": null
-    },
-    {
-      "titel": "Money Mindset",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-14T20:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/money_mindset-1",
-      "bild": null
-    },
-    {
-      "titel": "Vortrag: Weltall der Welllen - eine kurze Geschichte der Radioastronomie",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-14T20:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/vortrag_weltall_der_welllen_eine_kurze",
-      "bild": null
-    },
     {
       "titel": "Salut Salon Klassik Mix 2026",
       "ort": "Konzerthaus / Kongresszentrum Karlsruhe",
@@ -306,6 +170,14 @@
       "bild": null
     },
     {
+      "titel": "Ganzkörperparty (Premiere)",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2026-12-16T09:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/ganzkorperparty_premiere-1",
+      "bild": null
+    },
+    {
       "titel": "Schöne Bescherung, Olchis (ab 5 Jahren)",
       "ort": "marotte Theater, Karlsruhe",
       "beginn": "2026-12-16T09:30",
@@ -351,14 +223,6 @@
       "beginn": "2026-12-16T11:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/schone_bescherung_olchis_ab_5_jahren-1",
-      "bild": null
-    },
-    {
-      "titel": "Ganzkörperparty (Premiere)",
-      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
-      "beginn": "2026-12-16T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/ganzkorperparty_premiere",
       "bild": null
     },
     {
@@ -786,6 +650,30 @@
       "bild": null
     },
     {
+      "titel": "Gute-Nacht-Geschichten vor Weihnachten",
+      "ort": "ev. Senfkorn Ladenkirche im Citypark, Karlsruhe",
+      "beginn": "2026-12-18T17:45",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/gute_nacht_geschichten_vor_weihnachten-8",
+      "bild": null
+    },
+    {
+      "titel": "Critical Mass",
+      "ort": "Kronenplatz, Karlsruhe",
+      "beginn": "2026-12-18T18:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/critical_mass-11",
+      "bild": null
+    },
+    {
+      "titel": "Niemandsland - Über die Deportationen von 1940",
+      "ort": "Rathaus am Marktplatz, Bürgersaal, Karlsruhe",
+      "beginn": "2026-12-18T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/niemandsland_uber_die_deportationen_von1940n",
+      "bild": null
+    },
+    {
       "titel": "Karneval der Tiere",
       "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
       "beginn": "2026-12-18T18:00",
@@ -1074,6 +962,14 @@
       "bild": null
     },
     {
+      "titel": "Gute-Nacht-Geschichten vor Weihnachten",
+      "ort": "ev. Senfkorn Ladenkirche im Citypark, Karlsruhe",
+      "beginn": "2026-12-19T17:45",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/gute_nacht_geschichten_vor_weihnachten-9",
+      "bild": null
+    },
+    {
       "titel": "Habibi, das ist echt!",
       "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
       "beginn": "2026-12-19T18:00",
@@ -1354,6 +1250,14 @@
       "bild": null
     },
     {
+      "titel": "Gute-Nacht-Geschichten vor Weihnachten",
+      "ort": "ev. Senfkorn Ladenkirche im Citypark, Karlsruhe",
+      "beginn": "2026-12-20T17:45",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/gute_nacht_geschichten_vor_weihnachten-10",
+      "bild": null
+    },
+    {
       "titel": "Freies Tanzen Karlsruhe",
       "ort": "Anne-Frank-Haus, Karlsruhe",
       "beginn": "2026-12-20T18:00",
@@ -1498,6 +1402,14 @@
       "bild": null
     },
     {
+      "titel": "Gute-Nacht-Geschichten vor Weihnachten",
+      "ort": "ev. Senfkorn Ladenkirche im Citypark, Karlsruhe",
+      "beginn": "2026-12-21T17:45",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/gute_nacht_geschichten_vor_weihnachten-11",
+      "bild": null
+    },
+    {
       "titel": "PRIMA Abend Gesang „Bereite dich, Zion“ Gesang zum Advent",
       "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
       "beginn": "2026-12-21T19:00",
@@ -1535,6 +1447,14 @@
       "beginn": "2026-12-22T16:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_muhlburg-18",
+      "bild": null
+    },
+    {
+      "titel": "Gute-Nacht-Geschichten vor Weihnachten",
+      "ort": "ev. Senfkorn Ladenkirche im Citypark, Karlsruhe",
+      "beginn": "2026-12-22T17:45",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/gute_nacht_geschichten_vor_weihnachten-12",
       "bild": null
     },
     {
@@ -1607,6 +1527,14 @@
       "beginn": "2026-12-23T16:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_kinder_jugendbibliothek-64",
+      "bild": null
+    },
+    {
+      "titel": "Gute-Nacht-Geschichten vor Weihnachten",
+      "ort": "ev. Senfkorn Ladenkirche im Citypark, Karlsruhe",
+      "beginn": "2026-12-23T17:45",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/gute_nacht_geschichten_vor_weihnachten-13",
       "bild": null
     },
     {
@@ -1903,6 +1831,78 @@
       "beginn": "2026-12-27T19:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/was_man_von_hier_aus_sehen_kann-1",
+      "bild": null
+    },
+    {
+      "titel": "SOULCAFÉ KARLSRUHE",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2026-12-27T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/soulcafe_karlsruhe",
+      "bild": null
+    },
+    {
+      "titel": "Drei Haselnüsse für Aschenbrödel",
+      "ort": "Kongresszentrum Karlsruhe",
+      "beginn": "2026-12-28",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/drei_haselnusse_fur_aschenbrodel",
+      "bild": null
+    },
+    {
+      "titel": "Der kleine Eisbär (ab 3)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-28T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_eisbar_ab3n-1",
+      "bild": null
+    },
+    {
+      "titel": "Der kleine Eisbär (ab 3)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-28T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_eisbar_ab3n-2",
+      "bild": null
+    },
+    {
+      "titel": "Der Zauberer von Oz",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-28T17:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-17",
+      "bild": null
+    },
+    {
+      "titel": "Winterzauber: Ballett-Geschichten im Kerzenschein mit live Kammerorchester",
+      "ort": "Badnerlandhalle Neureut, Karlsruhe",
+      "beginn": "2026-12-28T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/winterzauber_ballett_geschichten_im",
+      "bild": null
+    },
+    {
+      "titel": "Disco Queen - Im Fieber der 70er",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2026-12-28T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-79",
+      "bild": null
+    },
+    {
+      "titel": "Adams Äpfel",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-28T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/adams_apfel-4",
+      "bild": null
+    },
+    {
+      "titel": "Die Spiegelfechter — Blick zurück nach vorn!",
+      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
+      "beginn": "2026-12-28T20:15",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_blick_zuruck_nach_vorn-5",
       "bild": null
     }
   ]
