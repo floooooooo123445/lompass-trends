@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-14",
+  "stand": "2026-12-16",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -10,155 +10,11 @@
   ],
   "termine": [
     {
-      "titel": "Salut Salon Klassik Mix 2026",
-      "ort": "Konzerthaus / Kongresszentrum Karlsruhe",
-      "beginn": "2026-12-15",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/salut_salon_klassik_mix2026n",
-      "bild": null
-    },
-    {
-      "titel": "Der Zauberer von Oz",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-15T09:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-13",
-      "bild": null
-    },
-    {
-      "titel": "Der kleine König feiert Weihnachten (ab 3 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-15T09:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_konig_feiert_weihnachten_ab_3_jahren",
-      "bild": null
-    },
-    {
-      "titel": "Sprechstunde: Einfach digital!",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-15T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/sprechstunde_einfach_digital-62",
-      "bild": null
-    },
-    {
-      "titel": "Der kleine König feiert Weihnachten (ab 3 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-15T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_konig_feiert_weihnachten_ab_3_jahren-1",
-      "bild": null
-    },
-    {
-      "titel": "Der Zauberer von Oz",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-15T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-14",
-      "bild": null
-    },
-    {
-      "titel": "Gemeinsam Digital",
-      "ort": "Kaiserstraße 47, Kulturküche, Karlsruhe",
-      "beginn": "2026-12-15T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/gemeinsam_digital-10",
-      "bild": null
-    },
-    {
-      "titel": "Workshop (6–7 Jahre): Das Museums-Weihnachtsbasteln",
-      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
-      "beginn": "2026-12-15T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/workshop_67_jahre_das_museums_weihnachtsbasteln-1",
-      "bild": null
-    },
-    {
-      "titel": "familienalbum.karlsruhe (Inklusive Audiodeskription)",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-12-15T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/familienalbumkarlsruhe_inklusive_audiodeskription-1",
-      "bild": null
-    },
-    {
-      "titel": "Souvenir (Vor der Premiere)",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-15T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/souvenir_vor_der_premiere",
-      "bild": null
-    },
-    {
-      "titel": "KINOte | Zwischen Forschung und Fiktion",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-15T18:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/kinote_zwischen_forschung_und_fiktion-1",
-      "bild": null
-    },
-    {
-      "titel": "Checkpoint Karlsruhe | 15.12.2026",
-      "ort": "ZeSIA, Zentrum für sexuelle Gesundheit, Identität und Aufklärung Karlsruhe",
-      "beginn": "2026-12-15T18:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/checkpoint_karlsruhe15122026n",
-      "bild": null
-    },
-    {
-      "titel": "Weihnukka mit Tatjana Davis und Alexander Estis",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-15T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnukka_mit_tatjana_davis_und_alexander_estis",
-      "bild": null
-    },
-    {
-      "titel": "Aurora - Wunder des Nordlichts",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-15T19:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aurora_wunder_des_nordlichts-134",
-      "bild": null
-    },
-    {
-      "titel": "Mein Land. Meine Geschichte: Von der Ukraine nach Karlsruhe - mit Mariia König",
-      "ort": "vhs Karlsruhe, Kaiserallee 12e, Hofgebäude",
-      "beginn": "2026-12-15T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/mein_land_meine_geschichte_von_der_ukraine",
-      "bild": null
-    },
-    {
-      "titel": "SWR-Bestenliste im PrinzMaxPalais - Literaturkritik live im Museum für Literatur!",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-15T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/swr_bestenliste_im_prinzmaxpalais_literaturkritik",
-      "bild": null
-    },
-    {
-      "titel": "All das Schöne",
-      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
-      "beginn": "2026-12-15T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/all_das_schone-1",
-      "bild": null
-    },
-    {
-      "titel": "Die Badische Bluesverschwörung",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-15T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_badische_bluesverschworung",
-      "bild": null
-    },
-    {
-      "titel": "Q-Revival-Band",
-      "ort": "Konzerthaus / Kongresszentrum Karlsruhe",
+      "titel": "Gestalte den „Platz der Menschenrechte“",
+      "ort": "Zentrum für Kunst und Medien ZKM, Karlsruhe",
       "beginn": "2026-12-16",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/q_revival_band",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/gestalte_den_platz_der_menschenrechte",
       "bild": null
     },
     {
@@ -263,6 +119,14 @@
       "beginn": "2026-12-16T16:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_kinder_jugendbibliothek-63",
+      "bild": null
+    },
+    {
+      "titel": "Zine-Workshop am 16.12.26 in der Südstadt",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-16T16:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/zine_workshop_am_161226_in_der_sudstadt",
       "bild": null
     },
     {
@@ -871,6 +735,14 @@
       "beginn": "2026-12-19T13:30",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_neue_staatstheater_baustellenfuhrung_durch_modul1n-7",
+      "bild": null
+    },
+    {
+      "titel": "Verbandsfahrt und Ghostbike-Aufstellung in Daxlanden",
+      "ort": "Friedrichsplatz, Karlsruhe",
+      "beginn": "2026-12-19T14:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/verbandsfahrt_und_ghostbike_aufstellung_in_daxlanden",
       "bild": null
     },
     {
@@ -1903,6 +1775,78 @@
       "beginn": "2026-12-28T20:15",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_blick_zuruck_nach_vorn-5",
+      "bild": null
+    },
+    {
+      "titel": "Peter und der Wolf (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-29T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/peter_und_der_wolf_ab_4_jahren",
+      "bild": null
+    },
+    {
+      "titel": "Peter und der Wolf (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-29T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/peter_und_der_wolf_ab_4_jahren-1",
+      "bild": null
+    },
+    {
+      "titel": "Show must go on",
+      "ort": "Kammertheater Karlsruhe",
+      "beginn": "2026-12-29T14:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-7",
+      "bild": null
+    },
+    {
+      "titel": "Robin Hood",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2026-12-29T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/robin_hood-7",
+      "bild": null
+    },
+    {
+      "titel": "Show must go on",
+      "ort": "Kammertheater Karlsruhe",
+      "beginn": "2026-12-29T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-6",
+      "bild": null
+    },
+    {
+      "titel": "Die tote Stadt",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-29T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_tote_stadt-1",
+      "bild": null
+    },
+    {
+      "titel": "Disco Queen - Im Fieber der 70er",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2026-12-29T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-80",
+      "bild": null
+    },
+    {
+      "titel": "Romeo und Julia - Gastspiel",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-29T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/romeo_und_julia_gastspiel-1",
+      "bild": null
+    },
+    {
+      "titel": "GRAVITY & OTHER MYTHS",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2026-12-29T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/gravity_other_myths-1",
       "bild": null
     }
   ]
