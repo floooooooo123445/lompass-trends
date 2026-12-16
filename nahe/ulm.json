@@ -10,30 +10,6 @@
   ],
   "termine": [
     {
-      "titel": "Ulmer Wochenmarkt | Münsterplatz",
-      "ort": "Münsterplatz Ulm",
-      "beginn": "2026-12-16T07:00",
-      "kategorie": "markt",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/41922/",
-      "bild": null
-    },
-    {
-      "titel": "Neu-Ulmer Wochenmarkt",
-      "ort": "Petrusplatz, Neu-Ulm",
-      "beginn": "2026-12-16T07:00",
-      "kategorie": "markt",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/1050/",
-      "bild": null
-    },
-    {
-      "titel": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
-      "ort": "Radio freeFM, Ulm",
-      "beginn": "2026-12-16T07:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53213/",
-      "bild": null
-    },
-    {
       "titel": "Winterfreude pur beim Eisstockschießen",
       "ort": "Seeberger Genusswelt GmbH, Ulm",
       "beginn": "2026-12-16T08:00",
@@ -47,14 +23,6 @@
       "beginn": "2026-12-16T09:00",
       "kategorie": "sonstiges",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
-      "bild": null
-    },
-    {
-      "titel": "Das Grüffelokind",
-      "ort": "Altes Theater Ulm",
-      "beginn": "2026-12-16T09:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53360/",
       "bild": null
     },
     {
@@ -79,14 +47,6 @@
       "beginn": "2026-12-16T10:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54072/",
-      "bild": null
-    },
-    {
-      "titel": "Musikalisch durch die Jahreszeiten",
-      "ort": "Naturmuseum Ulm",
-      "beginn": "2026-12-16T10:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54148/",
       "bild": null
     },
     {
@@ -135,22 +95,6 @@
       "beginn": "2026-12-16T11:30",
       "kategorie": "markt",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50754/",
-      "bild": null
-    },
-    {
-      "titel": "Mittagtisch \"Gute Stube\" im Cafe Lebenswert",
-      "ort": "Cafe Lebenswert, Neu-Ulm",
-      "beginn": "2026-12-16T12:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51285/",
-      "bild": null
-    },
-    {
-      "titel": "P12 im Advent",
-      "ort": "Ulmer Münster",
-      "beginn": "2026-12-16T12:00",
-      "kategorie": "konzert",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53932/",
       "bild": null
     },
     {
@@ -354,6 +298,14 @@
       "bild": null
     },
     {
+      "titel": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
+      "ort": "Radio freeFM, Ulm",
+      "beginn": "2026-12-17T07:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53213/",
+      "bild": null
+    },
+    {
       "titel": "Winterspielplatz in der Friedenskirche Neu-Ulm",
       "ort": "Friedenskirche Neu-Ulm",
       "beginn": "2026-12-17T09:30",
@@ -375,6 +327,14 @@
       "beginn": "2026-12-17T11:30",
       "kategorie": "sonstiges",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/48813/",
+      "bild": null
+    },
+    {
+      "titel": "P12 im Advent",
+      "ort": "Ulmer Münster",
+      "beginn": "2026-12-17T12:00",
+      "kategorie": "konzert",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53932/",
       "bild": null
     },
     {
@@ -746,6 +706,22 @@
       "bild": null
     },
     {
+      "titel": "Ulmer Wochenmarkt | Münsterplatz",
+      "ort": "Münsterplatz Ulm",
+      "beginn": "2026-12-19T07:00",
+      "kategorie": "markt",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/41922/",
+      "bild": null
+    },
+    {
+      "titel": "Neu-Ulmer Wochenmarkt",
+      "ort": "Petrusplatz, Neu-Ulm",
+      "beginn": "2026-12-19T07:00",
+      "kategorie": "markt",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/1050/",
+      "bild": null
+    },
+    {
       "titel": "Kreatives Schreiben mit Spazieren – jeden Samstag",
       "ort": "Treffpunkt: vor der Stadtbibliothek Ulm",
       "beginn": "2026-12-19T11:00",
@@ -919,6 +895,14 @@
       "beginn": "2026-12-20T11:00",
       "kategorie": "kurs",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/2278/",
+      "bild": null
+    },
+    {
+      "titel": "Das Grüffelokind",
+      "ort": "Altes Theater Ulm",
+      "beginn": "2026-12-20T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53360/",
       "bild": null
     },
     {
@@ -1183,6 +1167,14 @@
       "beginn": "2026-12-22T20:00",
       "kategorie": "disko",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53844/",
+      "bild": null
+    },
+    {
+      "titel": "Mittagtisch \"Gute Stube\" im Cafe Lebenswert",
+      "ort": "Cafe Lebenswert, Neu-Ulm",
+      "beginn": "2026-12-23T12:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51285/",
       "bild": null
     },
     {
