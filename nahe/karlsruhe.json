@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-16",
+  "stand": "2026-12-17",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,158 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Gestalte den „Platz der Menschenrechte“",
-      "ort": "Zentrum für Kunst und Medien ZKM, Karlsruhe",
-      "beginn": "2026-12-16",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/gestalte_den_platz_der_menschenrechte",
-      "bild": null
-    },
-    {
-      "titel": "VORLESEZEIT in der Kinder- & Jugendbibliothek",
-      "ort": "Stadtbibliothek Karlsruhe, Kinder- und Jugendbibliothek Karlsruhe im Prinz-Max-Palais",
-      "beginn": "2026-12-16T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_kinder_jugendbibliothek-63",
-      "bild": null
-    },
-    {
-      "titel": "Linedance - kostenloses Schnuppertraining",
-      "ort": "Tanzsportzentrum des TSC Rot-Weiss Karlsruhe e.V.",
-      "beginn": "2026-12-16T17:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/linedance_kostenloses_schnuppertraining-1",
-      "bild": null
-    },
-    {
-      "titel": "Mittwochs um 5",
-      "ort": "Badische Landesbibliothek, Karlsruhe",
-      "beginn": "2026-12-16T17:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/mittwochs_um5n-1",
-      "bild": null
-    },
-    {
-      "titel": "C.G. Jung: Das göttliche Kind",
-      "ort": "vhs Karlsruhe",
-      "beginn": "2026-12-16T17:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/cg_jung_das_gottliche_kind",
-      "bild": null
-    },
-    {
-      "titel": "Was sehen wir? Raumgreifender Umbruch des Denkens: Von der Zentralperspektive zur Momentfotografie",
-      "ort": "Badischer Kunstverein, Karlsruhe",
-      "beginn": "2026-12-16T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/was_sehen_wir_raumgreifender_umbruch",
-      "bild": null
-    },
-    {
-      "titel": "Adventskonzert des Fakultätschors Mathematik",
-      "ort": "Gerthsen-Hörsaal, Engesserstr. 9, KIT Karlsruhe, Campus Süd",
-      "beginn": "2026-12-16T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/adventskonzert_des_fakultatschors_mathematik",
-      "bild": null
-    },
-    {
-      "titel": "Der Stern von Bethlehem",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-16T19:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-14",
-      "bild": null
-    },
-    {
-      "titel": "PRIMA Abend Fagott",
-      "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
-      "beginn": "2026-12-16T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_fagott",
-      "bild": null
-    },
-    {
-      "titel": "Jazz Session",
-      "ort": "Hemingway Lounge in Karlsruhe",
-      "beginn": "2026-12-16T19:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/jazz_session-9",
-      "bild": null
-    },
-    {
-      "titel": "Der Stern von Bempflingen",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-16T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_stern_von_bempflingen",
-      "bild": null
-    },
-    {
-      "titel": "Sunset Boulevard",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-16T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/sunset_boulevard-5",
-      "bild": null
-    },
-    {
-      "titel": "Durchatmen. Loslassen. Ankommen.",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-16T20:00",
-      "kategorie": "sport",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/durchatmen_loslassen_ankommen-2",
-      "bild": null
-    },
-    {
-      "titel": "God save the Queen",
-      "ort": "Konzerthaus, Karlsruhe",
-      "beginn": "2026-12-16T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/god_save_the_queen",
-      "bild": null
-    },
-    {
-      "titel": "Schöne Bescherung, Olchis (ab 5 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-17T09:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/schone_bescherung_olchis_ab_5_jahren-2",
-      "bild": null
-    },
-    {
-      "titel": "Wenn Märchen klingen - Jorinde und Joringel",
-      "ort": "Hochschule für Musik Karlsruhe, CampusOne, MUT",
-      "beginn": "2026-12-17T10:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/wenn_marchen_klingen_jorinde_und_joringel",
-      "bild": null
-    },
-    {
-      "titel": "Der satanarchäolügenialkohöllische Wunschpunsch",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-12-17T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-14",
-      "bild": null
-    },
-    {
-      "titel": "Schöne Bescherung, Olchis (ab 5 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-17T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/schone_bescherung_olchis_ab_5_jahren-3",
-      "bild": null
-    },
-    {
-      "titel": "Die Physiker",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-12-17T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_physiker",
-      "bild": null
-    },
     {
       "titel": "Wolkenwandern: Inklusives Theater",
       "ort": "Kaiserstraße 47, Kulturküche, Karlsruhe",
@@ -762,14 +610,6 @@
       "bild": null
     },
     {
-      "titel": "Habibi, das ist echt!",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-12-19T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/habibi_das_ist_echt-2",
-      "bild": null
-    },
-    {
       "titel": "Nussknacker und Weihnachtsklänge",
       "ort": "Kirche St. Bernhard, Karlsruhe",
       "beginn": "2026-12-19T18:00",
@@ -1015,14 +855,6 @@
       "beginn": "2026-12-20T15:15",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-7",
-      "bild": null
-    },
-    {
-      "titel": "Bu sözler bizim – Die Worte gehören uns",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-12-20T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/bu_sozler_bizim_die_worte_gehoren_uns-10",
       "bild": null
     },
     {
@@ -1754,6 +1586,14 @@
       "bild": null
     },
     {
+      "titel": "Die Comedian Harmonists (Zum 25. Mal)",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-27T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_comedian_harmonists_zum_25_mal",
+      "bild": null
+    },
+    {
       "titel": "Weihnachtssingen im Hof der Waldenserkirche Palmbach",
       "ort": "Waldenserkirche Palmbach und Pfarramt, Karlsruhe",
       "beginn": "2026-12-27T18:00",
@@ -1775,14 +1615,6 @@
       "beginn": "2026-12-27T18:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_rote_facher-2",
-      "bild": null
-    },
-    {
-      "titel": "Die Comedian Harmonists",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-27T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_comedian_harmonists-4",
       "bild": null
     },
     {
@@ -2055,6 +1887,110 @@
       "beginn": "2026-12-30T15:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/polaris_das_ratsel_der_polarnacht-4",
+      "bild": null
+    },
+    {
+      "titel": "Der Blaue Planet",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-30T17:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/der_blaue_planet-19",
+      "bild": null
+    },
+    {
+      "titel": "Der satanarchäolügenialkohöllische Wunschpunsch",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2026-12-30T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-16",
+      "bild": null
+    },
+    {
+      "titel": "Von der Erde zum Universum",
+      "ort": "Karlsruhe",
+      "beginn": "2026-12-30T19:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/von_der_erde_zum_universum-48",
+      "bild": null
+    },
+    {
+      "titel": "Improtheater Karlsruhe: Schlüsselmomente",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-30T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/improtheater_karlsruhe_schlusselmomente",
+      "bild": null
+    },
+    {
+      "titel": "Hänsel und Gretel",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2026-12-30T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/hansel_und_gretel-1",
+      "bild": null
+    },
+    {
+      "titel": "Souvenir",
+      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
+      "beginn": "2026-12-30T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/souvenir",
+      "bild": null
+    },
+    {
+      "titel": "Love Letters",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2026-12-30T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/love_letters-9",
+      "bild": null
+    },
+    {
+      "titel": "Der rote Fächer",
+      "ort": "Jakobus-Theater im Theaterhaus Karlsruhe",
+      "beginn": "2026-12-30T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_rote_facher-3",
+      "bild": null
+    },
+    {
+      "titel": "GRAVITY & OTHER MYTHS",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2026-12-30T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/gravity_other_myths",
+      "bild": null
+    },
+    {
+      "titel": "E vornehme Bagasch",
+      "ort": "Badisch Bühn Mundarttheater, Karlsruhe",
+      "beginn": "2026-12-30T20:15",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/e_vornehme_bagasch-29",
+      "bild": null
+    },
+    {
+      "titel": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz”",
+      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
+      "beginn": "2026-12-30T20:15",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles_ohne_netz-7",
+      "bild": null
+    },
+    {
+      "titel": "Petterssons Feuerwerk für den Fuchs (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2026-12-31T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/petterssons_feuerwerk_fur_den_fuchs_ab_5_jahren",
+      "bild": null
+    },
+    {
+      "titel": "Der satanarchäolügenialkohöllische Wunschpunsch",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2026-12-31T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-17",
       "bild": null
     }
   ]
