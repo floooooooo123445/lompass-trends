@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-22",
+  "stand": "2026-12-23",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,86 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "VORLESEZEIT in Mühlburg",
-      "ort": "Stadtbibliothek Karlsruhe, Stadtteilbibliothek Mühlburg",
-      "beginn": "2026-12-22T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_muhlburg-18",
-      "bild": null
-    },
-    {
-      "titel": "Gute-Nacht-Geschichten vor Weihnachten",
-      "ort": "ev. Senfkorn Ladenkirche im Citypark, Karlsruhe",
-      "beginn": "2026-12-22T17:45",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/gute_nacht_geschichten_vor_weihnachten-12",
-      "bild": null
-    },
-    {
-      "titel": "Stimmen verbinden: Stimm-Werkstatt für Frauen",
-      "ort": "Kaiserstraße 47, Kulturküche, Karlsruhe",
-      "beginn": "2026-12-22T18:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/stimmen_verbinden_stimm_werkstatt_fur_frauen-2",
-      "bild": null
-    },
-    {
-      "titel": "Violinabend",
-      "ort": "FächerResidenz, Karlsruhe",
-      "beginn": "2026-12-22T18:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/violinabend",
-      "bild": null
-    },
-    {
-      "titel": "Dramatik und Schicksal",
-      "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
-      "beginn": "2026-12-22T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/dramatik_und_schicksal",
-      "bild": null
-    },
-    {
-      "titel": "Jazz Night 64 – Thomas Siffling – Christmas time is here!",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-22T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/jazz_night_64_thomas_siffling_christmas_time_is_here",
-      "bild": null
-    },
-    {
-      "titel": "Immer noch da",
-      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
-      "beginn": "2026-12-22T20:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/immer_noch_da",
-      "bild": null
-    },
-    {
-      "titel": "Onleihe Sprechstunde",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-23T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/onleihe_sprechstunde-132",
-      "bild": null
-    },
-    {
-      "titel": "Die Weihnachtsgeschichte (ab 5 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-23T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-8",
-      "bild": null
-    },
-    {
-      "titel": "Robin Hood (Staatstheater entspannt)",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-12-23T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/robin_hood_staatstheater_entspannt-2",
-      "bild": null
-    },
     {
       "titel": "Ein Sternbild für Flappi",
       "ort": "Karlsruhe",
@@ -1575,6 +1495,86 @@
       "beginn": "2027-01-05T11:30",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/ein_sternbild_fur_flappi-102",
+      "bild": null
+    },
+    {
+      "titel": "Captain Schnuppes Weltraumreise",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-05T13:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/captain_schnuppes_weltraumreise-51",
+      "bild": null
+    },
+    {
+      "titel": "Vom kleinen Maulwurf, der wissen wollte, wer ihm auf den Kopf gemacht hat (ab 3)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2027-01-05T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/vom_kleinen_maulwurf_der_wissen_wollte-15",
+      "bild": null
+    },
+    {
+      "titel": "Dinosaurier - die Geschichte des Überlebens",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-05T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/dinosaurier_die_geschichte_des_uberlebens-115",
+      "bild": null
+    },
+    {
+      "titel": "Aurora - Wunder des Nordlichts",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-05T17:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/aurora_wunder_des_nordlichts-140",
+      "bild": null
+    },
+    {
+      "titel": "Buchclub „Über den Buchrand hinaus“",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-05T17:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/buchclub_uber_den_buchrand_hinaus-2",
+      "bild": null
+    },
+    {
+      "titel": "Stimmen verbinden: Stimm-Werkstatt für Frauen",
+      "ort": "Kaiserstraße 47, Kulturküche, Karlsruhe",
+      "beginn": "2027-01-05T18:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/stimmen_verbinden_stimm_werkstatt_fur_frauen-3",
+      "bild": null
+    },
+    {
+      "titel": "All das Schöne",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2027-01-05T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/all_das_schone-2",
+      "bild": null
+    },
+    {
+      "titel": "7. Malerdorflauf",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-06T10:00",
+      "kategorie": "sport",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/7_malerdorflauf",
+      "bild": null
+    },
+    {
+      "titel": "Kuh Lieselotte (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2027-01-06T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/kuh_lieselotte_ab_4_jahren",
+      "bild": null
+    },
+    {
+      "titel": "HEUTE ZUM LETZTEN MAL: Die Weihnachtsgeschichte",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-06T11:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/heute_zum_letzten_mal_die_weihnachtsgeschichte",
       "bild": null
     }
   ]
