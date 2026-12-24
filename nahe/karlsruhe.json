@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-23",
+  "stand": "2026-12-24",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,110 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Ein Sternbild für Flappi",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-23T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/ein_sternbild_fur_flappi-96",
-      "bild": null
-    },
-    {
-      "titel": "We wish you a merry Christmas",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-23T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/we_wish_you_a_merry_christmas-2",
-      "bild": null
-    },
-    {
-      "titel": "VORLESEZEIT in der Kinder- & Jugendbibliothek",
-      "ort": "Stadtbibliothek Karlsruhe, Kinder- und Jugendbibliothek Karlsruhe im Prinz-Max-Palais",
-      "beginn": "2026-12-23T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_kinder_jugendbibliothek-64",
-      "bild": null
-    },
-    {
-      "titel": "Die Weihnachtsgeschichte",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-23T17:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/die_weihnachtsgeschichte-19",
-      "bild": null
-    },
-    {
-      "titel": "Gute-Nacht-Geschichten vor Weihnachten",
-      "ort": "ev. Senfkorn Ladenkirche im Citypark, Karlsruhe",
-      "beginn": "2026-12-23T17:45",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/gute_nacht_geschichten_vor_weihnachten-13",
-      "bild": null
-    },
-    {
-      "titel": "PreCollege in Concert",
-      "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
-      "beginn": "2026-12-23T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/precollege_in_concert",
-      "bild": null
-    },
-    {
-      "titel": "Der Stern von Bethlehem",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-23T19:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-10",
-      "bild": null
-    },
-    {
-      "titel": "Die Wut, die bleibt (Nur noch wenige Male)",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-12-23T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_wut_die_bleibt_nur_noch_wenige_male",
-      "bild": null
-    },
-    {
-      "titel": "We wish you a merry Christmas",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-23T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/we_wish_you_a_merry_christmas-3",
-      "bild": null
-    },
-    {
-      "titel": "Buchi trifft...Cool Breeze.",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-23T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/buchi_trifftcool_breeze",
-      "bild": null
-    },
-    {
-      "titel": "STUFENTREFFEN für ALLE!",
-      "ort": "Die Stadtmitte, Karlsruhe",
-      "beginn": "2026-12-23T22:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/stufentreffen_fur_alle-3",
-      "bild": null
-    },
-    {
-      "titel": "Weihnachten bei Opa Franz (ab 4 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-24T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/weihnachten_bei_opa_franz_ab_4_jahren-2",
-      "bild": null
-    },
-    {
-      "titel": "Stups, die kleine Sternschnuppe",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-24T13:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/stups_die_kleine_sternschnuppe-67",
-      "bild": null
-    },
     {
       "titel": "Weihnachten bei Opa Franz (ab 4 Jahren)",
       "ort": "marotte Theater, Karlsruhe",
@@ -151,14 +47,6 @@
       "beginn": "2026-12-24T15:15",
       "kategorie": "konzert",
       "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtssingen",
-      "bild": null
-    },
-    {
-      "titel": "Der Stern von Bethlehem",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-24T17:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-17",
       "bild": null
     },
     {
@@ -207,14 +95,6 @@
       "beginn": "2026-12-25T16:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_madchen_amp_der_nussknacker_nur_noch_wenige_male",
-      "bild": null
-    },
-    {
-      "titel": "Der Blaue Planet",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-25T17:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_blaue_planet-18",
       "bild": null
     },
     {
@@ -954,14 +834,6 @@
       "bild": null
     },
     {
-      "titel": "Spielen ins Neue Jahr",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-31T16:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/spielen_ins_neue_jahr",
-      "bild": null
-    },
-    {
       "titel": "Disco Queen - Im Fieber der 70er",
       "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
       "beginn": "2026-12-31T16:30",
@@ -1575,6 +1447,158 @@
       "beginn": "2027-01-06T11:30",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/heute_zum_letzten_mal_die_weihnachtsgeschichte",
+      "bild": null
+    },
+    {
+      "titel": "Polaris & das Rätsel der Polarnacht",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-06T13:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/polaris_das_ratsel_der_polarnacht-9",
+      "bild": null
+    },
+    {
+      "titel": "Im Namen des Volkes - Karlsruhe hat gesprochen",
+      "ort": "Schlossplatz, Karl-Friedrich-Denkmal, Karlsruhe",
+      "beginn": "2027-01-06T14:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/im_namen_des_volkes_karlsruhe_hat_gesprochen-5",
+      "bild": null
+    },
+    {
+      "titel": "Kuh Lieselotte (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2027-01-06T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/kuh_lieselotte_ab_4_jahren-1",
+      "bild": null
+    },
+    {
+      "titel": "ZUM LETZTEN MAL: Die Weihnachtsgeschichte",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-06T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/zum_letzten_mal_die_weihnachtsgeschichte",
+      "bild": null
+    },
+    {
+      "titel": "Führung „Martin Parr. Parrathon“",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-06T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-10",
+      "bild": null
+    },
+    {
+      "titel": "Schneekönigin - das Musical",
+      "ort": "Badnerlandhalle Neureut, Karlsruhe",
+      "beginn": "2027-01-06T15:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/schneekonigin_das_musical-1",
+      "bild": null
+    },
+    {
+      "titel": "Der Stern von Bethlehem",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-06T17:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-19",
+      "bild": null
+    },
+    {
+      "titel": "50. Dreikönigskonzert des SJBO Karlsruhe (Gastspiel)",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2027-01-06T17:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/50_dreikonigskonzert_des_sjbo_karlsruhe_gastspiel",
+      "bild": null
+    },
+    {
+      "titel": "Die Wut, die bleibt (Zum letzten Mal in dieser Spielzeit)",
+      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
+      "beginn": "2027-01-06T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_wut_die_bleibt_zum_letzten_mal_in_dieser_spielzeit",
+      "bild": null
+    },
+    {
+      "titel": "Kaléko/Kästner : Eine literarische Annäherun",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2027-01-06T18:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/kalekokastner_eine_literarische_annaherun",
+      "bild": null
+    },
+    {
+      "titel": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2027-01-06T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience",
+      "bild": null
+    },
+    {
+      "titel": "Musik & Kosmos: \"Stars of Classic\"",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-06T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/musik_kosmos_stars_of_classic-65",
+      "bild": null
+    },
+    {
+      "titel": "Karneval der Tiere",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2027-01-06T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere-10",
+      "bild": null
+    },
+    {
+      "titel": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2027-01-06T21:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-7",
+      "bild": null
+    },
+    {
+      "titel": "Karneval der Tiere",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2027-01-06T21:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere",
+      "bild": null
+    },
+    {
+      "titel": "Meisterklasse Klavier",
+      "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
+      "beginn": "2027-01-07T10:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/meisterklasse_klavier",
+      "bild": null
+    },
+    {
+      "titel": "Trickfilm-Workshop",
+      "ort": "Stadtbibliothek Karlsruhe, Kinder- und Jugendbibliothek Karlsruhe im Prinz-Max-Palais",
+      "beginn": "2027-01-07T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/trickfilm_workshop-3",
+      "bild": null
+    },
+    {
+      "titel": "Der kleine Eisbär (ab 3)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2027-01-07T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_eisbar_ab3n-3",
+      "bild": null
+    },
+    {
+      "titel": "Schauspielworkshop \" Big Feelings\" für Jugendliche von 13-16 Jahren",
+      "ort": "Imagine, Schauspielschule für Kinder und Jugendliche, Karlsruhe",
+      "beginn": "2027-01-07T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/schauspielworkshop_big_feelings_fur",
       "bild": null
     }
   ]
