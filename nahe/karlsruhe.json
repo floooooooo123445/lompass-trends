@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-24",
+  "stand": "2026-12-25",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,62 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Weihnachten bei Opa Franz (ab 4 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-24T14:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/weihnachten_bei_opa_franz_ab_4_jahren-3",
-      "bild": null
-    },
-    {
-      "titel": "Weihnachtsklänge an Heiligabend auf den Karlsruher Friedhöfen",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-24T14:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtsklange_an_heiligabend_auf",
-      "bild": null
-    },
-    {
-      "titel": "Die Weihnachtsgeschichte",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-24T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/die_weihnachtsgeschichte-20",
-      "bild": null
-    },
-    {
-      "titel": "Weihnachten gemeinsam erleben – Weihnachtskonzerte auf den Friedhöfen der Ortsverwaltungen",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-24T15:15",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachten_gemeinsam_erleben_weihnachtskonzerte",
-      "bild": null
-    },
-    {
-      "titel": "Weihnachtssingen",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-24T15:15",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtssingen",
-      "bild": null
-    },
-    {
-      "titel": "AKZENTE an Heiligabend - Die Nacht der Lichter",
-      "ort": "Evangelische Stadtkirche am Marktplatz Karlsruhe",
-      "beginn": "2026-12-24T23:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/akzente_an_heiligabend_die_nacht_der_lichter",
-      "bild": null
-    },
-    {
-      "titel": "Wie weihnachtelt man (ab 4 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-25T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/wie_weihnachtelt_man_ab_4_jahren",
-      "bild": null
-    },
     {
       "titel": "Die Weihnachtsgeschichte",
       "ort": "Karlsruhe",
@@ -303,14 +247,6 @@
       "beginn": "2026-12-27T15:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/lost_places_in_karlsruhe_fotografien_von_harald_wacker-12",
-      "bild": null
-    },
-    {
-      "titel": "Dinosaurier - die Geschichte des Überlebens",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-27T15:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/dinosaurier_die_geschichte_des_uberlebens-112",
       "bild": null
     },
     {
@@ -1599,6 +1535,110 @@
       "beginn": "2027-01-07T11:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/schauspielworkshop_big_feelings_fur",
+      "bild": null
+    },
+    {
+      "titel": "Der kleine Eisbär (ab 3)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2027-01-07T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_eisbar_ab3n-4",
+      "bild": null
+    },
+    {
+      "titel": "Ein Sternbild für Flappi",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-07T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/ein_sternbild_fur_flappi-103",
+      "bild": null
+    },
+    {
+      "titel": "3-2-1 Liftoff!",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-07T17:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/3_2_1_liftoff-17",
+      "bild": null
+    },
+    {
+      "titel": "Abendführung",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-07T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/abendfuhrung",
+      "bild": null
+    },
+    {
+      "titel": "Einfach tanzen!",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2027-01-07T18:45",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/einfach_tanzen-2",
+      "bild": null
+    },
+    {
+      "titel": "Von der Erde zum Universum",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-07T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/von_der_erde_zum_universum-49",
+      "bild": null
+    },
+    {
+      "titel": "DenkMa(h) l! - Skeptix KA",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-07T19:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/denkmahl_skeptix_ka-10",
+      "bild": null
+    },
+    {
+      "titel": "12 tote Hühner",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2027-01-07T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/12_tote_huhner-8",
+      "bild": null
+    },
+    {
+      "titel": "La Traviata (Wiederaufnahme)",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2027-01-07T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/la_traviata_wiederaufnahme",
+      "bild": null
+    },
+    {
+      "titel": "JAZZ SABBATH",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2027-01-07T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/jazz_sabbath",
+      "bild": null
+    },
+    {
+      "titel": "Queen Heaven - das Original!",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-07T21:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/queen_heaven_das_original-28",
+      "bild": null
+    },
+    {
+      "titel": "Der Grüffelo (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2027-01-08T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_gruffelo_ab_4_jahren-2",
+      "bild": null
+    },
+    {
+      "titel": "Stups, die kleine Sternschnuppe",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-08T11:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/stups_die_kleine_sternschnuppe-71",
       "bild": null
     }
   ]
