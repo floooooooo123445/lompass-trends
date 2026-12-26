@@ -1,6 +1,6 @@
 {
   "stadt": "ulm",
-  "stand": "2026-12-25",
+  "stand": "2026-12-26",
   "quellen": [
     {
       "herausgeber": "Stadt Ulm, Digitale Agenda",
@@ -12,7 +12,7 @@
     {
       "titel": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
       "ort": "Münsterplatz, Ulm",
-      "beginn": "2026-12-25T09:00",
+      "beginn": "2026-12-26T09:00",
       "kategorie": "sonstiges",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
       "bild": null
@@ -20,7 +20,7 @@
     {
       "titel": "Louise Stomps. Konturen des Inneren",
       "ort": "Edwin Scharff MuseumKunstmuseum, Kunstmuseum, Neu-Ulm",
-      "beginn": "2026-12-25T10:00",
+      "beginn": "2026-12-26T10:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53652/",
       "bild": null
@@ -28,113 +28,25 @@
     {
       "titel": "GRÜN kann ab und zu auch sehr skurril sein",
       "ort": "MSZU - Müller Schießzentrum Ulm",
-      "beginn": "2026-12-25T10:00",
+      "beginn": "2026-12-26T10:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54072/",
       "bild": null
     },
     {
-      "titel": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
-      "ort": "HfG-Archiv Ulm",
-      "beginn": "2026-12-25T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53777/",
-      "bild": null
-    },
-    {
-      "titel": "KLÖTZE KLOTZEN 3.0",
-      "ort": "Museum in der Klostermühle, Museum Söflingen, Ulm",
-      "beginn": "2026-12-25T14:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54077/",
-      "bild": null
-    },
-    {
       "titel": "WIR MACHEN ULM",
       "ort": "m25, Ulm",
-      "beginn": "2026-12-25T14:00",
+      "beginn": "2026-12-26T10:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54164/",
       "bild": null
     },
     {
-      "titel": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
-      "ort": "Kunstverein UlmSchuhhaussaal, Schuhhaussaal",
-      "beginn": "2026-12-25T14:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54173/",
-      "bild": null
-    },
-    {
       "titel": "ulm stories",
       "ort": "m25, Ulm",
-      "beginn": "2026-12-25T14:00",
+      "beginn": "2026-12-26T10:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54455/",
-      "bild": null
-    },
-    {
-      "titel": "Stadtführung mit Besichtigung des Münsters",
-      "ort": "Tourist-Information, Stadthaus, Ulm",
-      "beginn": "2026-12-25T14:30",
-      "kategorie": "kurs",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/38736/",
-      "bild": null
-    },
-    {
-      "titel": "ULMFASSBAR",
-      "ort": "Florian Zimmer Theater, Neu-Ulm",
-      "beginn": "2026-12-25T15:00",
-      "kategorie": "festival",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52889/",
-      "bild": null
-    },
-    {
-      "titel": "Spazieren und Leute treffen - jeden Freitag 17 Uhr",
-      "ort": "Treffpunkt: vor der Stadtbibliothek Ulm",
-      "beginn": "2026-12-25T17:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/45203/",
-      "bild": null
-    },
-    {
-      "titel": "Freitags 18 Uhr - Spazieren und Leute treffen",
-      "ort": "Treffpunkt: vor der Stadtbibliothek Ulm",
-      "beginn": "2026-12-25T18:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50636/",
-      "bild": null
-    },
-    {
-      "titel": "Kipppunkte",
-      "ort": "Theater UlmGROSSES HAUS, GROSSES HAUS",
-      "beginn": "2026-12-25T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53687/",
-      "bild": null
-    },
-    {
-      "titel": "Das Ukulele-Mitspiel-Konzert für einen guten Zweck",
-      "ort": "Fiddler’s Green Irish Pub, Pfaffenhofen",
-      "beginn": "2026-12-25T20:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53809/",
-      "bild": null
-    },
-    {
-      "titel": "PRIVACY",
-      "ort": "Cocomo Club Ulm",
-      "beginn": "2026-12-25T21:00",
-      "kategorie": "disko",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53465/",
-      "bild": null
-    },
-    {
-      "titel": "CHRISTMAS inna DANCEHALL MIT SOUND AMBASSADORS 6 MONTARO",
-      "ort": "Hemperium, Ulm",
-      "beginn": "2026-12-25T22:00",
-      "kategorie": "konzert",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54485/",
       "bild": null
     },
     {
@@ -170,19 +82,19 @@
       "bild": null
     },
     {
+      "titel": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
+      "ort": "HfG-Archiv Ulm",
+      "beginn": "2026-12-26T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53777/",
+      "bild": null
+    },
+    {
       "titel": "Feiertagsführung im Museum \"Die Einsteins\"",
       "ort": "Museum „Die Einsteins“, Ulm",
       "beginn": "2026-12-26T11:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53821/",
-      "bild": null
-    },
-    {
-      "titel": "Max und Moritz",
-      "ort": "Theater UlmGROSSES HAUS, GROSSES HAUS",
-      "beginn": "2026-12-26T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53856/",
       "bild": null
     },
     {
@@ -194,11 +106,27 @@
       "bild": null
     },
     {
+      "titel": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
+      "ort": "Kunstverein UlmSchuhhaussaal, Schuhhaussaal",
+      "beginn": "2026-12-26T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54173/",
+      "bild": null
+    },
+    {
       "titel": "Santa Claus is taking a nap",
       "ort": "Stadthaus Ulm",
       "beginn": "2026-12-26T11:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53782/",
+      "bild": null
+    },
+    {
+      "titel": "Stadtführung mit Besichtigung des Münsters",
+      "ort": "Tourist-Information, Stadthaus, Ulm",
+      "beginn": "2026-12-26T11:30",
+      "kategorie": "kurs",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/38736/",
       "bild": null
     },
     {
@@ -210,6 +138,14 @@
       "bild": null
     },
     {
+      "titel": "Max und Moritz",
+      "ort": "Theater UlmGROSSES HAUS, GROSSES HAUS",
+      "beginn": "2026-12-26T13:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53856/",
+      "bild": null
+    },
+    {
       "titel": "Action Painting",
       "ort": "KreativEvents Studio., Ulm",
       "beginn": "2026-12-26T13:00",
@@ -218,11 +154,27 @@
       "bild": null
     },
     {
+      "titel": "KLÖTZE KLOTZEN 3.0",
+      "ort": "Museum in der Klostermühle, Museum Söflingen, Ulm",
+      "beginn": "2026-12-26T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54077/",
+      "bild": null
+    },
+    {
       "titel": "Samstagsnachmittag - Spazieren und Leute treffen",
       "ort": "Treffpunkt: vor der Stadtbibliothek Ulm",
       "beginn": "2026-12-26T15:00",
       "kategorie": "sonstiges",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50639/",
+      "bild": null
+    },
+    {
+      "titel": "ULMFASSBAR",
+      "ort": "Florian Zimmer Theater, Neu-Ulm",
+      "beginn": "2026-12-26T15:00",
+      "kategorie": "festival",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52889/",
       "bild": null
     },
     {
@@ -863,6 +815,78 @@
       "beginn": "2027-01-07T19:30",
       "kategorie": "konzert",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52829/",
+      "bild": null
+    },
+    {
+      "titel": "Kasperle baut einen Schneemann",
+      "ort": "Erstes Ulmer Kasperle Theater",
+      "beginn": "2027-01-08T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/2257/",
+      "bild": null
+    },
+    {
+      "titel": "Freitagsvorlesen in der Kinderbibliothek",
+      "ort": "Kinderbibliothek Ulm",
+      "beginn": "2027-01-08T15:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/38828/",
+      "bild": null
+    },
+    {
+      "titel": "Lasercutter (X-Tool)-Einweisung",
+      "ort": "Makerspace Zentralbibliothek Ulm",
+      "beginn": "2027-01-08T16:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/49634/",
+      "bild": null
+    },
+    {
+      "titel": "Männer WG",
+      "ort": "Theaterei Herrlingen, Blaustein",
+      "beginn": "2027-01-08T17:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51480/",
+      "bild": null
+    },
+    {
+      "titel": "Ein Abenteuer-Abend mit der Jungen Ulmer Bühne in der Stadtbibliothek Ulm",
+      "ort": "Kinderbibliothek Ulm",
+      "beginn": "2027-01-08T18:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54277/",
+      "bild": null
+    },
+    {
+      "titel": "Groove on Ice",
+      "ort": "Eissportanlage des Donaubad, Neu-Ulm",
+      "beginn": "2027-01-08T19:00",
+      "kategorie": "disko",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53758/",
+      "bild": null
+    },
+    {
+      "titel": "Crochet Bag Workshop",
+      "ort": "KreativEvents Studio., Ulm",
+      "beginn": "2027-01-08T19:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54120/",
+      "bild": null
+    },
+    {
+      "titel": "Tango Mundo – mit Didi Kraus, Veit Hübner, Klaus Dieter Mayer & Bobbi Fischer",
+      "ort": "Medienhaus Neue Pressegesellschaft, Ulm",
+      "beginn": "2027-01-08T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53893/",
+      "bild": null
+    },
+    {
+      "titel": "Kinder-Hochschule: Wenn Maschinen mitreden",
+      "ort": "vh UlmClub Orange, Club Orange",
+      "beginn": "2027-01-09T10:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53650/",
       "bild": null
     }
   ]
