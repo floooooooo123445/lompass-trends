@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-25",
+  "stand": "2026-12-26",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,94 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Die Weihnachtsgeschichte",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-25T13:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/die_weihnachtsgeschichte-21",
-      "bild": null
-    },
-    {
-      "titel": "Der Stern von Bethlehem",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-25T15:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-18",
-      "bild": null
-    },
-    {
-      "titel": "La-La-Lametta",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-25T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-6",
-      "bild": null
-    },
-    {
-      "titel": "Das Mädchen & Der Nussknacker (Nur noch wenige Male)",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-25T16:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_madchen_amp_der_nussknacker_nur_noch_wenige_male",
-      "bild": null
-    },
-    {
-      "titel": "Moskitos (Zum vorletzten Mal)",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-12-25T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/moskitos_zum_vorletzten_mal",
-      "bild": null
-    },
-    {
-      "titel": "Musik & Kosmos: \"Stars of Classic\"",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-25T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/musik_kosmos_stars_of_classic-61",
-      "bild": null
-    },
-    {
-      "titel": "La-La-Lametta",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-25T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-7",
-      "bild": null
-    },
-    {
-      "titel": "Das Mädchen & Der Nussknacker (Nur noch wenige Male)",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-25T20:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_madchen_amp_der_nussknacker_nur_noch_wenige_male-1",
-      "bild": null
-    },
-    {
-      "titel": "Pink Floyd - The DARK SIDE of the MOON",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-25T21:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/pink_floyd_the_dark_side_of_the_moon-63",
-      "bild": null
-    },
-    {
-      "titel": "Last Christmas Miracle",
-      "ort": "Schwarzwaldhalle / Kongresszentrum Karlsruhe",
-      "beginn": "2026-12-26",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/last_christmas_miracle",
-      "bild": null
-    },
-    {
-      "titel": "Wie weihnachtelt man (ab 4 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-26T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/wie_weihnachtelt_man_ab_4_jahren-1",
-      "bild": null
-    },
     {
       "titel": "Lars - der kleine Eisbär",
       "ort": "Karlsruhe",
@@ -1639,6 +1551,190 @@
       "beginn": "2027-01-08T11:30",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/stups_die_kleine_sternschnuppe-71",
+      "bild": null
+    },
+    {
+      "titel": "Mittagskonzert",
+      "ort": "Kleine Kirche Karlsruhe",
+      "beginn": "2027-01-08T12:15",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/mittagskonzert-4",
+      "bild": null
+    },
+    {
+      "titel": "Lars - der kleine Eisbär",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-08T13:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/lars_der_kleine_eisbar-84",
+      "bild": null
+    },
+    {
+      "titel": "Der Grüffelo (ab 4 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2027-01-08T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_gruffelo_ab_4_jahren-3",
+      "bild": null
+    },
+    {
+      "titel": "Polaris & das Rätsel der Polarnacht",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-08T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/polaris_das_ratsel_der_polarnacht-10",
+      "bild": null
+    },
+    {
+      "titel": "Workshop: Den Alltag stören",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-08T15:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/workshop_den_alltag_storen",
+      "bild": null
+    },
+    {
+      "titel": "Führung „Update! Die Sammlung neu sichten – Szenenwechsel 4“",
+      "ort": "Städtische Galerie Karlsruhe",
+      "beginn": "2027-01-08T16:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_update_die_sammlung_neu_sichten_szenenwechsel4n-22",
+      "bild": null
+    },
+    {
+      "titel": "Mädchenschrift",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2027-01-08T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/madchenschrift-2",
+      "bild": null
+    },
+    {
+      "titel": "Aurora - Wunder des Nordlichts",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-08T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/aurora_wunder_des_nordlichts-141",
+      "bild": null
+    },
+    {
+      "titel": "AUFTAKT – Bildende Kunst und Musik im Dialog",
+      "ort": "GEDOK Künstlerinnenforum, Karlsruhe",
+      "beginn": "2027-01-08T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/auftakt_bildende_kunst_und_musik_im_dialog",
+      "bild": null
+    },
+    {
+      "titel": "Man kann auch in die Höhe fallen",
+      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
+      "beginn": "2027-01-08T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/man_kann_auch_in_die_hohe_fallen-2",
+      "bild": null
+    },
+    {
+      "titel": "WLADIMIR KAMINER",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2027-01-08T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/wladimir_kaminer",
+      "bild": null
+    },
+    {
+      "titel": "Cinderella (Musikalisch begleitet durch eingespielte Orchestermusik der Badischen Staatskapelle)",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2027-01-08T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/cinderella_musikalisch_begleitet_durch",
+      "bild": null
+    },
+    {
+      "titel": "Disco Queen - Im Fieber der 70er",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2027-01-08T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-63",
+      "bild": null
+    },
+    {
+      "titel": "MICHAEL KREBS",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2027-01-08T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/michael_krebs-1",
+      "bild": null
+    },
+    {
+      "titel": "Berlin – Die Sinfonie der Großstadt (35mm, stumm)",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-08T20:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/berlin_die_sinfonie_der_grostadt_35mm_stumm",
+      "bild": null
+    },
+    {
+      "titel": "LIVING THEORY - a tribute to LINKIN PARK",
+      "ort": "Substage Karlsruhe e.V.",
+      "beginn": "2027-01-08T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/living_theory_a_tribute_to_linkin_park",
+      "bild": null
+    },
+    {
+      "titel": "Stefan Reusch › Reusch rettet 2026 – Der Jahresrückblick",
+      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
+      "beginn": "2027-01-08T20:15",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/stefan_reusch_reusch_rettet_2026_der_jahresruckblick",
+      "bild": null
+    },
+    {
+      "titel": "Geheimnis Dunkle Materie",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-08T21:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/geheimnis_dunkle_materie-23",
+      "bild": null
+    },
+    {
+      "titel": "AUFTAKT 2027 – Bildende Kunst und Musik im Dialog",
+      "ort": "GEDOK Künstlerinnenforum, Karlsruhe",
+      "beginn": "2027-01-09",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/auftakt_2027_bildende_kunst_und_musik_im_dialog",
+      "bild": null
+    },
+    {
+      "titel": "Internationaler Händel-Jugendwettbewerb 2027",
+      "ort": "Hochschule für Musik, Genuit-Saal, Karlsruhe",
+      "beginn": "2027-01-09T09:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/internationaler_handel_jugendwettbewerb2027n",
+      "bild": null
+    },
+    {
+      "titel": "Everybody move now! Yoga im Museum",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-09T09:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/everybody_move_now_yoga_im_museum-2",
+      "bild": null
+    },
+    {
+      "titel": "Vom kleinen Maulwurf, der wissen wollte, wer ihm auf den Kopf gemacht hat (ab 3)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2027-01-09T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/vom_kleinen_maulwurf_der_wissen_wollte-16",
+      "bild": null
+    },
+    {
+      "titel": "Puzzletreff",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-09T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/puzzletreff-8",
       "bild": null
     }
   ]
