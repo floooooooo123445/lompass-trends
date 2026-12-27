@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-26",
+  "stand": "2026-12-27",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,134 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Lars - der kleine Eisbär",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-26T13:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/lars_der_kleine_eisbar-81",
-      "bild": null
-    },
-    {
-      "titel": "Stapeln (Staatstheater entspannt)",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-12-26T14:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/stapeln_staatstheater_entspannt-1",
-      "bild": null
-    },
-    {
-      "titel": "Ein Sternbild für Flappi",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-26T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/ein_sternbild_fur_flappi-99",
-      "bild": null
-    },
-    {
-      "titel": "Karlsruher Schlosskonzerte - Eintritt frei",
-      "ort": "Zieglersaal im Restaurant Akropolis, Karlsruhe",
-      "beginn": "2026-12-26T15:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/karlsruher_schlosskonzerte_eintritt_frei",
-      "bild": null
-    },
-    {
-      "titel": "La-La-Lametta",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-26T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-8",
-      "bild": null
-    },
-    {
-      "titel": "Musik & Kosmos: \"Stars of Classic\"",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-26T17:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/musik_kosmos_stars_of_classic-62",
-      "bild": null
-    },
-    {
-      "titel": "Hänsel und Gretel",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-26T17:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/hansel_und_gretel",
-      "bild": null
-    },
-    {
-      "titel": "Geschichten aus dem Wiener Wald (Nur noch wenige Male)",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-12-26T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/geschichten_aus_dem_wiener_wald_nur_noch_wenige_male",
-      "bild": null
-    },
-    {
-      "titel": "J. S. Bach – Weihnachtsoratorium Teil IV-VI, BWV 248",
-      "ort": "Christuskirche Karlsruhe",
-      "beginn": "2026-12-26T18:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/j_s_bach_weihnachtsoratorium_teil_iv_vi_bwv248n",
-      "bild": null
-    },
-    {
-      "titel": "Aurora - Wunder des Nordlichts",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-26T19:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aurora_wunder_des_nordlichts-136",
-      "bild": null
-    },
-    {
-      "titel": "La-La-Lametta",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-26T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-9",
-      "bild": null
-    },
-    {
-      "titel": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz”",
-      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
-      "beginn": "2026-12-26T20:15",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles_ohne_netz-6",
-      "bild": null
-    },
-    {
-      "titel": "Queen Heaven - das Original!",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-26T21:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/queen_heaven_das_original-24",
-      "bild": null
-    },
-    {
-      "titel": "Rund um's Karlsruher Schloss - Hofgeschwätz und Gartenkunst",
-      "ort": "Schlossplatz, Karl-Friedrich-Denkmal, Karlsruhe",
-      "beginn": "2026-12-27T11:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/rund_ums_karlsruher_schloss_hofgeschwatz-2",
-      "bild": null
-    },
-    {
-      "titel": "Furzipups, der Knatterdrache (ab 3 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-27T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/furzipups_der_knatterdrache_ab_3_jahren",
-      "bild": null
-    },
-    {
-      "titel": "NEU: Fritz Fliege fliegt ins Weltall",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-27T11:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/neu_fritz_fliege_fliegt_ins_weltall-15",
-      "bild": null
-    },
     {
       "titel": "Stups, die kleine Sternschnuppe",
       "ort": "Karlsruhe",
@@ -1735,6 +1607,198 @@
       "beginn": "2027-01-09T11:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/puzzletreff-8",
+      "bild": null
+    },
+    {
+      "titel": "Kostenfreier Schnittkurs an Beerensträuchern und kleinen Obstbäumen in Grötzingen",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-09T13:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/kostenfreier_schnittkurs_an_beerenstrauchern",
+      "bild": null
+    },
+    {
+      "titel": "Das neue Staatstheater – Baustellenführung durch Modul 1",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2027-01-09T13:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_neue_staatstheater_baustellenfuhrung_durch_modul1n-2",
+      "bild": null
+    },
+    {
+      "titel": "Vom kleinen Maulwurf, der wissen wollte, wer ihm auf den Kopf gemacht hat (ab 3)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2027-01-09T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/vom_kleinen_maulwurf_der_wissen_wollte-17",
+      "bild": null
+    },
+    {
+      "titel": "Stapeln (Staatstheater entspannt)",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2027-01-09T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/stapeln_staatstheater_entspannt-2",
+      "bild": null
+    },
+    {
+      "titel": "Der Blaue Planet",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-09T17:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/der_blaue_planet-21",
+      "bild": null
+    },
+    {
+      "titel": "Die Comedian Harmonists (Inklusive Audiodeskription)",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2027-01-09T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_comedian_harmonists_inklusive_audiodeskription",
+      "bild": null
+    },
+    {
+      "titel": "Pink Floyd - The DARK SIDE of the MOON",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-09T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/pink_floyd_the_dark_side_of_the_moon-65",
+      "bild": null
+    },
+    {
+      "titel": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2027-01-09T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-8",
+      "bild": null
+    },
+    {
+      "titel": "Karneval der Tiere",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2027-01-09T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere-11",
+      "bild": null
+    },
+    {
+      "titel": "Disco Queen - Im Fieber der 70er",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2027-01-09T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-77",
+      "bild": null
+    },
+    {
+      "titel": "Prima Facie",
+      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
+      "beginn": "2027-01-09T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/prima_facie",
+      "bild": null
+    },
+    {
+      "titel": "Was man von hier aus sehen kann",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2027-01-09T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/was_man_von_hier_aus_sehen_kann-2",
+      "bild": null
+    },
+    {
+      "titel": "ALEXANDER SCHEER | ANDREAS DRESEN & BAND",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2027-01-09T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/alexander_scheer_andreas_dresen_band",
+      "bild": null
+    },
+    {
+      "titel": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz”",
+      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
+      "beginn": "2027-01-09T20:15",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles_ohne_netz-10",
+      "bild": null
+    },
+    {
+      "titel": "Kosmos extrem",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-09T21:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/kosmos_extrem-20",
+      "bild": null
+    },
+    {
+      "titel": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2027-01-09T21:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-9",
+      "bild": null
+    },
+    {
+      "titel": "Karneval der Tiere",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2027-01-09T21:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere-1",
+      "bild": null
+    },
+    {
+      "titel": "80ER PARTY",
+      "ort": "Substage Karlsruhe e.V.",
+      "beginn": "2027-01-09T21:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/80er_party",
+      "bild": null
+    },
+    {
+      "titel": "Sonntagsführung: Highlights",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2027-01-10T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/sonntagsfuhrung_highlights",
+      "bild": null
+    },
+    {
+      "titel": "Michel in der Suppenschüssel (ab 5 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2027-01-10T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/michel_in_der_suppenschussel_ab_5_jahren",
+      "bild": null
+    },
+    {
+      "titel": "Jazz & More for Kids",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2027-01-10T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/jazz_more_for_kids-1",
+      "bild": null
+    },
+    {
+      "titel": "\"Jazz & More for Kids\" (und ALLE unter 100) . Im SANDKORN",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2027-01-10T11:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/jazz_more_for_kids_und_alle_unter_100_im_sandkorn-6",
+      "bild": null
+    },
+    {
+      "titel": "4. Sinfoniekonzert",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2027-01-10T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/4_sinfoniekonzert",
+      "bild": null
+    },
+    {
+      "titel": "NEU: Fritz Fliege fliegt ins Weltall",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-10T11:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/neu_fritz_fliege_fliegt_ins_weltall-17",
       "bild": null
     }
   ]
