@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-28",
+  "stand": "2026-12-29",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,102 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Gentlemenräuber, Geiselgangster, Glatteisspion - Verbrechen in Karlsruhe",
-      "ort": "Schranke neben der Pforte des Bundesverfassungsgerichts, Karlsruhe",
-      "beginn": "2026-12-28T13:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/gentlemenrauber_geiselgangster_glatteisspion-3",
-      "bild": null
-    },
-    {
-      "titel": "Der kleine Eisbär (ab 3)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-28T14:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_eisbar_ab3n-2",
-      "bild": null
-    },
-    {
-      "titel": "Zeitreise - Vom Urknall zum Menschen",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-28T15:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/zeitreise_vom_urknall_zum_menschen-106",
-      "bild": null
-    },
-    {
-      "titel": "Polaris & das Rätsel der Polarnacht",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-28T17:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/polaris_das_ratsel_der_polarnacht-2",
-      "bild": null
-    },
-    {
-      "titel": "Der Zauberer von Oz",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-28T17:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-17",
-      "bild": null
-    },
-    {
-      "titel": "Winterzauber: Ballett-Geschichten im Kerzenschein mit live Kammerorchester",
-      "ort": "Badnerlandhalle Neureut, Karlsruhe",
-      "beginn": "2026-12-28T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/winterzauber_ballett_geschichten_im",
-      "bild": null
-    },
-    {
-      "titel": "Disco Queen - Im Fieber der 70er",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-28T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-79",
-      "bild": null
-    },
-    {
-      "titel": "Adams Äpfel",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-28T20:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/adams_apfel-4",
-      "bild": null
-    },
-    {
-      "titel": "Die Spiegelfechter — Blick zurück nach vorn!",
-      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
-      "beginn": "2026-12-28T20:15",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_blick_zuruck_nach_vorn-5",
-      "bild": null
-    },
-    {
-      "titel": "Mit der Linie 4 auf Entdeckungstour - unterwegs mit der Tram und zu Fuß",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-29T11:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/mit_der_linie_4_auf_entdeckungstour-3",
-      "bild": null
-    },
-    {
-      "titel": "Peter und der Wolf (ab 4 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-29T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/peter_und_der_wolf_ab_4_jahren",
-      "bild": null
-    },
-    {
-      "titel": "Polaris & das Rätsel der Polarnacht",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-29T11:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/polaris_das_ratsel_der_polarnacht-3",
-      "bild": null
-    },
     {
       "titel": "NEU: Fritz Fliege fliegt ins Weltall",
       "ort": "Karlsruhe",
@@ -1778,19 +1682,75 @@
       "bild": null
     },
     {
-      "titel": "Der Zauberer von Oz",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2027-01-11T09:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-20",
+      "titel": "Internetcafe 55+ Grötzingen",
+      "ort": "Begegnungsstätte Grötzingen, Karlsruhe",
+      "beginn": "2027-01-11T15:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/internetcafe_55_grotzingen-7",
       "bild": null
     },
     {
-      "titel": "Der Zauberer von Oz",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2027-01-11T11:00",
+      "titel": "PRIMA Abend Trompete",
+      "ort": "Hochschule für Musik, Genuit-Saal, Karlsruhe",
+      "beginn": "2027-01-11T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_trompete",
+      "bild": null
+    },
+    {
+      "titel": "Priscilla - Königin der Wüste (TheaterFilm)",
+      "ort": "Staatstheater, siehe Beschreibung, Karlsruhe",
+      "beginn": "2027-01-11T19:00",
       "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-21",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/priscilla_konigin_der_wuste_theaterfilm",
+      "bild": null
+    },
+    {
+      "titel": "Dr. Thomas Reddmann: Der Sternhimmel 2027",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2027-01-11T19:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/dr_thomas_reddmann_der_sternhimmel2027n",
+      "bild": null
+    },
+    {
+      "titel": "Vortrag: Vorschau auf den Sternhimmel 2027",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2027-01-11T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/vortrag_vorschau_auf_den_sternhimmel2027n",
+      "bild": null
+    },
+    {
+      "titel": "4. Sinfoniekonzert",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2027-01-11T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/4_sinfoniekonzert-1",
+      "bild": null
+    },
+    {
+      "titel": "Musikgymnasium in concert I",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-11T19:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/musikgymnasium_in_concert_i",
+      "bild": null
+    },
+    {
+      "titel": "Leggiamo i giornali",
+      "ort": "Centro = Schul- und Kulturzentrum der Deutsch-Italienischen Gesellschaft e.V. Karlsruhe",
+      "beginn": "2027-01-12T10:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/leggiamo_i_giornali-23",
+      "bild": null
+    },
+    {
+      "titel": "Nils Karlsson Däumling",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2027-01-12T10:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/nils_karlsson_daumling-2",
       "bild": null
     }
   ]

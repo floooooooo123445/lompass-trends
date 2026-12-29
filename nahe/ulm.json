@@ -1,6 +1,6 @@
 {
   "stadt": "ulm",
-  "stand": "2026-12-28",
+  "stand": "2026-12-29",
   "quellen": [
     {
       "herausgeber": "Stadt Ulm, Digitale Agenda",
@@ -12,7 +12,7 @@
     {
       "titel": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
       "ort": "Radio freeFM, Ulm",
-      "beginn": "2026-12-28T07:00",
+      "beginn": "2026-12-29T07:00",
       "kategorie": "sonstiges",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53213/",
       "bild": null
@@ -20,7 +20,7 @@
     {
       "titel": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
       "ort": "Münsterplatz, Ulm",
-      "beginn": "2026-12-28T09:00",
+      "beginn": "2026-12-29T09:00",
       "kategorie": "sonstiges",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
       "bild": null
@@ -28,81 +28,9 @@
     {
       "titel": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
       "ort": "Stadthaus Ulm",
-      "beginn": "2026-12-28T10:00",
+      "beginn": "2026-12-29T10:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52996/",
-      "bild": null
-    },
-    {
-      "titel": "Santa Claus is taking a nap",
-      "ort": "Stadthaus Ulm",
-      "beginn": "2026-12-28T10:00",
-      "kategorie": "kultur",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53782/",
-      "bild": null
-    },
-    {
-      "titel": "Quartierstreff Mitte/Ost",
-      "ort": "Bürgerhaus MitteCafeteria (EG), Cafeteria (EG), Ulm",
-      "beginn": "2026-12-28T13:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51276/",
-      "bild": null
-    },
-    {
-      "titel": "Stadtführung mit Besichtigung des Münsters",
-      "ort": "Tourist-Information, Stadthaus, Ulm",
-      "beginn": "2026-12-28T14:30",
-      "kategorie": "kurs",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/38736/",
-      "bild": null
-    },
-    {
-      "titel": "Lust auf einen Spaziergang?",
-      "ort": "Gegenüber Straßenbahnhaltestelle Staufenring, Ulm",
-      "beginn": "2026-12-28T14:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/48574/",
-      "bild": null
-    },
-    {
-      "titel": "Conni - Das Musical",
-      "ort": "Edwin-Scharff-Haus, Neu-Ulm",
-      "beginn": "2026-12-28T15:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52994/",
-      "bild": null
-    },
-    {
-      "titel": "KI Walk – jeden Montag",
-      "ort": "Treffpunkt: vor der Stadtbibliothek Ulm",
-      "beginn": "2026-12-28T18:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47145/",
-      "bild": null
-    },
-    {
-      "titel": "Französisch Spaziergang - jeden Montag",
-      "ort": "Treffpunkt: vor der Stadtbibliothek Ulm",
-      "beginn": "2026-12-28T18:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47143/",
-      "bild": null
-    },
-    {
-      "titel": "BRAITINGER - Palastrock aus Ulm",
-      "ort": "Altes Theater Ulm",
-      "beginn": "2026-12-28T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53553/",
-      "bild": null
-    },
-    {
-      "titel": "FUCKIN' MONDAY: Getränkebörse!",
-      "ort": "Hinteres Kreuz, Ulm",
-      "beginn": "2026-12-28T21:00",
-      "kategorie": "disko",
-      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50410/",
       "bild": null
     },
     {
@@ -111,6 +39,14 @@
       "beginn": "2026-12-29T10:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54072/",
+      "bild": null
+    },
+    {
+      "titel": "Santa Claus is taking a nap",
+      "ort": "Stadthaus Ulm",
+      "beginn": "2026-12-29T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53782/",
       "bild": null
     },
     {
@@ -159,6 +95,14 @@
       "beginn": "2026-12-29T13:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53652/",
+      "bild": null
+    },
+    {
+      "titel": "Stadtführung mit Besichtigung des Münsters",
+      "ort": "Tourist-Information, Stadthaus, Ulm",
+      "beginn": "2026-12-29T14:30",
+      "kategorie": "kurs",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/38736/",
       "bild": null
     },
     {
@@ -378,6 +322,14 @@
       "bild": null
     },
     {
+      "titel": "Quartierstreff Mitte/Ost",
+      "ort": "Bürgerhaus MitteCafeteria (EG), Cafeteria (EG), Ulm",
+      "beginn": "2026-12-31T13:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51276/",
+      "bild": null
+    },
+    {
       "titel": "Silvester im Florian Zimmer Theater",
       "ort": "Florian Zimmer Theater, Neu-Ulm",
       "beginn": "2026-12-31T15:00",
@@ -463,6 +415,22 @@
       "beginn": "2026-12-31T21:00",
       "kategorie": "disko",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53468/",
+      "bild": null
+    },
+    {
+      "titel": "KI Walk – jeden Montag",
+      "ort": "Treffpunkt: vor der Stadtbibliothek Ulm",
+      "beginn": "2027-01-04T18:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47145/",
+      "bild": null
+    },
+    {
+      "titel": "Französisch Spaziergang - jeden Montag",
+      "ort": "Treffpunkt: vor der Stadtbibliothek Ulm",
+      "beginn": "2027-01-04T18:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47143/",
       "bild": null
     },
     {
@@ -815,6 +783,38 @@
       "beginn": "2027-01-10T19:00",
       "kategorie": "konzert",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53637/",
+      "bild": null
+    },
+    {
+      "titel": "Kleine Buchentdecker*innen in der Zentralbibliothek",
+      "ort": "Kinderbibliothek Ulm",
+      "beginn": "2027-01-11T15:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54278/",
+      "bild": null
+    },
+    {
+      "titel": "Yoga mit Stuhl Prävention (10er Kurs)",
+      "ort": "Stuntwerk, Senden",
+      "beginn": "2027-01-11T17:00",
+      "kategorie": "sport",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/49840/",
+      "bild": null
+    },
+    {
+      "titel": "Yoga Mobility Präventionskurs (10er Kurs)",
+      "ort": "Stuntwerk, Senden",
+      "beginn": "2027-01-11T18:00",
+      "kategorie": "sport",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/48399/",
+      "bild": null
+    },
+    {
+      "titel": "ROXY singt!",
+      "ort": "ROXY UlmWerkhalle, Werkhalle",
+      "beginn": "2027-01-11T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50830/",
       "bild": null
     }
   ]
