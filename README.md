@@ -5,15 +5,26 @@ Die Trends des Monats für Haiko — eine Datei für alle (Stufe 415).
 ## Was der Job tut
 
 Am 1. jedes Monats um 06:17 UTC fragt `erzeuge.mjs` die Schnittstelle von
-Anthropic einmal mit Websuche nach den Trends des Monats auf TikTok und
-Instagram: je Plattform 5–10 Trends mit Titel und Beschreibung (deutsch und
-englisch), Quelle und 3–8 öffentlichen Videos; dazu (seit Stufe 528) 3–8
-Playlists des Monats bei Apple Music oder Spotify mit Titel, Link und, wenn
-gefunden, Bild — die App zeigt sie auf „Lieder im Trend". Jede Video-Adresse wird über
-oEmbed von TikTok oder YouTube geprüft, tote fallen. Bleibt je Plattform
-mindestens ein Trend, schreibt der Job `aktuell.json` und
-`archiv/JJJJ-MM.json` und committet beide. Sonst bricht er ab, und die alte
-Datei bleibt.
+Anthropic mit Websuche nach den Trends der letzten vier Wochen auf TikTok
+und Instagram (seit Runde 39; bis dahin „dieser Monat", der am 1. noch keine
+Artikel hatte): je Plattform 3–8 Trends mit Titel und Beschreibung (deutsch
+und englisch), Quelle und öffentlichen Videos; dazu (seit Stufe 528) 3–8
+Playlists bei Apple Music oder Spotify mit Titel, Link und, wenn gefunden,
+Bild — die App zeigt sie auf „Lieder im Trend". Gefährliche Trends schließt
+der Auftrag aus: nichts, wovor Medien, Behörden, Schulen oder
+Verkehrsbetriebe warnen, keine Mutproben (Freigabe „Ja, gefährliche
+ausschließen", 01.11.2026). In einem zweiten Schritt sucht er je Plattform
+(YouTube, TikTok) Videos zu genau diesen Trends, nur auf deren Domäne. Jede
+Video-Adresse wird über oEmbed von TikTok oder YouTube geprüft, tote fallen.
+Bleiben zusammen mindestens drei Trends (bis Runde 38: je Plattform einer),
+schreibt der Job `aktuell.json` und `archiv/JJJJ-MM.json` und committet
+beide. Sonst bricht er ab, und die alte Datei bleibt. Ein Netzfehler wird
+zweimal wiederholt, eine Antwort ohne JSON einmal nachgefragt.
+
+Seit Stufe 1186 läuft dazwischen jeden Montag um 06:23 UTC ein kleiner Lauf
+(`trends-woche.yml`, `node erzeuge.mjs --woche`): 2 bis 4 neue Trends der letzten
+zwei Wochen je Plattform. Sie stehen vor den Trends der letzten Läufe, was älter
+als sechs Wochen ist, fällt. In der Woche des großen Laufs setzt er aus.
 
 Die App lädt nur `aktuell.json`, ohne Schlüssel:
 `https://raw.githubusercontent.com/floooooooo123445/lompass-trends/main/aktuell.json`
@@ -21,8 +32,11 @@ Die App lädt nur `aktuell.json`, ohne Schlüssel:
 ## Was er kostet
 
 Etwa 1–2 $ im Monat über deinen Anthropic-Schlüssel (Websuche 10 $ je 1000
-Suchen, höchstens 20 je Lauf, dazu die Tokens). GitHub Actions ist in einem
-öffentlichen Repo kostenlos.
+Suchen, dazu die Tokens; Schätzung aus Stufe 415). Seit Runde 39 fragt ein
+Lauf bis zu dreimal — der Auftrag mit höchstens 40 Suchen (bis dahin 20),
+dann die Videosuche für YouTube und für TikTok mit je höchstens 15 —, also
+eher mehr. Der kleine Lauf der Woche sucht höchstens 13-mal, dazu je Videosuche
+höchstens 5-mal; zusammen etwa 2 bis 4 $ im Monat. GitHub Actions ist in einem öffentlichen Repo kostenlos.
 
 ## Einrichten
 
@@ -35,7 +49,8 @@ Suchen, höchstens 20 je Lauf, dazu die Tokens). GitHub Actions ist in einem
 
 ## Von Hand anstoßen
 
-Actions → „Trends des Monats" → „Run workflow".
+Actions → „Trends des Monats" → „Run workflow". Der Schalter „Nur Probe" ist
+vorgewählt (siehe unten); für einen echten Lauf ihn abwählen.
 
 Ohne Commit im Repo schaltet GitHub einen Zeitplan nach 60 Tagen ab; der
 monatliche Commit der Datei hält ihn wach.
@@ -57,6 +72,15 @@ ohne Commit, und listet Trends mit Medium, Datum und Adresse. Den Auftrag
 selbst zeigt `node erzeuge.mjs --auftrag JJJJ-MM`, ohne Netz. Der monatliche
 Lauf bleibt aus, bis der Nutzer nach der Probe „ja" sagt (harte Regel 6,
 Nachtrag 563).
+
+**Seit Runde 39 läuft die Probe auf GitHub** (seine Wahl vom 01.11.2026,
+Nachtrag 666): „Run workflow" mit dem vorgewählten Schalter „Nur Probe"
+ruft `node erzeuge.mjs --probe "$RUNNER_TEMP/probe.json"` mit dem Secret
+auf. Das Protokoll zeigt die Trends mit Medium, Datum und Adresse, je
+gefallenem Trend den Grund und die Videos vor und nach der Prüfung;
+gespeichert und committet wird nichts. Am Rechner geht es weiter wie oben.
+Nach der Probe vom 01.11.2026 hat er den Lauf freigegeben („Ja, gefährliche
+ausschließen"); der Zeitplan ist an.
 
 ## Die Musikvideos der Woche (seit Stufe 562)
 

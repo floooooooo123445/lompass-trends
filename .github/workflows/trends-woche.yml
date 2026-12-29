@@ -1,0 +1,60 @@
+# Stufe 1186 — der kleine Lauf der Trends, jeden Montag um 06:23 UTC, mit etwa
+# einem Drittel der Suchen („Und die trends wöchentlich statt monatlich", der
+# Nutzer, 29.12.2026; „Wöchentlich, kleiner"). Er legt neue Trends vor die der
+# letzten Läufe. In der Woche des großen Laufs (`monat.yml`, am 1.) setzt er aus.
+name: Trends der Woche
+
+on:
+  schedule:
+    - cron: '23 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trends-des-monats
+  cancel-in-progress: false
+
+jobs:
+  erzeugen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # Lief der große Lauf in den letzten drei Tagen oder kommt er in den
+      # nächsten drei, braucht es den kleinen nicht. Auf Knopfdruck läuft er immer.
+      - name: Woche des großen Laufs?
+        id: woche
+        run: |
+          heute=$(date -u +%-d)
+          bald=$(date -u -d '+3 days' +%-d)
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$heute" -le 4 ] || [ "$bald" -le 3 ]; }; then
+            echo "aussetzen=ja" >> "$GITHUB_OUTPUT"
+          else
+            echo "aussetzen=nein" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Trends der Woche erzeugen
+        if: ${{ steps.woche.outputs.aussetzen == 'nein' }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node erzeuge.mjs --woche
+
+      - name: Datei committen
+        if: ${{ steps.woche.outputs.aussetzen == 'nein' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add aktuell.json archiv/
+          if git diff --cached --quiet; then
+            echo "Keine Änderung."
+            exit 0
+          fi
+          git commit -m "Trends $(date -u +%Y-%m-%d)"
+          git push
