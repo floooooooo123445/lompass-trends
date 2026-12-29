@@ -28,6 +28,15 @@
 //   node erzeuge.mjs --inhaltmonat <Zeitpunkt>
 //                                    schreibt den Monat des Inhalts eines
 //                                    Laufs zu diesem Zeitpunkt (Stufe 999)
+//   node erzeuge.mjs --woche         der kleine Lauf der Woche (Stufe 1186)
+//   node erzeuge.mjs --zusammen -    liest `{ neu, alt }` von stdin und
+//                                    schreibt die Datei der Woche (ohne Netz)
+//
+// Stufe 1186 (29.12.2026): „Und die trends wöchentlich statt monatlich" (der
+// Nutzer), dazu seine Wahl „Wöchentlich, kleiner". Am 1. läuft der große Lauf
+// wie bisher, jeden Montag dazwischen (`trends-woche.yml`) ein kleiner mit
+// etwa einem Drittel der Suchen. Er ersetzt die Datei nicht, er legt seine
+// neuen Trends vor die der letzten Läufe (`zusammen`).
 //
 // Stufe 999 (08.12.2026): Die Datei trägt `inhaltMonat` — den Monat, aus dem
 // die Trends stammen (die App nennt ihn in der Überschrift); und die Schleife
@@ -351,17 +360,23 @@ const MODELL = process.env.TRENDS_MODELL || 'claude-sonnet-5-5';
 // Listen zurück („Mein Suchlimit war nach wenigen Abfragen aufgebraucht").
 const SUCHEN_MAX = Number(process.env.TRENDS_SUCHEN_MAX || 40);
 const VIDEO_SUCHEN_MAX = 15;
-const NAME = 'lompass-trends (monatlicher Job; github.com/floooooooo123445/lompass-trends)';
+// Stufe 1186 — der kleine Lauf der Woche: ein Drittel der Suchen.
+const KLEIN = { suchen: 13, videoSuchen: 5, tageAlt: 42, jePlattform: 8 };
+const NAME = 'lompass-trends (Job der Trends; github.com/floooooooo123445/lompass-trends)';
 
-function auftrag(monat) {
+function auftrag(monat, woche = null) {
   // Runde 39: Der Lauf ist am 1. des Monats — „dieser Monat" hatte da noch keine
   // Artikel. Gefragt wird deshalb nach den letzten vier Wochen; `monat` bleibt
-  // der Monat der Datei.
-  return `Du beobachtest TikTok und Instagram und beschreibst, was dort in den letzten vier Wochen (bis Anfang ${monat}) gelaufen ist und noch läuft. Du beobachtest, du berätst nicht.
-You observe TikTok and Instagram and describe what has been trending there in the last four weeks (up to the start of ${monat}) and still is. You observe, you do not advise.
+  // der Monat der Datei. Stufe 1186: `woche` (JJJJ-MM-TT) macht daraus den
+  // kleinen Auftrag über die letzten zwei Wochen.
+  const de = woche === null ? `in den letzten vier Wochen (bis Anfang ${monat})` : `in den letzten zwei Wochen (bis ${woche})`;
+  const en = woche === null ? `in the last four weeks (up to the start of ${monat})` : `in the last two weeks (up to ${woche})`;
+  const spanne = woche === null ? ['3 bis 8 Trends der letzten vier Wochen', '3 to 8 trends of the last four weeks'] : ['2 bis 4 neue Trends der letzten zwei Wochen', '2 to 4 new trends of the last two weeks'];
+  return `Du beobachtest TikTok und Instagram und beschreibst, was dort ${de} gelaufen ist und noch läuft. Du beobachtest, du berätst nicht.
+You observe TikTok and Instagram and describe what has been trending there ${en} and still is. You observe, you do not advise.
 
 Aufgabe / Task:
-- Je Plattform (TikTok, Instagram) 3 bis 8 Trends der letzten vier Wochen; lieber weniger, dafür belegt. For each platform (TikTok, Instagram) 3 to 8 trends of the last four weeks; fewer but sourced is better.
+- Je Plattform (TikTok, Instagram) ${spanne[0]}; lieber weniger, dafür belegt. For each platform (TikTok, Instagram) ${spanne[1]}; fewer but sourced is better.
 - Zuerst Deutschland, Österreich und die Schweiz (DACH); andere Länder nur, wenn der Trend dort nachweislich angekommen ist. Germany, Austria and Switzerland (DACH) first; other countries only if the trend has demonstrably arrived there.
 - Nur Trends, über die ein Medium berichtet (Zeitung, Sender, Nachrichtenseite, Fachportal); kein Marketing-Blog, kein Trend-Tool, keine KI-Seite. Only trends a news outlet reports on (newspaper, broadcaster, news site, trade portal); no marketing blog, no trend tool, no AI site.
 - Je Trend / per trend: "id" (Kleinbuchstaben, Ziffern, Bindestriche / lowercase, digits, hyphens), "bereich" (genau einer von / exactly one of: ${GRENZEN.bereiche.join(', ')}), "titel" {"de","en"} (höchstens / at most ${GRENZEN.titelMax} Zeichen/characters), "beschreibung" {"de","en"} (ein Satz, höchstens / one sentence, at most ${GRENZEN.beschreibungMax} Zeichen/characters), "quelle" (Pflicht: die https-Adresse des Artikels, in dem du ihn gelesen hast / required: the https address of the article you read it in), "quelleName" (Pflicht: der Name des Mediums, höchstens ${GRENZEN.quelleNameMax} Zeichen / required: the outlet's name, at most ${GRENZEN.quelleNameMax} characters), "quelleDatum" (Pflicht: das Erscheinungsdatum des Artikels, JJJJ-MM-TT / required: the article's publication date, YYYY-MM-DD), "videos": 1 bis 5 öffentliche Videos / 1 to 5 public videos, je / each {"plattform": "youtube"|"tiktok"|"instagram", "url", "id", "creator"}.
@@ -483,7 +498,7 @@ export function naechsterSchritt(nachrichten, daten) {
 
 // Runde 39: `inhalt` und `domains` für den zweiten Schritt (Videos je Trend),
 // sonst wie bisher der Auftrag des Monats ohne Domänen-Grenze.
-async function frageAnthropic(schluessel, monat, inhalt = auftrag(monat), domains = null) {
+async function frageAnthropic(schluessel, monat, inhalt = auftrag(monat), domains = null, klein = false) {
   let nachrichten = [{ role: 'user', content: inhalt }];
   let behaelter = null;
   let nachgefragt = 0;
@@ -498,7 +513,7 @@ async function frageAnthropic(schluessel, monat, inhalt = auftrag(monat), domain
       body: JSON.stringify({
         model: MODELL,
         max_tokens: 16000,
-        tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: domains ? VIDEO_SUCHEN_MAX : SUCHEN_MAX, ...(domains ? { allowed_domains: domains } : {}) }],
+        tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: domains ? (klein ? KLEIN.videoSuchen : VIDEO_SUCHEN_MAX) : klein ? KLEIN.suchen : SUCHEN_MAX, ...(domains ? { allowed_domains: domains } : {}) }],
         ...(behaelter === null ? {} : { container: behaelter }),
         messages: nachrichten,
       }),
@@ -645,13 +660,13 @@ Trends: ${JSON.stringify(liste)}
 Antworte nur mit JSON / Answer with JSON only: {"<id>": [{"url": "…", "creator": "…"}], …}`;
 }
 
-async function videosErgaenzen(schluessel, monat, roh) {
+async function videosErgaenzen(schluessel, monat, roh, klein = false) {
   const trends = GRENZEN.plattformen.flatMap((p) => (Array.isArray(roh[p]) ? roh[p] : [])).filter(istObjekt);
   if (trends.length === 0) return;
   for (const suche of VIDEO_SUCHE) {
     let gefunden;
     try {
-      gefunden = jsonAus(await frageAnthropic(schluessel, monat, videoAuftrag(trends, suche.art), suche.domains));
+      gefunden = jsonAus(await frageAnthropic(schluessel, monat, videoAuftrag(trends, suche.art), suche.domains, klein));
     } catch (fehler) {
       console.log(`Videosuche ${suche.plattform}: ${fehler.message}`);
       continue;
@@ -691,7 +706,34 @@ function probeBefund(roh) {
   return zeilen.join('\n');
 }
 
-async function lauf(probe = null) {
+/**
+ * Stufe 1186 — die Datei der Woche: die neuen Trends zuerst, dahinter die der
+ * letzten Läufe, solange ihre Quelle höchstens sechs Wochen alt ist (ohne Datum:
+ * solange die alte Datei es ist), höchstens acht je Plattform, jede Kennung und
+ * jede Quelle einmal. Findet der kleine Lauf keine Playlists, bleiben die alten.
+ */
+function zusammen(neu, alt) {
+  if (alt === null) return neu;
+  const grenze = new Date(Date.parse(neu.erzeugtAm) - KLEIN.tageAlt * 86400000).toISOString().slice(0, 10);
+  const plattformen = {};
+  for (const name of GRENZEN.plattformen) {
+    const liste = [...neu.plattformen[name]];
+    for (const trend of alt.plattformen[name]) {
+      const doppelt = liste.some((eins) => eins.id === trend.id || eins.quelle === trend.quelle);
+      if (!doppelt && (trend.quelleDatum ?? alt.erzeugtAm.slice(0, 10)) >= grenze) liste.push(trend);
+    }
+    plattformen[name] = liste.slice(0, Math.max(KLEIN.jePlattform, neu.plattformen[name].length));
+  }
+  const playlists = neu.playlists ?? alt.playlists;
+  return { ...neu, plattformen, ...(playlists === undefined ? {} : { playlists }) };
+}
+
+function alteDatei(wurzel) {
+  const pfad = join(wurzel, 'aktuell.json');
+  return existsSync(pfad) ? pruefeDatei(JSON.parse(readFileSync(pfad, 'utf8'))) : null;
+}
+
+async function lauf(probe = null, klein = false) {
   if (probe !== null && liegtImRepo(probe)) {
     throw new Error('Die Probe schreibt nur außerhalb des Repos — bitte einen Pfad außerhalb nennen.');
   }
@@ -712,7 +754,7 @@ async function lauf(probe = null) {
   let fehler = null;
   for (let versuch = 1; versuch <= VERSUCHE_MAX; versuch += 1) {
     try {
-      await einVersuch(schluessel, monat, jetzt, probe);
+      await einVersuch(schluessel, monat, jetzt, probe, klein);
       return;
     } catch (grund) {
       fehler = grund;
@@ -724,15 +766,17 @@ async function lauf(probe = null) {
 
 const VERSUCHE_MAX = 2;
 
-async function einVersuch(schluessel, monat, jetzt, probe) {
-  const roh = jsonAus(await frageAnthropic(schluessel, monat));
-  await videosErgaenzen(schluessel, monat, roh);
+async function einVersuch(schluessel, monat, jetzt, probe, klein) {
+  const inhaltDesAuftrags = klein ? auftrag(monat, jetzt.toISOString().slice(0, 10)) : auftrag(monat);
+  const roh = jsonAus(await frageAnthropic(schluessel, monat, inhaltDesAuftrags, null, klein));
+  await videosErgaenzen(schluessel, monat, roh, klein);
 
   const vorab = pruefeDatei({
     version: 1,
     monat,
     // Stufe 999 — der Monat des Inhalts für die Überschrift der App.
-    inhaltMonat: inhaltMonatVon(jetzt),
+    // Der kleine Lauf (Stufe 1186) blickt nur zwei Wochen zurück: sein Monat.
+    inhaltMonat: klein ? monat : inhaltMonatVon(jetzt),
     erzeugtAm: jetzt.toISOString(),
     plattformen: { tiktok: roh.tiktok, instagram: roh.instagram },
     // Stufe 528
@@ -746,13 +790,16 @@ async function einVersuch(schluessel, monat, jetzt, probe) {
     throw new Error('Die Antwort trägt keinen brauchbaren Trend.');
   }
 
-  const datei = pruefeDatei({
+  const wurzel = dirname(fileURLToPath(import.meta.url));
+  const geprueft = pruefeDatei({
     ...vorab,
     plattformen: {
       tiktok: await nurLebendeVideos(vorab.plattformen.tiktok),
       instagram: await nurLebendeVideos(vorab.plattformen.instagram),
     },
   });
+  // Stufe 1186: In der Woche muss mindestens einer neu sein, die übrigen kommen aus den letzten Läufen.
+  const datei = klein && geprueft !== null ? zusammen(geprueft, alteDatei(wurzel)) : geprueft;
   // Runde 39: Mindestens drei Trends zusammen — die App mischt TikTok und Instagram
   // ohnehin („Bitte tiktok und instagram mischen das braucht es nicht zu unterteilen“,
   // der Nutzer); Medien berichten über Instagram seltener (Probe vom 01.11.: 0 Trends).
@@ -767,7 +814,6 @@ async function einVersuch(schluessel, monat, jetzt, probe) {
     throw new Error('Nach der Prüfung der Videos bleiben keine drei Trends. Die alte Datei bleibt.');
   }
 
-  const wurzel = dirname(fileURLToPath(import.meta.url));
   const inhalt = `${JSON.stringify(datei, null, 2)}\n`;
   // Stufe 563 — die Probe: nur an den Pfad außerhalb des Repos, sonst nichts.
   if (probe !== null) {
@@ -801,7 +847,7 @@ async function creatorStdin() {
 
 // Stufe 563 — der Auftrag eines Monats auf stdout, ohne Netz (für den Test im Hauptrepo).
 async function auftragAusgeben() {
-  process.stdout.write(auftrag(process.argv[3] ?? new Date().toISOString().slice(0, 7)));
+  process.stdout.write(auftrag(process.argv[3] ?? new Date().toISOString().slice(0, 7), process.argv[4] ?? null));
 }
 
 // Stufe 999 — der nächste Schritt der Unterhaltung zu `{ nachrichten, antwort }`
@@ -810,6 +856,12 @@ async function auftragAusgeben() {
 async function schrittStdin() {
   const { nachrichten, antwort } = JSON.parse(readFileSync(0, 'utf8'));
   process.stdout.write(JSON.stringify(naechsterSchritt(nachrichten, antwort)));
+}
+
+// Stufe 1186 — die Datei der Woche aus `{ neu, alt }` von stdin, ohne Netz.
+async function zusammenStdin() {
+  const { neu, alt } = JSON.parse(readFileSync(0, 'utf8'));
+  process.stdout.write(JSON.stringify(pruefeDatei(zusammen(neu, alt))));
 }
 
 async function inhaltMonatAusgeben() {
@@ -829,7 +881,9 @@ const ablauf =
             ? inhaltMonatAusgeben()
             : process.argv[2] === '--probe'
               ? lauf(process.argv[3] ?? '')
-              : lauf();
+              : process.argv[2] === '--zusammen'
+                ? zusammenStdin()
+                : lauf(null, process.argv[2] === '--woche');
 ablauf.catch((fehler) => {
   console.error(fehler instanceof Error ? fehler.message : fehler);
   process.exit(1);
