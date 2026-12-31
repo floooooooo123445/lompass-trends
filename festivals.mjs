@@ -253,6 +253,7 @@ async function frageAnthropic(schluessel, inhalt) {
   let nachrichten = [{ role: 'user', content: inhalt }];
   let behaelter = null;
   let nachgefragt = false;
+  let gesucht = 0;
   for (let runde = 0; runde < RUNDEN_MAX; runde += 1) {
     const antwort = await holeMitWiederholung(ANTHROPIC, {
       method: 'POST',
@@ -260,16 +261,21 @@ async function frageAnthropic(schluessel, inhalt) {
       body: JSON.stringify({
         model: MODELL,
         max_tokens: 16000,
-        tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: SUCHEN_JE_FRAGE }],
+        tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: Math.max(1, SUCHEN_JE_FRAGE - gesucht) }],
         ...(behaelter === null ? {} : { container: behaelter }),
         messages: nachrichten,
       }),
     });
     if (!antwort.ok) throw new Error(`Anthropic antwortet ${antwort.status}: ${(await antwort.text()).slice(0, 300)}`);
     const daten = await antwort.json();
+    // Der Deckel gilt für die ganze Frage, auch wenn die Antwort über mehrere Runden kommt.
+    gesucht += daten?.usage?.server_tool_use?.web_search_requests ?? 0;
     if (typeof daten?.container?.id === 'string') behaelter = daten.container.id;
     const schritt = naechsterSchritt(nachrichten, daten);
-    if (schritt.art === 'fertig') return jsonAus(schritt.text);
+    if (schritt.art === 'fertig') {
+      console.log(`${gesucht} Suchen.`);
+      return jsonAus(schritt.text);
+    }
     if (schritt.art === 'nachfragen') {
       if (nachgefragt) break;
       nachgefragt = true;
