@@ -157,3 +157,37 @@ Findet der Job für eine Stadt nichts, bleibt ihre alte Datei.
 
 **Einrichten:** nichts außer „Read and write permissions" (wie für die
 Trends). Actions → „In der Nähe" → „Run workflow" für den ersten Lauf.
+
+## Die Termine der Festivals (seit Stufe 1193)
+
+Am 3. jedes Monats um 05:37 UTC fragt `festivals.mjs` die Schnittstelle von
+Anthropic mit Websuche nach den Tagen der nächsten Ausgabe der Festivals, von
+denen die App nur den üblichen Monat kennt, und schreibt
+`festivals/aktuell.json`. Gefragt wird nur, was in den kommenden elf Monaten
+liegt und noch keine Tage hat, zuerst, wonach am längsten nicht gefragt wurde
+(`festivals/gefragt.json`): höchstens 60 Festivals je Lauf, zehn je Frage. Hinaus
+gehen nur Name, Stadt, Land, Monat und Seite der Festivals.
+
+**Jeder Termin trägt die Seite, auf der er steht.** Der Job öffnet sie danach
+selbst (höflich wie „In der Nähe", mit `robots.txt`): Gibt es sie nicht oder nennt
+sie das Jahr nicht, fällt der Termin. Ein Termin neben der üblichen Zeit, aus einem
+anderen Jahr oder von einer Plattform wie Instagram fällt auch. Was nicht belegt
+ist, bleibt in der App „Termin noch offen".
+
+Die App lädt nur diese Datei, ohne Schlüssel, und legt die Tage über ihre
+eingebaute Liste:
+`https://raw.githubusercontent.com/floooooooo123445/lompass-trends/main/festivals/aktuell.json`
+
+**Was er kostet:** höchstens 72 Suchen je Lauf (Websuche 10 $ je 1000 Suchen),
+dazu die Tokens, über deinen Anthropic-Schlüssel. Was ein Lauf wirklich kostet,
+zeigt nach der Probe die Anthropic-Konsole. Die Zahl der Festivals steht oben in
+`festivals.mjs` (`FESTIVALS_JE_LAUF`).
+
+**Einrichten:** nichts Neues. Der Lauf nimmt das Secret `ANTHROPIC_API_KEY` und die
+„Read and write permissions" der Trends. Actions → „Festivals des Monats" → „Run
+workflow": Der Schalter „Nur Probe" ist vorgewählt und zeigt die Termine mit ihrer
+Seite im Protokoll, ohne zu speichern; für einen echten Lauf ihn abwählen.
+
+**Die Liste** `festivals-quellen.json` kommt aus der App: Dort schreibt
+`node tools/trends/festivals-quellen.mjs` sie neu, wenn die Festivalliste wächst.
+Die Tests der reinen Teile laufen ohne Netz: `node --test`.
