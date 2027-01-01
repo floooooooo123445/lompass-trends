@@ -3,13 +3,6 @@
  "monat": "2027-01",
  "ausgaben": [
   {
-   "id": "carnevale-ivrea",
-   "von": "2027-01-06",
-   "bis": "2027-02-09",
-   "quelle": "https://www.dolcevia.com/en/events/italy/carnaval-of-ivrea-battle-of-the-oranges/",
-   "geprueftAm": "2027-01-01"
-  },
-  {
    "id": "sydney-festival",
    "von": "2027-01-07",
    "bis": "2027-01-25",
@@ -21,20 +14,6 @@
    "von": "2027-01-13",
    "bis": "2027-01-16",
    "quelle": "https://discovergroningen.com/en/event/eurosonic-noorderslag/",
-   "geprueftAm": "2027-01-01"
-  },
-  {
-   "id": "patras-karneval",
-   "von": "2027-01-17",
-   "bis": "2027-03-14",
-   "quelle": "https://www.carnivalpatras.gr/en/",
-   "geprueftAm": "2027-01-01"
-  },
-  {
-   "id": "rijeka-karneval",
-   "von": "2027-01-17",
-   "bis": "2027-02-10",
-   "quelle": "https://visitrijeka.hr/en/mala-povijest-rijeckog-karnevala",
    "geprueftAm": "2027-01-01"
   },
   {
@@ -59,45 +38,10 @@
    "geprueftAm": "2027-01-01"
   },
   {
-   "id": "adelaide-fringe",
-   "von": "2027-02-19",
-   "bis": "2027-03-21",
-   "quelle": "https://adelaidefringe.com.au/faq",
-   "geprueftAm": "2027-01-01"
-  },
-  {
-   "id": "cape-town-jazz",
-   "von": "2027-03-04",
-   "bis": "2027-03-26",
-   "quelle": "https://iol.co.za/capetimes/lifestyle/2026-10-31-cape-town-international-jazz-festival-expands-across-the-city-for-march-2027/",
-   "geprueftAm": "2027-01-01"
-  },
-  {
-   "id": "kaziukas",
-   "von": "2027-03-05",
-   "bis": "2027-03-07",
-   "quelle": "https://festivus.lt/kalendorius",
-   "geprueftAm": "2027-01-01"
-  },
-  {
-   "id": "vive-latino",
-   "von": "2027-03-13",
-   "bis": "2027-03-14",
-   "quelle": "https://www.jornada.com.mx/noticia/2026/11/06/espectaculos/vive-latino-2027-cartel-completo-fechas-y-preventa-de-boletos",
-   "geprueftAm": "2027-01-01"
-  },
-  {
    "id": "melbourne-comedy",
    "von": "2027-03-24",
    "bis": "2027-04-18",
    "quelle": "https://www.comedyfestival.com.au/news/first-highlights-announced-for-the-2027-melbourne-international-comedy-festival/",
-   "geprueftAm": "2027-01-01"
-  },
-  {
-   "id": "zermatt-unplugged",
-   "von": "2027-04-06",
-   "bis": "2027-04-10",
-   "quelle": "https://zermatt-unplugged.ch/en/news/zermatt-unplugged-2027/",
    "geprueftAm": "2027-01-01"
   },
   {
@@ -112,13 +56,6 @@
    "von": "2027-04-23",
    "bis": "2027-04-24",
    "quelle": "https://www.nuernberg.de/internet/stadtportal/blaue_nacht.html",
-   "geprueftAm": "2027-01-01"
-  },
-  {
-   "id": "stagecoach",
-   "von": "2027-04-23",
-   "bis": "2027-04-25",
-   "quelle": "https://www.axs.com/artists/104741/stagecoach-country-music-festival-tickets",
    "geprueftAm": "2027-01-01"
   },
   {
@@ -171,20 +108,6 @@
    "geprueftAm": "2027-01-01"
   },
   {
-   "id": "rosenfest-kasanlak",
-   "von": "2027-06-04",
-   "bis": "2027-06-06",
-   "quelle": "https://www.bta.bg/bg/news/lik/1216203-kulminatsionnite-dni-na-praznika-na-rozata-v-kazanlak-prez-2027-g-shte-sa-4-5-",
-   "geprueftAm": "2027-01-01"
-  },
-  {
-   "id": "afro-nation",
-   "von": "2027-06-09",
-   "bis": "2027-06-11",
-   "quelle": "https://www.afronation.com/book-tickets-2027",
-   "geprueftAm": "2027-01-01"
-  },
-  {
    "id": "dark-mofo",
    "von": "2027-06-09",
    "bis": "2027-06-22",
@@ -217,20 +140,6 @@
    "von": "2027-06-23",
    "bis": "2027-06-26",
    "quelle": "https://www.konserterinorge.no/festivaler/tons-of-rock/english/",
-   "geprueftAm": "2027-01-01"
-  },
-  {
-   "id": "defqon-1",
-   "von": "2027-06-24",
-   "bis": "2027-06-27",
-   "quelle": "https://weraveyou.com/2026/07/defqon-1-2027-dates-holy-grounds/",
-   "geprueftAm": "2027-01-01"
-  },
-  {
-   "id": "couleur-cafe",
-   "von": "2027-06-25",
-   "bis": "2027-06-27",
-   "quelle": "https://www.brussels.be/couleurcafe",
    "geprueftAm": "2027-01-01"
   },
   {
@@ -290,31 +199,10 @@
    "geprueftAm": "2027-01-01"
   },
   {
-   "id": "peter-und-paul-bretten",
-   "von": "2027-07-02",
-   "bis": "2027-07-05",
-   "quelle": "https://peter-und-paul.de/",
-   "geprueftAm": "2027-01-01"
-  },
-  {
-   "id": "parklife",
-   "von": "2027-07-10",
-   "bis": "2027-07-11",
-   "quelle": "https://parklife.uk.com/",
-   "geprueftAm": "2027-01-01"
-  },
-  {
    "id": "annafest",
    "von": "2027-07-23",
    "bis": "2027-08-02",
    "quelle": "https://www.annafest.bayern/",
-   "geprueftAm": "2027-01-01"
-  },
-  {
-   "id": "bayreuther-festspiele",
-   "von": "2027-07-24",
-   "bis": "2027-08-24",
-   "quelle": "https://www.bayreuther-festspiele.de/en/fsdb/performances/2027/",
    "geprueftAm": "2027-01-01"
   }
  ]

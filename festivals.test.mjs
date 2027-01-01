@@ -86,48 +86,85 @@ test('aus der Antwort zählt nur ein gefragtes Festival im gefragten Jahr, nahe 
       'schief',
     ],
   };
-  assert.deepEqual(ausgabenAus(antwort, teil, HEUTE), [{ id: 'a', von: '2027-06-04', bis: '2027-06-06', quelle: 'https://a.example/', geprueftAm: HEUTE }]);
+  assert.deepEqual(ausgabenAus(antwort, teil, HEUTE), [{ id: 'a', von: '2027-06-04', bis: '2027-06-06', quelle: 'https://a.example/', geprueftAm: HEUTE, seiten: ['https://a.example/'] }]);
   assert.deepEqual(ausgabenAus({ ausgaben: 'nichts' }, teil, HEUTE), []);
 });
 
-test('eine Seite, die es nicht gibt oder die das Jahr nicht nennt, belegt nichts; eine gesperrte widerlegt nichts', () => {
-  const lang = 'Programm und Anreise. '.repeat(40);
-  const tage = zeile('a', '2027-06-04');
-  assert.match(grundGegenSeite({ status: 404, text: '' }, tage), /gibt es nicht/);
-  assert.match(grundGegenSeite({ status: 0, text: '' }, tage), /gibt es nicht/);
-  assert.match(grundGegenSeite({ status: 200, text: `<p>${lang} 4. bis 6. Juni 2026</p><script>2027</script>` }, tage), /nennt 2027 nicht/);
-  assert.equal(grundGegenSeite({ status: 200, text: `<p>${lang} 4. bis 6. Juni 2027</p>` }, tage), null);
-  assert.equal(grundGegenSeite({ status: 200, text: '<div id="app"></div>' }, tage), null);
-  assert.equal(grundGegenSeite({ status: 403, text: '' }, tage), null);
-});
+// Stufe 1193d
+const LANG = 'Programm und Anreise. '.repeat(40);
+const seite = (text) => ({ status: 200, text: `<p>${LANG} ${text} ${LANG}</p>` });
 
-// Stufe 1193b
-test('im Protokoll heißt nur „gelesen", was der Job gelesen hat', () => {
-  const lang = 'Programm und Anreise. '.repeat(40);
-  const tage = zeile('a', '2027-06-04');
-  const befund = (seite) => protokollZeile(seite, tage).split(':')[0];
-  assert.equal(befund({ status: 200, text: `<p>${lang} 4. bis 6. Juni 2027</p>` }), 'gelesen');
-  for (const seite of [{ status: 403, text: '' }, { status: 503, text: '' }, { status: 200, text: '<div id="app"></div>' }]) {
-    assert.equal(befund(seite), 'nicht lesbar');
+test('eine Seite belegt nur, was der Job gelesen hat und was sie auf den Tag nennt', () => {
+  const tage = zeile('a', '2027-06-04', '2027-06-06');
+  const grund = (antwort) => grundGegenSeite(antwort, tage);
+  assert.match(grund({ status: 404, text: '' }), /gibt es nicht/);
+  assert.match(grund({ status: 0, text: '' }), /gibt es nicht/);
+  for (const antwort of [{ status: 403, text: '' }, { status: 503, text: '' }, { status: 200, text: '<div id="app"></div>' }]) {
+    assert.match(grund(antwort), /nicht lesbar/);
   }
-  assert.equal(befund({ status: 404, text: '' }), 'fällt, die Seite gibt es nicht');
+  assert.match(grund({ status: 200, text: `<p>${LANG} 4. bis 6. Juni 2026</p><script>2027</script>` }), /nennt 2027 nicht/);
+  for (const text of ['Juni 2027', '4. Juni 2027', '5. bis 7. Juni 2027', '4. bis 6. Juli 2027', `4. bis 6. Juni 2026. ${LANG} Wir sehen uns 2027`, `4. Juni ${LANG} 6. Juni 2027`]) {
+    assert.match(grund(seite(text)), /nennt die Tage nicht/, text);
+  }
+  assert.equal(protokollZeile(seite('4. bis 6. Juni 2027'), tage), 'belegt: a 2027-06-04 bis 2027-06-06 https://a.example/termine');
 });
 
-/** Ein Lauf ohne Netz: 25 Festivals in drei Fragen; die Seite ist gesperrt, also zählt jeder Termin. */
+test('die Tage stehen in vielen Sprachen und Schreibweisen', () => {
+  const gleicherMonat = ['4.–6. Juni 2027', '4 &ndash; 6 June 2027', 'June 4-6, 2027', 'Friday, June 4, 2027, through Sunday, June 6, 2027', 'du 4 au 6 juin 2027', '4-6 czerwca 2027', '2027. június 4–6.', '4-6 Haziran 2027', '4-6 юни 2027', '2027年6月4日-6日', '04.06.–06.06.2027', '04.-06.06.27', '04/06/2027 - 06/06/2027', '06/04/2027 - 06/06/2027', '2027-06-04 bis 2027-06-06'];
+  for (const text of gleicherMonat) assert.equal(grundGegenSeite(seite(text), zeile('a', '2027-06-04', '2027-06-06')), null, text);
+  for (const text of ['29 janvier au 7 f&eacute;vrier 2027', 'Jan 29 – Feb 7, 2027', '29.1. – 7.2.2027']) {
+    assert.equal(grundGegenSeite(seite(text), zeile('a', '2027-01-29', '2027-02-07')), null, text);
+  }
+  assert.equal(grundGegenSeite(seite('Saturday 29 May 2027'), zeile('a', '2027-05-29')), null);
+  // Erst im Browser gefüllt, aber mit Daten für Suchmaschinen.
+  const daten = '<script type="application/ld+json">{"startDate":"2027-06-04T12:00","endDate":"2027-06-06"}</script><div id="app"></div>';
+  assert.equal(grundGegenSeite({ status: 200, text: daten }, zeile('a', '2027-06-04', '2027-06-06')), null);
+});
+
+test('der Job nimmt die erste Seite, die beide Tage nennt, und ohne eine solche fällt der Termin', () =>
+  probelauf({}, async ({ datei, laufe: los }) => {
+    const quellen = [festival('a'), festival('b')];
+    const seiten = ['https://gesperrt.example/', 'https://nur-monat.example/', 'https://tage.example/'];
+    const gelesen = [];
+    await los({
+      quellen,
+      frage: async () => ({
+        ausgaben: [
+          { id: 'a', von: '2027-06-04', bis: '2027-06-06', quellen: [...seiten, 'https://vierte.example/'] },
+          { id: 'b', von: '2027-06-04', bis: '2027-06-06', quellen: seiten.slice(0, 2) },
+        ],
+      }),
+      seite: async (adresse) => {
+        gelesen.push(adresse);
+        return adresse === seiten[0] ? { status: 403, text: '' } : seite(adresse === seiten[1] ? 'Juni 2027' : '4. bis 6. Juni 2027');
+      },
+    });
+    assert.deepEqual(datei().map(({ id, quelle }) => [id, quelle]), [['a', seiten[2]]]);
+    assert.deepEqual(gelesen, [...seiten, ...seiten.slice(0, 2)]);
+  }));
+
+test('der Auftrag fragt nach den Haupttagen', () => {
+  const text = auftrag(waehle([festival('a')], null, {}, HEUTE), HEUTE);
+  assert.match(text, /Haupttage/);
+  assert.match(text, /"quellen": \["https/);
+});
+
+/** Ein Lauf ohne Netz: 25 Festivals in drei Fragen; jede Seite nennt beide Tage, also zählt jeder Termin. */
 async function probelauf(mehr, pruefe) {
   const ordner = mkdtempSync(join(tmpdir(), 'festivals-'));
   const pfade = { datei: join(ordner, 'festivals', 'aktuell.json'), gefragt: join(ordner, 'festivals', 'gefragt.json') };
-  const stand = () => (existsSync(pfade.datei) ? JSON.parse(readFileSync(pfade.datei, 'utf8')).ausgaben.length : 0);
+  const datei = () => (existsSync(pfade.datei) ? JSON.parse(readFileSync(pfade.datei, 'utf8')).ausgaben : []);
+  const stand = () => datei().length;
   const gefragt = () => (existsSync(pfade.gefragt) ? Object.keys(JSON.parse(readFileSync(pfade.gefragt, 'utf8'))).length : 0);
   const antwort = (text) => {
     const teil = JSON.parse(text.slice(text.indexOf('['), text.indexOf(']') + 1));
-    return { ausgaben: teil.map(({ id }) => ({ id, von: '2027-06-04', bis: '2027-06-06', quelle: `https://${id}.example/` })) };
+    return { ausgaben: teil.map(({ id }) => ({ id, von: '2027-06-04', bis: '2027-06-06', quellen: [`https://${id}.example/`] })) };
   };
   const { log } = console;
   console.log = () => undefined;
   try {
     const quellen = Array.from({ length: 25 }, (_, i) => festival(`fest-${i}`));
-    await pruefe({ stand, gefragt, antwort, laufe: (rest) => laufe({ probe: false, heute: HEUTE, quellen, seite: async () => ({ status: 403, text: '' }), pfade, ...mehr, ...rest }) });
+    await pruefe({ datei, stand, gefragt, antwort, laufe: (rest) => laufe({ probe: false, heute: HEUTE, quellen, seite: async () => seite('4. bis 6. Juni 2027'), pfade, ...mehr, ...rest }) });
   } finally {
     console.log = log;
     rmSync(ordner, { recursive: true, force: true });
@@ -145,7 +182,7 @@ test('nach jedem Teil liegt alles Beantwortete auf der Platte, auch wenn der Lau
         },
         seite: async () => {
           if (davor.length === 3) throw new Error('abgebrochen');
-          return { status: 403, text: '' };
+          return seite('4. bis 6. Juni 2027');
         },
       }),
       /abgebrochen/,

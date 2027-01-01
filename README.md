@@ -168,9 +168,11 @@ liegt und noch keine Tage hat, zuerst, wonach am längsten nicht gefragt wurde
 (`festivals/gefragt.json`): höchstens 60 Festivals je Lauf, zehn je Frage. Hinaus
 gehen nur Name, Stadt, Land, Monat und Seite der Festivals.
 
-**Jeder Termin trägt die Seite, auf der er steht.** Der Job öffnet sie danach
-selbst (höflich wie „In der Nähe", mit `robots.txt`): Gibt es sie nicht oder nennt
-sie das Jahr nicht, fällt der Termin. Ein Termin neben der üblichen Zeit, aus einem
+**Jeder Termin trägt die Seite, auf der er steht.** Zu jedem nennt die KI bis zu
+drei Seiten, und der Job öffnet sie danach selbst (höflich wie „In der Nähe", mit
+`robots.txt`). Es zählt die erste, die er lesen kann und die den ersten und den
+letzten Tag nennt; gibt es keine, fällt der Termin (Stufe 1193d). Gefragt ist nach
+den Haupttagen, nicht nach der ganzen Saison. Ein Termin neben der üblichen Zeit, aus einem
 anderen Jahr oder von einer Plattform wie Instagram fällt auch. Was nicht belegt
 ist, bleibt in der App „Termin noch offen".
 

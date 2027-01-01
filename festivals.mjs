@@ -5,8 +5,8 @@
 //
 // Dieses Skript läuft im öffentlichen Repo `lompass-trends` als GitHub-Job (`.github/workflows/festivals-monat.yml`), am
 // 3. jedes Monats. Es fragt die Messages-API von Anthropic mit Websuche nach den Tagen der nächsten Ausgabe der Festivals,
-// von denen die App nur den üblichen Monat kennt (`festivals-quellen.json`), prüft jede genannte Seite und schreibt
-// `festivals/aktuell.json`. Der Schlüssel kommt als Secret `ANTHROPIC_API_KEY` herein; er liegt nie im Repo und nie in der
+// von denen die App nur den üblichen Monat kennt (`festivals-quellen.json`), liest zu jedem Termin bis zu drei genannte
+// Seiten und schreibt, was eine davon auf den Tag belegt (Stufe 1193d), nach `festivals/aktuell.json`. Der Schlüssel kommt als Secret `ANTHROPIC_API_KEY` herein; er liegt nie im Repo und nie in der
 // App (harte Regel 6, Nachtrag 1193). Hinaus gehen nur Name, Stadt, Land, Monat und Seite der Festivals.
 //
 // Node 22, keine Abhängigkeit.
@@ -82,6 +82,9 @@ export const FESTIVALS_JE_LAUF = 60;
 export const FESTIVALS_JE_FRAGE = 10;
 /** Höchstens so viele Suchen je Frage, also 72 je Lauf. */
 export const SUCHEN_JE_FRAGE = 12;
+// Stufe 1193d
+/** So viele Seiten je Termin liest der Job höchstens; die erste, die beide Tage nennt, ist die Quelle. */
+export const QUELLEN_JE_TERMIN = 3;
 /** So viele Monate im Voraus: Früher stehen Tage selten fest. */
 export const MONATE_VORAUS = 11;
 
@@ -150,64 +153,137 @@ Festivals:
 ${JSON.stringify(liste, null, 1)}
 
 Regeln:
-- Nur, was eine Seite belegt, die du in dieser Suche gelesen hast. "quelle" ist ihre Adresse: die Seite des Festivals, sonst die der Stadt, des Veranstalters oder eines verlässlichen Kalenders. Du erfindest kein Datum und keine Adresse.
+- Nur, was eine Seite belegt, die du in dieser Suche gelesen hast. "quellen" sind die Adressen von einer bis ${QUELLEN_JE_TERMIN} solchen Seiten, die verlässlichste zuerst: die des Festivals, der Stadt, des Veranstalters, einer Zeitung oder eines verlässlichen Kalenders. Jede nennt selbst den ersten und den letzten Tag. Du erfindest kein Datum und keine Adresse.
 - Der Termin gilt für das genannte Jahr und steht so auf der Seite. Den Termin einer früheren Ausgabe überträgst du nie.
 - Steht der Termin noch nicht fest, fällt die Ausgabe aus oder widersprechen sich die Seiten, lässt du das Festival weg.
 - "von" ist der erste, "bis" der letzte Tag, beide als JJJJ-MM-TT. Ein Tag allein steht in beiden Feldern.
+- Es zählen die Haupttage, für die man hinfährt. Beginnt die Saison Wochen vorher oder läuft vorab ein Rahmenprogramm in der Stadt, lässt du das weg: beim Karneval zählen die Tage der großen Umzüge am Ende, nicht die Eröffnung im Januar, beim Musikfestival die Konzerttage. Ein Fest, das die ganze Zeit sein volles Programm spielt (Festspiele, Fringe), behält seinen ersten und letzten Tag.
 - Keine Seite von Facebook, Instagram, TikTok, X, YouTube oder Threads als Quelle.
 
 Antworte nur mit diesem JSON, ohne Text davor oder danach. Ohne einen einzigen belegten Termin ist die Liste leer:
-{"ausgaben": [{"id": "<id von oben>", "von": "JJJJ-MM-TT", "bis": "JJJJ-MM-TT", "quelle": "https://…"}]}`;
+{"ausgaben": [{"id": "<id von oben>", "von": "JJJJ-MM-TT", "bis": "JJJJ-MM-TT", "quellen": ["https://…"]}]}`;
 }
 
-/** Was die Antwort belegt: nur Festivals aus der Frage, im gefragten Jahr, höchstens einen Monat neben der üblichen Zeit. */
+/**
+ * Was die Antwort nennt: nur Festivals aus der Frage, im gefragten Jahr, höchstens einen Monat neben der üblichen Zeit, je
+ * mit den Seiten, die der Job danach liest (`seiten`).
+ */
 export function ausgabenAus(antwort, teil, heute) {
   const gesehen = new Set();
   return (istObjekt(antwort) && Array.isArray(antwort.ausgaben) ? antwort.ausgaben : []).flatMap((roh) => {
-    const tage = istObjekt(roh) ? pruefeTage({ ...roh, geprueftAm: heute }) : null;
+    const genannt = istObjekt(roh) ? (Array.isArray(roh.quellen) ? roh.quellen : [roh.quelle]) : [];
+    const seiten = [...new Set(genannt)].filter((seite) => belegSeite(seite) !== null).slice(0, QUELLEN_JE_TERMIN);
+    const tage = istObjekt(roh) ? pruefeTage({ ...roh, quelle: seiten[0], geprueftAm: heute }) : null;
     const festival = tage === null ? undefined : teil.find(({ id }) => id === tage.id);
     if (festival === undefined || gesehen.has(tage.id) || tage.bis < heute || Number(tage.von.slice(0, 4)) !== festival.jahr) return [];
     const monat = Number(tage.von.slice(5, 7));
     if (monat < Math.min(...festival.monate) - 1 || monat > Math.max(...festival.monate) + 1) return [];
     gesehen.add(tage.id);
-    return [tage];
+    return [{ ...tage, seiten }];
   });
 }
+
+/** Was in Seiten an benannten Zeichen vorkommt, soweit es Monatsnamen und Spannen betrifft. */
+const ZEICHEN = { nbsp: ' ', thinsp: ' ', ensp: ' ', emsp: ' ', ndash: '–', mdash: '—', minus: '-', amp: '&', auml: 'ä', ouml: 'ö', uuml: 'ü', eacute: 'é', egrave: 'è', ecirc: 'ê', ucirc: 'û', ccedil: 'ç', aacute: 'á', oacute: 'ó', uacute: 'ú', iacute: 'í' };
+const zeichen = (nummer) => (nummer > 0 && nummer <= 0x10ffff ? String.fromCodePoint(nummer) : ' ');
 
 /** Der Text einer Seite ohne Auszeichnung und Skripte. */
 const nurText = (html) =>
   html
     .replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, ' ')
     .replace(/<[^>]+>/g, ' ')
+    .replace(/&#x([0-9a-f]+);/gi, (_, zahl) => zeichen(Number.parseInt(zahl, 16)))
+    .replace(/&#(\d+);/g, (_, zahl) => zeichen(Number(zahl)))
+    .replace(/&([a-z]+);/gi, (ganz, name) => ZEICHEN[name.toLowerCase()] ?? ganz)
     .replace(/\s+/g, ' ');
 /** Unter so vielen Zeichen ist eine Seite erst im Browser gefüllt; dann sagt ihr Text nichts. */
 const SEITE_LEER = 400;
 
+// Stufe 1193d — „beheb die zwei schwächen beim festival lauf auch gleich" (der Nutzer, 01.01.2027): Bis dahin genügte das
+// Jahr irgendwo auf der Seite, und eine Seite, die der Job nicht lesen konnte, ließ den Termin stehen.
+/** In diesen Sprachen kennt der Job die Monate; Node bringt ihre Namen mit. */
+const SPRACHEN = ['de', 'en', 'fr', 'it', 'es', 'ca', 'pt', 'nl', 'da', 'sv', 'nb', 'fi', 'is', 'et', 'lv', 'lt', 'pl', 'cs', 'sk', 'sl', 'hr', 'sr', 'sr-Latn', 'bs', 'mk', 'sq', 'bg', 'ro', 'hu', 'el', 'tr', 'uk', 'ru', 'id', 'vi', 'ja', 'ko', 'zh'];
+/** Ein Monat, der auf der Seite als Zahl stand, nach {@link mitMonatszahlen}. */
+const alsZahl = (monat) => `§${monat}§`;
+/** So weit (Zeichen) um den Monat stehen beide Tage und, wenn die Stelle eines nennt, das Jahr. */
+const STELLE = 90;
+/** So weit (Zeichen) liegen Anfang und Ende in den Daten einer Seite (JSON-LD, `datetime`) höchstens auseinander. */
+const DATEN_STELLE = 600;
+
+/** Alle Namen eines Monats: allein und hinter einem Tag („czerwiec", „4 czerwca"), lang und kurz. */
+const MONATSWORTE = Array.from({ length: 12 }, (_, stelle) => {
+  const tag = new Date(Date.UTC(2027, stelle, 15));
+  const namen = SPRACHEN.flatMap((sprache) =>
+    ['long', 'short'].flatMap((month) =>
+      [{ month }, { month, day: 'numeric' }].map((form) =>
+        new Intl.DateTimeFormat(sprache, { ...form, timeZone: 'UTC' }).formatToParts(tag).find(({ type }) => type === 'month')?.value.toLowerCase().replace(/\.$/, ''),
+      ),
+    ),
+  );
+  const worte = [...new Set(namen)].filter((name) => name !== undefined && /\p{L}/u.test(name));
+  const klar = (name) => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const mitZahl = worte.filter((name) => /^\d/.test(name)).map((name) => `(?<!\\d)${klar(name)}`);
+  const ohne = worte.filter((name) => !/^\d/.test(name)).sort((a, b) => b.length - a.length).map(klar);
+  return [alsZahl(stelle + 1), ...mitZahl, `(?<!\\p{L})(?:${ohne.join('|')})(?!\\p{L})`].join('|');
+});
+
+/** „04.06.2027", „2027-06-04" und „04.06." mit benanntem Monat; `amerikanisch` liest „06/04/2027". */
+function mitMonatszahlen(text, amerikanisch) {
+  const datum = (ganz, a, b, jahr) => {
+    const [tag, monat] = amerikanisch ? [b, a] : [a, b];
+    if (Number(monat) < 1 || Number(monat) > 12 || Number(tag) < 1 || Number(tag) > 31) return ganz;
+    return `${Number(tag)} ${alsZahl(Number(monat))} ${jahr === undefined ? '' : jahr.length === 2 ? `20${jahr}` : jahr} `;
+  };
+  return text
+    .replace(/\b\d{1,2}:\d{2}\b/g, ' ')
+    .replace(/(?<!\d)(20\d\d)[-/.](\d{1,2})[-/.](\d{1,2})(?!\d)/g, (ganz, jahr, monat, tag) => (amerikanisch ? datum(ganz, monat, tag, jahr) : datum(ganz, tag, monat, jahr)))
+    .replace(/(?<!\d)(\d{1,2})\s?[./-]\s?(\d{1,2})\s?[./-]\s?(20\d\d|\d\d)(?!\d)/g, datum)
+    .replace(/(?<!\d)(\d{1,2})(?:\.\s?(\d{1,2})\.|\/(\d{1,2}))(?![\d/])/g, (ganz, a, b, c) => datum(ganz, a, b ?? c));
+}
+
+/** Ob eine Stelle des Textes den ersten und den letzten Tag nennt, im gefragten Jahr oder ohne ein anderes daneben. */
+function textNenntTage(text, { von, bis }) {
+  const [jahr, ersterMonat, ersterTag] = von.split('-').map(Number);
+  const [letztesJahr, letzterMonat, letzterTag] = bis.split('-').map(Number);
+  const tagVor = (zahl) => new RegExp(`(?<!\\d)0?${zahl}(?!\\d)`, 'g');
+  const stellen = new RegExp(MONATSWORTE[ersterMonat - 1], 'giu');
+  const ende = new RegExp(MONATSWORTE[letzterMonat - 1], 'iu');
+  return [...text.matchAll(stellen)].some(({ index, 0: wort }) => {
+    const stelle = text.slice(Math.max(0, index - STELLE), index + wort.length + STELLE);
+    const jahre = [...stelle.matchAll(/(?<!\d)20\d\d(?!\d)/g)].map(([zahl]) => Number(zahl));
+    if (jahre.length > 0 && !jahre.includes(jahr) && !jahre.includes(letztesJahr)) return false;
+    const erster = [...stelle.matchAll(tagVor(ersterTag))][0]?.index;
+    const letzter = [...stelle.matchAll(tagVor(letzterTag))].at(-1)?.index;
+    return erster !== undefined && letzter !== undefined && ende.test(stelle) && (von === bis || erster < letzter);
+  });
+}
+
+/** Ob die Daten der Seite (JSON-LD, `datetime`, eingebettetes JSON) beide Tage nah beieinander nennen. */
+function datenNennenTage(html, { von, bis }) {
+  for (let ab = html.indexOf(von); ab !== -1; ab = html.indexOf(von, ab + 1)) {
+    if (html.slice(Math.max(0, ab - DATEN_STELLE), ab + DATEN_STELLE).includes(bis)) return true;
+  }
+  return false;
+}
+
 /**
- * **Ob die genannte Seite den Termin tragen kann:** Eine Adresse, die es nicht gibt, ist kein Beleg, und eine lesbare
- * Seite nennt das Jahr. Eine, die der Job nicht lesen darf oder kann (gesperrt, ausgelastet, erst im Browser gefüllt),
- * widerlegt nichts. Zurück kommt der Grund, aus dem die Zeile fällt, sonst `null`.
+ * **Ob die genannte Seite den Termin trägt:** Der Job hat sie gelesen, und sie nennt das Jahr und an einer Stelle den
+ * ersten und den letzten Tag. Was er nicht lesen darf oder kann (gesperrt, ausgelastet, erst im Browser gefüllt), belegt
+ * nichts. Zurück kommt der Grund, aus dem die Seite nicht zählt, sonst `null`.
  */
-export function grundGegenSeite({ status, text }, { von }) {
+export function grundGegenSeite({ status, text }, tage) {
+  const jahr = tage.von.slice(0, 4);
   if (status === 0 || status === 404 || status === 410) return 'die Seite gibt es nicht';
-  if (status < 200 || status >= 300) return null;
+  if (status < 200 || status >= 300) return 'die Seite ist nicht lesbar';
+  if (datenNennenTage(text, tage)) return null;
   const inhalt = nurText(text);
-  return inhalt.length < SEITE_LEER || inhalt.includes(von.slice(0, 4)) ? null : `die Seite nennt ${von.slice(0, 4)} nicht`;
+  const fassungen = [false, true].map((amerikanisch) => mitMonatszahlen(inhalt, amerikanisch));
+  if (!fassungen.some((fassung) => fassung.includes(jahr))) return inhalt.length < SEITE_LEER ? 'die Seite ist nicht lesbar' : `die Seite nennt ${jahr} nicht`;
+  return fassungen.some((fassung) => textNenntTage(fassung, tage)) ? null : 'die Seite nennt die Tage nicht';
 }
 
-// Stufe 1193b
-/** Ob der Job in der Seite gelesen hat: eine gesperrte, ausgelastete oder erst im Browser gefüllte hat er nicht gelesen. */
-const seiteGelesen = ({ status, text }, { von }) => {
-  const inhalt = nurText(text);
-  return status >= 200 && status < 300 && (inhalt.length >= SEITE_LEER || inhalt.includes(von.slice(0, 4)));
-};
-
-/** Die Zeile im Protokoll; was er nicht lesen durfte oder konnte, heißt dort nicht „gelesen". */
-export function protokollZeile(seite, tage) {
-  const grund = grundGegenSeite(seite, tage);
-  const befund = grund !== null ? `fällt, ${grund}` : seiteGelesen(seite, tage) ? 'gelesen' : 'nicht lesbar';
-  return `${befund}: ${tage.id} ${tage.von} bis ${tage.bis} ${tage.quelle}`;
-}
+/** Die Zeile im Protokoll: „belegt", oder warum diese Seite nicht zählt. */
+export const protokollZeile = (seite, tage) => `${grundGegenSeite(seite, tage) ?? 'belegt'}: ${tage.id} ${tage.von} bis ${tage.bis} ${tage.quelle}`;
 
 /** Die neue Datei: die neuen Tage und von den alten, was noch nicht vorbei ist und nicht neu gelesen wurde. */
 export function zusammen(alt, neu, heute) {
@@ -303,12 +379,14 @@ async function frageAnthropic(schluessel, inhalt) {
 
 const USER_AGENT = 'lompass-trends/1.0 (+https://github.com/floooooooo123445/lompass-trends)';
 const SEITE_MAX = 3_000_000;
+/** Höchstens so lange je Abruf (bis Stufe 1193d 20 Sekunden): Mit drei Seiten je Termin muss ein Teil in die 40 Minuten des Jobs passen. */
+const ABRUF_MS = 10_000;
 
 /** Höflich: `robots.txt` zuerst, eine Anfrage je Sekunde. `status: 0` heißt, dass es die Gegenstelle nicht gibt. */
 async function liesSeite(adresse) {
   const hole = async (url) => {
     await schlafe(1000);
-    return fetch(url, { headers: { 'user-agent': USER_AGENT, accept: 'text/html, text/plain;q=0.9' }, signal: AbortSignal.timeout(20_000) });
+    return fetch(url, { headers: { 'user-agent': USER_AGENT, accept: 'text/html, text/plain;q=0.9' }, signal: AbortSignal.timeout(ABRUF_MS) });
   };
   try {
     const url = new URL(adresse);
@@ -367,10 +445,16 @@ export async function laufe({ probe, heute, quellen, frage, seite = liesSeite, p
     }
     beantwortet += 1;
     for (const { id } of teil) gefragt[id] = heute.slice(0, 7);
-    for (const tage of gelesen) {
-      const antwort = await seite(tage.quelle);
-      console.log(protokollZeile(antwort, tage));
-      if (grundGegenSeite(antwort, tage) === null) neu.push(tage);
+    for (const { seiten, ...termin } of gelesen) {
+      for (const quelle of seiten) {
+        const tage = { ...termin, quelle };
+        const antwort = await seite(quelle);
+        console.log(protokollZeile(antwort, tage));
+        if (grundGegenSeite(antwort, tage) === null) {
+          neu.push(tage);
+          break;
+        }
+      }
     }
     if (!probe) sichere(pfade, zusammen(alt, neu, heute), gefragt);
   }
