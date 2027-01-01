@@ -195,6 +195,20 @@ export function grundGegenSeite({ status, text }, { von }) {
   return inhalt.length < SEITE_LEER || inhalt.includes(von.slice(0, 4)) ? null : `die Seite nennt ${von.slice(0, 4)} nicht`;
 }
 
+// Stufe 1193b
+/** Ob der Job in der Seite gelesen hat: eine gesperrte, ausgelastete oder erst im Browser gefüllte hat er nicht gelesen. */
+const seiteGelesen = ({ status, text }, { von }) => {
+  const inhalt = nurText(text);
+  return status >= 200 && status < 300 && (inhalt.length >= SEITE_LEER || inhalt.includes(von.slice(0, 4)));
+};
+
+/** Die Zeile im Protokoll; was er nicht lesen durfte oder konnte, heißt dort nicht „gelesen". */
+export function protokollZeile(seite, tage) {
+  const grund = grundGegenSeite(seite, tage);
+  const befund = grund !== null ? `fällt, ${grund}` : seiteGelesen(seite, tage) ? 'gelesen' : 'nicht lesbar';
+  return `${befund}: ${tage.id} ${tage.von} bis ${tage.bis} ${tage.quelle}`;
+}
+
 /** Die neue Datei: die neuen Tage und von den alten, was noch nicht vorbei ist und nicht neu gelesen wurde. */
 export function zusammen(alt, neu, heute) {
   const schluessel = ({ id, von }) => `${id}|${von.slice(0, 4)}`;
@@ -314,23 +328,38 @@ async function liesSeite(adresse) {
 const WURZEL = dirname(fileURLToPath(import.meta.url));
 const DATEI = join(WURZEL, 'festivals', 'aktuell.json');
 const GEFRAGT = join(WURZEL, 'festivals', 'gefragt.json');
+// Stufe 1193b
+/** Danach beginnt kein neuer Teil: Der Job endet nach 40 Minuten, und bis dahin muss auch der Commit fertig sein. */
+export const LAUF_MS = 25 * 60_000;
 
 const liesJson = (pfad) => (existsSync(pfad) ? JSON.parse(readFileSync(pfad, 'utf8')) : null);
 const leseQuellen = () => (liesJson(join(WURZEL, 'festivals-quellen.json')) ?? []).map(pruefeQuelle).filter((quelle) => quelle !== null);
 
-async function lauf(probe) {
-  const schluessel = process.env.ANTHROPIC_API_KEY ?? '';
-  if (schluessel === '') throw new Error('ANTHROPIC_API_KEY fehlt.');
-  const heute = heuteInBerlin();
-  const alt = pruefeDatei(liesJson(DATEI));
-  const gefragt = liesJson(GEFRAGT) ?? {};
-  const teile = inTeile(waehle(leseQuellen(), alt, gefragt, heute), FESTIVALS_JE_FRAGE);
+// Stufe 1193b
+/** Schreibt den Stand; nach jedem Teil, damit ein Abbruch keine bezahlte Antwort kostet. */
+function sichere({ datei, gefragt: gefragtDatei }, ausgaben, gefragt) {
+  mkdirSync(dirname(datei), { recursive: true });
+  writeFileSync(gefragtDatei, `${JSON.stringify(Object.fromEntries(Object.entries(gefragt).sort(([a], [b]) => a.localeCompare(b))), null, 1)}\n`);
+  // Die App nimmt eine Datei ohne Zeilen nicht; dann bleibt die alte.
+  if (pruefeDatei(ausgaben) !== null) writeFileSync(datei, `${JSON.stringify(ausgaben, null, 1)}\n`);
+}
+
+/** Der Lauf über alle Teile. `frage`, `seite`, `pfade` und `uhr` reicht nur der Test herein. */
+export async function laufe({ probe, heute, quellen, frage, seite = liesSeite, pfade = { datei: DATEI, gefragt: GEFRAGT }, uhr = Date.now }) {
+  const alt = pruefeDatei(liesJson(pfade.datei));
+  const gefragt = liesJson(pfade.gefragt) ?? {};
+  const teile = inTeile(waehle(quellen, alt, gefragt, heute), FESTIVALS_JE_FRAGE);
   const neu = [];
+  const beginn = uhr();
   let beantwortet = 0;
   for (const teil of teile) {
+    if (uhr() - beginn > LAUF_MS) {
+      console.log('Die Zeit ist um; was offen ist, fragt der nächste Lauf zuerst.');
+      break;
+    }
     let gelesen;
     try {
-      gelesen = ausgabenAus(await frageAnthropic(schluessel, auftrag(teil, heute)), teil, heute);
+      gelesen = ausgabenAus(await frage(auftrag(teil, heute)), teil, heute);
     } catch (fehler) {
       // Diese Festivals gelten als nicht gefragt; der nächste Lauf nimmt sie zuerst.
       console.log(`Ein Teil fällt aus (${teil.map(({ id }) => id).join(', ')}): ${fehler.message}`);
@@ -339,19 +368,21 @@ async function lauf(probe) {
     beantwortet += 1;
     for (const { id } of teil) gefragt[id] = heute.slice(0, 7);
     for (const tage of gelesen) {
-      const grund = grundGegenSeite(await liesSeite(tage.quelle), tage);
-      console.log(`${grund === null ? 'gelesen' : `fällt, ${grund}`}: ${tage.id} ${tage.von} bis ${tage.bis} ${tage.quelle}`);
-      if (grund === null) neu.push(tage);
+      const antwort = await seite(tage.quelle);
+      console.log(protokollZeile(antwort, tage));
+      if (grundGegenSeite(antwort, tage) === null) neu.push(tage);
     }
+    if (!probe) sichere(pfade, zusammen(alt, neu, heute), gefragt);
   }
   console.log(`${teile.flat().length} Festivals gefragt, ${neu.length} Termine belegt.`);
   if (teile.length > 0 && beantwortet === 0) throw new Error('Keine Frage beantwortet. Die alte Datei bleibt.');
-  const datei = zusammen(alt, neu, heute);
-  if (probe) return;
-  mkdirSync(dirname(DATEI), { recursive: true });
-  writeFileSync(GEFRAGT, `${JSON.stringify(Object.fromEntries(Object.entries(gefragt).sort(([a], [b]) => a.localeCompare(b))), null, 1)}\n`);
-  // Die App nimmt eine Datei ohne Zeilen nicht; dann bleibt die alte.
-  if (pruefeDatei(datei) !== null) writeFileSync(DATEI, `${JSON.stringify(datei, null, 1)}\n`);
+  if (!probe) sichere(pfade, zusammen(alt, neu, heute), gefragt);
+}
+
+async function lauf(probe) {
+  const schluessel = process.env.ANTHROPIC_API_KEY ?? '';
+  if (schluessel === '') throw new Error('ANTHROPIC_API_KEY fehlt.');
+  await laufe({ probe, heute: heuteInBerlin(), quellen: leseQuellen(), frage: (inhalt) => frageAnthropic(schluessel, inhalt) });
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
