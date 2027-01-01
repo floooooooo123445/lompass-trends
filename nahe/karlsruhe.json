@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,190 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Petterssons Feuerwerk für den Fuchs (ab 5 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-31T14:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/petterssons_feuerwerk_fur_den_fuchs_ab_5_jahren-1",
-      "bild": null
-    },
-    {
-      "titel": "Der satanarchäolügenialkohöllische Wunschpunsch",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2026-12-31T14:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-18",
-      "bild": null
-    },
-    {
-      "titel": "3-2-1 Liftoff!",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-31T15:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/3_2_1_liftoff-15",
-      "bild": null
-    },
-    {
-      "titel": "Sunset Boulevard",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-31T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/sunset_boulevard-6",
-      "bild": null
-    },
-    {
-      "titel": "Disco Queen - Im Fieber der 70er",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-31T16:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-81",
-      "bild": null
-    },
-    {
-      "titel": "Zeitreise - Vom Urknall zum Menschen",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-31T17:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/zeitreise_vom_urknall_zum_menschen-108",
-      "bild": null
-    },
-    {
-      "titel": "GRAVITY & OTHER MYTHS",
-      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
-      "beginn": "2026-12-31T17:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/gravity_other_myths-3",
-      "bild": null
-    },
-    {
-      "titel": "Silvesterkonzert der Berliner Philharmoniker live im Kino",
-      "ort": "Filmpalast am ZKM, Karlsruhe",
-      "beginn": "2026-12-31T17:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/silvesterkonzert_der_berliner_philharmoniker",
-      "bild": null
-    },
-    {
-      "titel": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz” Silvester 18:00 Uhr",
-      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
-      "beginn": "2026-12-31T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles",
-      "bild": null
-    },
-    {
-      "titel": "Der rote Fächer",
-      "ort": "Jakobus-Theater im Theaterhaus Karlsruhe",
-      "beginn": "2026-12-31T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_rote_facher-4",
-      "bild": null
-    },
-    {
-      "titel": "Aurora - Wunder des Nordlichts",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-31T19:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aurora_wunder_des_nordlichts-137",
-      "bild": null
-    },
-    {
-      "titel": "Showtime. Die besten Lieder der Welt",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2026-12-31T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/showtime_die_besten_lieder_der_welt-2",
-      "bild": null
-    },
-    {
-      "titel": "E vornehme Bagasch",
-      "ort": "Badisch Bühn Mundarttheater, Karlsruhe",
-      "beginn": "2026-12-31T19:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/e_vornehme_bagasch-30",
-      "bild": null
-    },
-    {
-      "titel": "Sunset Boulevard",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2026-12-31T19:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/sunset_boulevard-7",
-      "bild": null
-    },
-    {
-      "titel": "Konzert zum Jahresausklang",
-      "ort": "Kleine Kirche Karlsruhe",
-      "beginn": "2026-12-31T19:30",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/konzert_zum_jahresausklang",
-      "bild": null
-    },
-    {
-      "titel": "Romeo und Julia - Silvester-Special: Mit einem Freigetränk aufs Haus!",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2026-12-31T20:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/romeo_und_julia_silvester_special_mit",
-      "bild": null
-    },
-    {
-      "titel": "GRAVITY & OTHER MYTHS",
-      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
-      "beginn": "2026-12-31T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/gravity_other_myths-2",
-      "bild": null
-    },
-    {
-      "titel": "ECHT? ORGEL! – Konzert VIII",
-      "ort": "Christuskirche Karlsruhe",
-      "beginn": "2026-12-31T20:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/echt_orgel_konzert_viii",
-      "bild": null
-    },
-    {
-      "titel": "Disco Queen - Im Fieber der 70er",
-      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
-      "beginn": "2026-12-31T20:30",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-82",
-      "bild": null
-    },
-    {
-      "titel": "Musik & Kosmos: \"Stars of Classic\"",
-      "ort": "Karlsruhe",
-      "beginn": "2026-12-31T21:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/musik_kosmos_stars_of_classic-63",
-      "bild": null
-    },
-    {
-      "titel": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz” Silvester 21:00 Uhr",
-      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
-      "beginn": "2026-12-31T21:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles-1",
-      "bild": null
-    },
-    {
-      "titel": "Der rote Fächer",
-      "ort": "Jakobus-Theater im Theaterhaus Karlsruhe",
-      "beginn": "2026-12-31T21:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_rote_facher-5",
-      "bild": null
-    },
-    {
-      "titel": "3-2-1 Liftoff!",
-      "ort": "Karlsruhe",
-      "beginn": "2027-01-01T13:30",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/3_2_1_liftoff-16",
-      "bild": null
-    },
     {
       "titel": "Polaris & das Rätsel der Polarnacht",
       "ort": "Karlsruhe",
@@ -527,14 +343,6 @@
       "beginn": "2027-01-04T14:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/ein_schaf_furs_leben_ab_5_jahren-3",
-      "bild": null
-    },
-    {
-      "titel": "Polaris & das Rätsel der Polarnacht",
-      "ort": "Karlsruhe",
-      "beginn": "2027-01-04T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/polaris_das_ratsel_der_polarnacht-8",
       "bild": null
     },
     {
@@ -959,14 +767,6 @@
       "beginn": "2027-01-08T16:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_update_die_sammlung_neu_sichten_szenenwechsel4n-22",
-      "bild": null
-    },
-    {
-      "titel": "Mädchenschrift",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2027-01-08T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/madchenschrift-2",
       "bild": null
     },
     {
@@ -1687,6 +1487,126 @@
       "beginn": "2027-01-14T10:30",
       "kategorie": "sonstiges",
       "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/einfach_singen_ein_angebot_fur_menschen-9",
+      "bild": null
+    },
+    {
+      "titel": "Experimente (5–7 Jahre): Temperatur",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2027-01-14T14:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/experimente_57_jahre_temperatur-2",
+      "bild": null
+    },
+    {
+      "titel": "Wolkenwandern: Inklusives Theater",
+      "ort": "Kaiserstraße 47, Kulturküche, Karlsruhe",
+      "beginn": "2027-01-14T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/wolkenwandern_inklusives_theater-7",
+      "bild": null
+    },
+    {
+      "titel": "Experimente (5–7 Jahre): Temperatur",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2027-01-14T15:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/experimente_57_jahre_temperatur-3",
+      "bild": null
+    },
+    {
+      "titel": "Daoistische Heiligtümer",
+      "ort": "vhs Karlsruhe",
+      "beginn": "2027-01-14T17:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/daoistische_heiligtumer",
+      "bild": null
+    },
+    {
+      "titel": "Side-Event Colloquium Fundamentale am KIT",
+      "ort": "TRIANGEL Transfer | Kultur | Raum, Karlsruhe",
+      "beginn": "2027-01-14T18:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/side_event_colloquium_fundamentale_am_kit",
+      "bild": null
+    },
+    {
+      "titel": "Colloquium Fundamentale: Humanoide Roboter: Verkörperte Künstliche Intelligenz als Assistenz in der Pflege",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-14T18:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/colloquium_fundamentale_humanoide_roboter",
+      "bild": null
+    },
+    {
+      "titel": "Stipendiatenkonzert I",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-14T18:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/stipendiatenkonzert_i-1",
+      "bild": null
+    },
+    {
+      "titel": "Tatort – So isch´s wore!",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2027-01-14T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/tatort_so_isch_s_wore-23",
+      "bild": null
+    },
+    {
+      "titel": "Das Mädchen & Der Nussknacker (Zum letzten Mal)",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2027-01-14T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/das_madchen_amp_der_nussknacker_zum_letzten_mal",
+      "bild": null
+    },
+    {
+      "titel": "GAUTHIER DANCE",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2027-01-14T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/gauthier_dance-1",
+      "bild": null
+    },
+    {
+      "titel": "Helga Siebert — ULTIMO 2026",
+      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
+      "beginn": "2027-01-14T20:15",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/helga_siebert_ultimo2026n",
+      "bild": null
+    },
+    {
+      "titel": "Die Farben des Lebens – Ein kreatives Angebot für Menschen mit Demenz und ihre Angehörigen",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-15T10:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/die_farben_des_lebens_ein_kreatives-12",
+      "bild": null
+    },
+    {
+      "titel": "Museum erleben für Menschen mit Demenz und ihre Begleiter*innen",
+      "ort": "Naturkundemuseum KA, Karlsruhe",
+      "beginn": "2027-01-15T10:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/museum_erleben_fur_menschen_mit_demenz-10",
+      "bild": null
+    },
+    {
+      "titel": "Museum erleben – Angebot für Menschen mit Demenz",
+      "ort": "Staatliches Museum für Naturkunde Karlsruhe",
+      "beginn": "2027-01-15T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/museum_erleben_angebot_fur_menschen_mit_demenz",
+      "bild": null
+    },
+    {
+      "titel": "Robin Hood",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2027-01-15T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/robin_hood-6",
       "bild": null
     }
   ]
