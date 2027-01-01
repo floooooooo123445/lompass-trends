@@ -1,0 +1,321 @@
+{
+ "version": 1,
+ "monat": "2027-01",
+ "ausgaben": [
+  {
+   "id": "carnevale-ivrea",
+   "von": "2027-01-06",
+   "bis": "2027-02-09",
+   "quelle": "https://www.dolcevia.com/en/events/italy/carnaval-of-ivrea-battle-of-the-oranges/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "sydney-festival",
+   "von": "2027-01-07",
+   "bis": "2027-01-25",
+   "quelle": "https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/sydney-festival-2027",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "eurosonic",
+   "von": "2027-01-13",
+   "bis": "2027-01-16",
+   "quelle": "https://discovergroningen.com/en/event/eurosonic-noorderslag/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "patras-karneval",
+   "von": "2027-01-17",
+   "bis": "2027-03-14",
+   "quelle": "https://www.carnivalpatras.gr/en/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "rijeka-karneval",
+   "von": "2027-01-17",
+   "bis": "2027-02-10",
+   "quelle": "https://visitrijeka.hr/en/mala-povijest-rijeckog-karnevala",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "folle-journee",
+   "von": "2027-01-27",
+   "bis": "2027-01-31",
+   "quelle": "https://metropole.nantes.fr/actualites/a-la-folle-journee-de-nantes-2027-un-hommage-a-beethoven",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "goeteborg-film",
+   "von": "2027-01-29",
+   "bis": "2027-02-07",
+   "quelle": "https://goteborgfilmfestival.se/en/about-us",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "carnaval-nice",
+   "von": "2027-02-09",
+   "bis": "2027-02-28",
+   "quelle": "https://france3-regions.franceinfo.fr/sorties-loisirs/evenements/fetes-locales/carnaval/carnaval-nice",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "adelaide-fringe",
+   "von": "2027-02-19",
+   "bis": "2027-03-21",
+   "quelle": "https://adelaidefringe.com.au/faq",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "cape-town-jazz",
+   "von": "2027-03-04",
+   "bis": "2027-03-26",
+   "quelle": "https://iol.co.za/capetimes/lifestyle/2026-10-31-cape-town-international-jazz-festival-expands-across-the-city-for-march-2027/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "kaziukas",
+   "von": "2027-03-05",
+   "bis": "2027-03-07",
+   "quelle": "https://festivus.lt/kalendorius",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "vive-latino",
+   "von": "2027-03-13",
+   "bis": "2027-03-14",
+   "quelle": "https://www.jornada.com.mx/noticia/2026/11/06/espectaculos/vive-latino-2027-cartel-completo-fechas-y-preventa-de-boletos",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "melbourne-comedy",
+   "von": "2027-03-24",
+   "bis": "2027-04-18",
+   "quelle": "https://www.comedyfestival.com.au/news/first-highlights-announced-for-the-2027-melbourne-international-comedy-festival/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "zermatt-unplugged",
+   "von": "2027-04-06",
+   "bis": "2027-04-10",
+   "quelle": "https://zermatt-unplugged.ch/en/news/zermatt-unplugged-2027/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "printemps-de-bourges",
+   "von": "2027-04-20",
+   "bis": "2027-04-25",
+   "quelle": "https://www.sortiraparis.com/en/getaways-from-paris/northwest/articles/67700-printemps-de-bourges-2027-rise-of-the-northstar-novelists-and-the-rest-of-the-lineup",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "blaue-nacht",
+   "von": "2027-04-23",
+   "bis": "2027-04-24",
+   "quelle": "https://www.nuernberg.de/internet/stadtportal/blaue_nacht.html",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "stagecoach",
+   "von": "2027-04-23",
+   "bis": "2027-04-25",
+   "quelle": "https://www.axs.com/artists/104741/stagecoach-country-music-festival-tickets",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "baumbluetenfest",
+   "von": "2027-04-24",
+   "bis": "2027-05-02",
+   "quelle": "https://www.baumbluetenfest.de/ueber-das-fest/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "great-escape",
+   "von": "2027-05-12",
+   "bis": "2027-05-15",
+   "quelle": "https://en.wikipedia.org/wiki/The_Great_Escape_Festival",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "dresdner-musikfestspiele",
+   "von": "2027-05-14",
+   "bis": "2027-06-13",
+   "quelle": "https://www.evangelisch.de/inhalte/261365/24-11-2026/dresdner-musikfestspiele-planen-sternstunden-zum-jubilaeum",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "glyndebourne",
+   "von": "2027-05-20",
+   "bis": "2027-08-29",
+   "quelle": "https://www.glyndebourne.com/festival/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "java-jazz",
+   "von": "2027-05-28",
+   "bis": "2027-05-30",
+   "quelle": "https://www.javajazzfestival.com/faq",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "aalborg-karneval",
+   "von": "2027-05-29",
+   "bis": "2027-05-29",
+   "quelle": "https://www.festivaloversigt.dk/en/festival/aalborg-karneval/2027",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "holland-festival",
+   "von": "2027-06-03",
+   "bis": "2027-06-27",
+   "quelle": "https://www.iamsterdam.com/en/whats-on/annual-event-calendar",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "rosenfest-kasanlak",
+   "von": "2027-06-04",
+   "bis": "2027-06-06",
+   "quelle": "https://www.bta.bg/bg/news/lik/1216203-kulminatsionnite-dni-na-praznika-na-rozata-v-kazanlak-prez-2027-g-shte-sa-4-5-",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "afro-nation",
+   "von": "2027-06-09",
+   "bis": "2027-06-11",
+   "quelle": "https://www.afronation.com/book-tickets-2027",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "dark-mofo",
+   "von": "2027-06-09",
+   "bis": "2027-06-22",
+   "quelle": "https://southerntasmania.com.au/media-release/dark-mofo-announces-2027-dates/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "graspop",
+   "von": "2027-06-17",
+   "bis": "2027-06-20",
+   "quelle": "https://www.graspop.be/en/news/first-headliner-for-the-30th-edition-of-graspop-metal-meeting-announced",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "hive",
+   "von": "2027-06-18",
+   "bis": "2027-06-20",
+   "quelle": "https://festivalbeats.de/en/festival/hive-festival-2027",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "rheingau-musik",
+   "von": "2027-06-19",
+   "bis": "2027-09-04",
+   "quelle": "https://www.rheingau-musik-festival.de/startseite",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "tons-of-rock",
+   "von": "2027-06-23",
+   "bis": "2027-06-26",
+   "quelle": "https://www.konserterinorge.no/festivaler/tons-of-rock/english/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "defqon-1",
+   "von": "2027-06-24",
+   "bis": "2027-06-27",
+   "quelle": "https://weraveyou.com/2026/07/defqon-1-2027-dates-holy-grounds/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "couleur-cafe",
+   "von": "2027-06-25",
+   "bis": "2027-06-27",
+   "quelle": "https://www.brussels.be/couleurcafe",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "festival-lent",
+   "von": "2027-06-25",
+   "bis": "2027-07-03",
+   "quelle": "https://nd-mb.si/en/festival-lent/o-festivalu-lent/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "filmfest-muenchen",
+   "von": "2027-06-25",
+   "bis": "2027-07-04",
+   "quelle": "https://www.filmfest-muenchen.de/de/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "mainzer-johannisnacht",
+   "von": "2027-06-25",
+   "bis": "2027-06-28",
+   "quelle": "https://www.mainz.de/en/vv/produkte/wirtschaft/johannisnacht-standplatz-im-festbereich-beantragen",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "inmusic",
+   "von": "2027-06-27",
+   "bis": "2027-06-29",
+   "quelle": "https://www.absolute-croatia.com/zagreb/events/inmusic-festival",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "kirkpinar",
+   "von": "2027-06-28",
+   "bis": "2027-07-04",
+   "quelle": "https://marmarahaber.com.tr/edirneden-666-kirkpinar-cagrisi",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "hideout",
+   "von": "2027-06-29",
+   "bis": "2027-07-02",
+   "quelle": "https://zrce.eu/en/partykalender/hideout/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "openair-st-gallen",
+   "von": "2027-07-01",
+   "bis": "2027-07-04",
+   "quelle": "https://st.gallen-bodensee.ch/en/discover/events/openair-st-gallen.html",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "down-the-rabbit-hole",
+   "von": "2027-07-02",
+   "bis": "2027-07-04",
+   "quelle": "https://www.gld.nl/nieuws/8551019/queens-of-the-stone-age-is-eerste-headliner-van-down-the-rabbit-hole-2027",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "peter-und-paul-bretten",
+   "von": "2027-07-02",
+   "bis": "2027-07-05",
+   "quelle": "https://peter-und-paul.de/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "parklife",
+   "von": "2027-07-10",
+   "bis": "2027-07-11",
+   "quelle": "https://parklife.uk.com/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "annafest",
+   "von": "2027-07-23",
+   "bis": "2027-08-02",
+   "quelle": "https://www.annafest.bayern/",
+   "geprueftAm": "2027-01-01"
+  },
+  {
+   "id": "bayreuther-festspiele",
+   "von": "2027-07-24",
+   "bis": "2027-08-24",
+   "quelle": "https://www.bayreuther-festspiele.de/en/fsdb/performances/2027/",
+   "geprueftAm": "2027-01-01"
+  }
+ ]
+}
