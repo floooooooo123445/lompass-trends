@@ -710,7 +710,7 @@ Ausflugsziele:
 ${JSON.stringify(liste, null, 1)}
 
 Regeln:
-- Es zählt nur, was im Auszug steht. Du ergänzt nichts aus dem Gedächtnis. Gemeint ist der ganze Ort: nicht die Kasse, der letzte Einlass, das Café, der Laden, das Büro, das Telefon oder einzelne Führungen und Gottesdienste.
+- Es zählt nur, was im Auszug steht. Du ergänzt nichts aus dem Gedächtnis. Gemeint ist der ganze Ort: nicht die Kasse, der letzte Einlass, das Café, der Laden, das Büro, das Telefon oder einzelne Führungen und Gottesdienste. Nennt eine Kirche oder ein Kloster neben der Öffnung eigene Zeiten für die Besichtigung, zählen nur diese.
 - Nennt ein Auszug mehrere Häuser oder handelt er von einem anderen Haus desselben Betreibers (etwa vom Wildpark neben dem Freizeitpark), zählen nur Zeiten, die klar bei diesem Ort stehen.
 - "regeln": je Regel die Wochentage ("mo", "di", "mi", "do", "fr", "sa", "so") und ihre Zeiten als HH:MM, höchstens drei Spannen. Gelten im Jahr verschiedene Zeiten, steht je Saison eine eigene Regel mit "von" und "bis" als MM-TT (erster und letzter Tag); sonst lässt du "von" und "bis" weg. Nenne alle Saisons. Für jeden Tag gilt höchstens eine Regel. Ein Tag ohne Regel heißt geschlossen; Ruhetage und Winterpause lässt du also einfach weg.
 - Ist der Ort immer offen, ist die Zeit 00:00 bis 24:00.
