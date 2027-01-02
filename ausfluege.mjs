@@ -710,16 +710,16 @@ ${JSON.stringify(liste, null, 1)}
 
 Regeln:
 - Es zählt nur, was im Auszug steht. Du ergänzt nichts aus dem Gedächtnis. Gemeint ist der ganze Ort: nicht die Kasse, der letzte Einlass, das Café, der Laden, das Büro, das Telefon oder einzelne Führungen und Gottesdienste.
-- Nennt ein Auszug mehrere Häuser oder handelt er von einem anderen Haus desselben Betreibers (etwa vom Wildpark neben dem Freizeitpark), zählen nur Zeiten, die klar bei diesem Ort stehen; steht dort keine, lässt du ihn weg.
+- Nennt ein Auszug mehrere Häuser oder handelt er von einem anderen Haus desselben Betreibers (etwa vom Wildpark neben dem Freizeitpark), zählen nur Zeiten, die klar bei diesem Ort stehen.
 - "regeln": je Regel die Wochentage ("mo", "di", "mi", "do", "fr", "sa", "so") und ihre Zeiten als HH:MM, höchstens drei Spannen. Gelten im Jahr verschiedene Zeiten, steht je Saison eine eigene Regel mit "von" und "bis" als MM-TT (erster und letzter Tag); sonst lässt du "von" und "bis" weg. Nenne alle Saisons. Für jeden Tag gilt höchstens eine Regel. Ein Tag ohne Regel heißt geschlossen; Ruhetage und Winterpause lässt du also einfach weg.
 - Ist der Ort immer offen, ist die Zeit 00:00 bis 24:00.
 - "geschlossen": nur Schließtage, die jedes Jahr am selben Datum wiederkehren, als MM-TT. Ein Tag allein steht in beiden Feldern. Sonst ist die Liste leer.
 - Andere Zeiten an Feiertagen, in Ferien und an einzelnen Terminen lässt du weg, auch aus den Belegen.
 - "belege": die Stellen des Auszugs, aus denen du die Zeiten, Wochentage, Ruhetage, Saisons und Schließtage hast, Zeichen für Zeichen abgeschrieben, so kurz wie möglich, aber vollständig.
-- Du lässt einen Ort ganz weg, wenn Zeiten fehlen oder unklar sind, wenn sie sich widersprechen, wenn sie nur für heute, für einzelne Kalendertage oder für ein vergangenes Jahr dastehen, wenn die Saison nicht auf Monat oder Tag genannt ist (etwa „ab Ostern"), wenn ein Ende fehlt („bis zur Dämmerung") oder wenn der Ort länger geschlossen ist.
+- Jeder Ort von oben steht genau einmal in der Antwort. Lassen sich seine Zeiten nicht ablesen, steht bei ihm statt "oeffnung" und "belege" nur "grund" mit höchstens acht Worten. Das gilt, wenn Zeiten fehlen, wenn sie sich für diesen Ort widersprechen, wenn sie nur für heute, für einzelne Kalendertage oder für ein vergangenes Jahr dastehen, wenn die Saison nicht auf Monat oder Tag genannt ist (etwa „ab Ostern"), wenn ein Ende fehlt („bis zur Dämmerung") oder wenn der Ort länger geschlossen ist. Kein Grund ist, dass daneben ein letzter Einlass, Feiertage, ein kürzerer Heiligabend, die Zeiten anderer Angebote oder die von heute stehen.
 
 Antworte nur mit diesem JSON, ohne Text davor oder danach:
-{"orte": [{"id": "<id von oben>", "oeffnung": {"regeln": [{"von": "04-01", "bis": "10-31", "tage": ["di", "mi"], "zeiten": [{"von": "10:00", "bis": "18:00"}]}], "geschlossen": [{"von": "12-24", "bis": "12-24"}]}, "belege": ["…"]}]}`;
+{"orte": [{"id": "<id von oben>", "oeffnung": {"regeln": [{"von": "04-01", "bis": "10-31", "tage": ["di", "mi"], "zeiten": [{"von": "10:00", "bis": "18:00"}]}], "geschlossen": [{"von": "12-24", "bis": "12-24"}]}, "belege": ["…"]}, {"id": "<id von oben>", "grund": "<warum nicht>"}]}`;
 }
 
 /** Je Ort die Zeiten oder der Grund, aus dem sie nicht zählen. */
@@ -727,7 +727,7 @@ export function zeitenAus(antwort, orte, heute) {
   const gelesen = istObjekt(antwort) && Array.isArray(antwort.orte) ? antwort.orte.filter(istObjekt) : [];
   return orte.map((ort) => {
     const roh = gelesen.find(({ id }) => id === ort.id);
-    if (roh === undefined) return { ort, grund: 'die Seite nennt keine klaren Zeiten' };
+    if (roh?.oeffnung === undefined) return { ort, grund: `die Seite nennt keine klaren Zeiten${istText(roh?.grund) ? ` (${geglaettet(roh.grund).slice(0, 80)})` : ''}` };
     const oeffnung = pruefeOeffnung(roh.oeffnung);
     const grund = oeffnung === null ? 'die Zeiten sind nicht eindeutig' : grundGegenZeiten(oeffnung, roh.belege, ort.text, heute);
     return grund === null ? { ort, grund, oeffnung } : { ort, grund };

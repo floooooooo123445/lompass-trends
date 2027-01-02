@@ -42,6 +42,7 @@ import {
   waehleVorschlaege,
   wikidata,
   zeitenLink,
+  zeitenAus,
 } from './ausfluege.mjs';
 
 const HEUTE = '2027-01-10';
@@ -611,3 +612,13 @@ test('eine unlesbare Datei hält den Lauf an, und scheitert jeder Teil, ist der 
     await assert.rejects(starte(ordner, netz({})), /nicht lesbar/);
     assert.equal(readFileSync(join(ordner, 'aktuell.json'), 'utf8'), '{"version":2}');
   }));
+
+test('liest die KI keine Zeiten ab, steht ihr Grund im Protokoll', () => {
+  const orte = [{ id: 'a' }, { id: 'b' }, { id: 'c' }];
+  const antwort = { orte: [{ id: 'a', grund: 'nur die Zeiten\n von heute' }, { id: 'b', grund: { ohne: 'Text' } }] };
+  assert.deepEqual(zeitenAus(antwort, orte, HEUTE).map(({ grund }) => grund), [
+    'die Seite nennt keine klaren Zeiten (nur die Zeiten von heute)',
+    'die Seite nennt keine klaren Zeiten',
+    'die Seite nennt keine klaren Zeiten',
+  ]);
+});
