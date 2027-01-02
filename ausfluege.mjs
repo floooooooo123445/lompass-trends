@@ -3,17 +3,17 @@
 // Dieses Skript läuft im öffentlichen Repo `lompass-trends` als GitHub-Job (`.github/workflows/ausfluege-monat.yml`), am
 // 10. jedes Monats. Ein Lauf tut zweierlei:
 //   1. Er prüft die Öffnungszeiten, die am längsten niemand geprüft hat: Er öffnet die Seite der Zeile neu und lässt die
-//      Zeiten daraus ablesen (Messages-API von Anthropic, ohne Websuche).
-//   2. Er sucht neue Ausflugsziele: je Frage eine Gegend und eine Art (mit Websuche), reihum durch ganz Deutschland.
-// Geschrieben wird nur, was der Job selbst nachgelesen hat: Die KI nennt zu den Zeiten die Stellen der Seite im Wortlaut,
-// und `grundGegenZeiten` vergleicht beides. Die Koordinate kommt von Wikidata oder aus den Daten der Seite, nie von der KI.
+//      Zeiten daraus ablesen (Messages-API von Anthropic).
+//   2. Er nimmt neue Ausflugsziele auf: Wikidata nennt sie je Art mit Website, Koordinate und Gemeinde, die bekanntesten
+//      jedes Landes zuerst; die Zeiten liest er auf der Seite des Orts ab wie beim Prüfen.
+// Die KI sucht nichts. Sie liest nur aus dem Auszug ab, den der Job selbst geholt hat, und nennt dazu die Stellen im
+// Wortlaut; `grundGegenZeiten` vergleicht beides. Alles andere an einer Zeile kommt von Wikidata (CC0).
 // Der Schlüssel kommt als Secret `ANTHROPIC_API_KEY` herein; er liegt nie im Repo und nie in der App.
 //
 // Node 22, keine Abhängigkeit.
 //
 //   node ausfluege.mjs                   der Lauf (braucht ANTHROPIC_API_KEY)
 //   node ausfluege.mjs --probe           ein kleiner Lauf, der nichts schreibt und die Zeilen mit ihrer Seite zeigt
-//   node ausfluege.mjs --auftrag [Tag]   die Suchfrage, die an diesem Tag zuerst käme, ohne Netz
 //   node ausfluege.mjs --pruefe -        prüft eine Datei von stdin wie die App, ohne Netz (`null` für keine)
 //   node --test                          die Tests (`ausfluege.test.mjs`)
 
@@ -26,18 +26,36 @@ import { heuteInBerlin, robotsErlaubt, robotsRegeln } from './nahe.mjs';
 
 // --- Die Regeln der Datei (die App trägt dieselben) ---------------------------
 
-/** Die Arten mit den Worten, mit denen gesucht wird. Die Zuordnung zu den Arten der App steht im README. */
+/**
+ * Die Arten mit ihren Klassen bei Wikidata (`P31`), jede am 02.01.2027 an ihren Treffern angesehen. Ein Ort mit mehreren
+ * Klassen gehört zur ersten Art, die ihn nennt; deshalb steht `museum` am Ende. Die Zuordnung zu den Arten der App steht
+ * im README.
+ */
 export const ARTEN = {
-  'burg-schloss': 'Burgen und Schlösser, die man besichtigen kann',
-  tierpark: 'Zoos, Tierparks, Wildparks und Aquarien',
-  museum: 'Museen, für die sich eine Fahrt lohnt',
-  'hoehle-bergwerk': 'Schauhöhlen und Besucherbergwerke',
-  garten: 'botanische Gärten, Schlossgärten und Parks mit Einlasszeiten',
-  freizeitpark: 'Freizeitparks, Kletterwälder und Sommerrodelbahnen',
-  'freilicht-technik': 'Freilichtmuseen und technische Denkmäler zum Besichtigen',
-  therme: 'Thermen und große Erlebnisbäder',
-  'kloster-kirche': 'Klöster, Dome und große Kirchen, die man besichtigen kann',
-  'aussicht-natur': 'Baumwipfelpfade, Aussichtstürme, Klammen und Besucherzentren der Nationalparks',
+  // Burg, Schloss (zwei Einträge), Festung, Palast, Wasserburg, Burgruine, Felsenburg, Königspfalz, Höhenburg, Jagdschloss,
+  // Sommerresidenz, Lustschloss, Spornburg, Rocca, Hangburg, Niederungsburg, Gipfelburg, Zollburg
+  'burg-schloss': ['Q23413', 'Q751876', 'Q16823155', 'Q57831', 'Q16560', 'Q615810', 'Q17715832', 'Q1404207', 'Q1796442', 'Q15710038', 'Q1424449', 'Q1686006', 'Q1436181', 'Q2312233', 'Q1195705', 'Q1575478', 'Q1970243', 'Q595968', 'Q218599'],
+  // Zoo, Wildpark, öffentliches Aquarium, Vogelpark, Schmetterlingszoo, Tier-Themenpark, Safaripark, Geozoo
+  tierpark: ['Q43501', 'Q1711697', 'Q2281788', 'Q1995305', 'Q1886911', 'Q3363974', 'Q642682', 'Q1509615'],
+  // Schauhöhle, Tropfsteinhöhle, Schaubergwerk, Erlebnisbergwerk, Bergbaumuseum, Bergwerk, Höhle
+  'hoehle-bergwerk': ['Q2232001', 'Q2455463', 'Q1506469', 'Q28555351', 'Q819426', 'Q820477', 'Q35509'],
+  // Freilichtmuseum, archäologisches Freilichtmuseum, Museumsdorf, Bauernhofmuseum, archäologischer Park, Industriemuseum,
+  // Industriedenkmal, Schiffshebewerk, Eisenbahnmuseum
+  'freilicht-technik': ['Q756102', 'Q636819', 'Q66310866', 'Q2650083', 'Q3363945', 'Q1662089', 'Q1569871', 'Q14908', 'Q18704634'],
+  // Thermalbad, Wasserpark
+  therme: ['Q1004887', 'Q740326'],
+  // Kloster, Abtei, Zisterzienserkloster, Kathedrale, katholische Kathedrale, Basilica minor, Kaiserdom, Wallfahrtskirche,
+  // Kirchengebäude (davon nur die bekannten, siehe `frageNachOrten`)
+  'kloster-kirche': ['Q44613', 'Q160742', 'Q91315817', 'Q2977', 'Q56242215', 'Q120560', 'Q678552', 'Q10631691', 'Q16970'],
+  // Baumkronenpfad, Aussichtsturm, Klamm, Schlucht, Besucherzentrum, Fernsehturm, Turm, Leuchtturm
+  'aussicht-natur': ['Q811593', 'Q1440300', 'Q1744266', 'Q150784', 'Q18411786', 'Q11166728', 'Q12518', 'Q39715'],
+  // Botanischer Garten, Arboretum, Rosarium, Sichtungsgarten, Landschaftsgarten (zwei Einträge), Bergpark, Garten, Park
+  garten: ['Q167346', 'Q272231', 'Q291177', 'Q1257025', 'Q15077303', 'Q12783', 'Q820084', 'Q1107656', 'Q22698'],
+  // Vergnügungspark, Themenpark, Erlebnispark, Märchenpark, Saurierpark, Miniaturenpark, Playmobil FunPark
+  freizeitpark: ['Q194195', 'Q2416723', 'Q110276341', 'Q1957409', 'Q51845466', 'Q974968', 'Q2099052'],
+  // Museum, Kunstmuseum (zwei Einträge), Nationalmuseum, Naturkunde-, Technik-, Wissenschafts-, Spielzeug-, Schifffahrts- und
+  // archäologisches Museum, Science Center
+  museum: ['Q33506', 'Q207694', 'Q3196771', 'Q17431399', 'Q1970365', 'Q2398990', 'Q588140', 'Q2310465', 'Q1863818', 'Q3329412', 'Q3499307'],
 };
 
 /** Süd, Nord, West und Ost je Land (Rahmen bei OpenStreetMap, abgefragt am 02.01.2027, auf zwei Stellen nach außen gerundet). */
@@ -157,42 +175,18 @@ export function alsOpeningHours({ regeln, geschlossen }) {
 
 // --- Was an die Reihe kommt ---------------------------------------------------
 
-/** Die Gegenden. Die vier größten Länder sind geteilt, damit sie nicht so selten drankommen wie das Saarland. */
-export const GEBIETE = [
-  { id: 'franken', land: 'Bayern', worte: 'Franken (Bayern)' },
-  { id: 'schleswig-holstein', land: 'Schleswig-Holstein' },
-  { id: 'westfalen', land: 'Nordrhein-Westfalen', worte: 'Westfalen und Lippe (Nordrhein-Westfalen)' },
-  { id: 'sachsen', land: 'Sachsen' },
-  { id: 'baden', land: 'Baden-Württemberg', worte: 'Baden (Baden-Württemberg)' },
-  { id: 'niedersachsen-nord', land: 'Niedersachsen', worte: 'im Norden Niedersachsens (Küste, Ostfriesland, Heide)' },
-  { id: 'hessen', land: 'Hessen' },
-  { id: 'brandenburg', land: 'Brandenburg', ohne: ['hoehle-bergwerk'] },
-  { id: 'oberbayern-schwaben', land: 'Bayern', worte: 'Oberbayern und Bayerisch-Schwaben' },
-  { id: 'mecklenburg-vorpommern', land: 'Mecklenburg-Vorpommern', ohne: ['hoehle-bergwerk'] },
-  { id: 'rheinland', land: 'Nordrhein-Westfalen', worte: 'im Rheinland (Nordrhein-Westfalen)' },
-  { id: 'thueringen', land: 'Thüringen' },
-  { id: 'wuerttemberg', land: 'Baden-Württemberg', worte: 'Württemberg (Baden-Württemberg)' },
-  { id: 'hamburg', land: 'Hamburg', ohne: ['hoehle-bergwerk', 'burg-schloss', 'aussicht-natur'] },
-  { id: 'rheinland-pfalz', land: 'Rheinland-Pfalz' },
-  { id: 'sachsen-anhalt', land: 'Sachsen-Anhalt' },
-  { id: 'niederbayern-oberpfalz', land: 'Bayern', worte: 'Niederbayern und der Oberpfalz' },
-  { id: 'niedersachsen-sued', land: 'Niedersachsen', worte: 'im Süden Niedersachsens (Harz, Weserbergland, Hannover, Braunschweig)' },
-  { id: 'saarland', land: 'Saarland' },
-  { id: 'berlin', land: 'Berlin', ohne: ['hoehle-bergwerk'] },
-  { id: 'bremen', land: 'Bremen', ohne: ['hoehle-bergwerk', 'burg-schloss', 'aussicht-natur'] },
-];
+/** Die Länder nach den ersten beiden Ziffern des Gemeindeschlüssels, 01 bis 16. */
+const LAND_ZUM_SCHLUESSEL = ['Schleswig-Holstein', 'Hamburg', 'Niedersachsen', 'Bremen', 'Nordrhein-Westfalen', 'Hessen', 'Rheinland-Pfalz', 'Baden-Württemberg', 'Bayern', 'Saarland', 'Berlin', 'Brandenburg', 'Mecklenburg-Vorpommern', 'Sachsen', 'Sachsen-Anhalt', 'Thüringen'];
+/** Die vier größten Länder kommen öfter dran als das Saarland. */
+const ANTEIL = { Bayern: 3, 'Baden-Württemberg': 2, Niedersachsen: 2, 'Nordrhein-Westfalen': 2 };
 
-/** Jede Gegend mit jeder Art, die es dort gibt: einmal durch in gut zwei Jahren. */
-export const PAARE = GEBIETE.flatMap((gebiet) =>
-  Object.keys(ARTEN)
-    .filter((art) => !(gebiet.ohne ?? []).includes(art))
-    .map((art) => ({ id: `${gebiet.id}|${art}`, gebiet, art })),
-);
-
-export const FRAGEN_JE_LAUF = 8;
-export const ORTE_JE_FRAGE = 8;
-/** Höchstens so viele Suchen je Anfrage, also in der Regel 32 je Lauf. */
-export const SUCHEN_JE_FRAGE = 4;
+/** So viele neue Orte schlägt ein Lauf je Art vor, also 120 über alle zehn. */
+export const VORSCHLAEGE_JE_ART = 12;
+/** So lange bleibt ein verworfener Ort weg. */
+export const SPERRE_TAGE = 180;
+/** War seine Seite nur nicht lesbar, setzt er bloß den nächsten Lauf aus: Vielleicht lag es am Netz oder an einer Wartung. */
+export const SPERRE_UNLESBAR_TAGE = 45;
+const UNLESBAR = 'die Seite ist nicht lesbar';
 export const PRUEFUNGEN_JE_LAUF = 60;
 export const PRUEFUNGEN_MAX = ORTE_MAX / 12;
 /** Jünger wird keine Zeile nachgelesen. */
@@ -203,28 +197,6 @@ export const SEITEN_JE_ORT = 2;
 export const LESEN_JE_FRAGE = 5;
 
 const tageZwischen = (von, bis) => Math.round((Date.parse(`${bis}T00:00:00Z`) - Date.parse(`${von}T00:00:00Z`)) / 86_400_000);
-
-/**
- * **Wonach dieser Lauf sucht** (`gefragt`: Paar → Tag). Zuerst Paare, nach denen noch nie oder am längsten nicht gefragt
- * wurde, darunter die Gegend und dann die Art, die am längsten nicht dran war. So kommt jede Gegend meist alle drei Monate
- * dran und jede Art alle zwei.
- */
-export function waehleFragen(gefragt, heute, anzahl = FRAGEN_JE_LAUF) {
-  const stand = { ...gefragt };
-  const zuletzt = (trifft) => PAARE.reduce((spaet, paar) => (trifft(paar) && (stand[paar.id] ?? '') > spaet ? stand[paar.id] : spaet), '');
-  const gewaehlt = [];
-  while (gewaehlt.length < Math.min(anzahl, PAARE.length)) {
-    const [{ paar }] = PAARE.filter((kandidat) => !gewaehlt.includes(kandidat))
-      .map((kandidat) => ({
-        paar: kandidat,
-        rang: [stand[kandidat.id] ?? '', zuletzt(({ gebiet }) => gebiet === kandidat.gebiet), zuletzt(({ art }) => art === kandidat.art)],
-      }))
-      .sort((a, b) => a.rang[0].localeCompare(b.rang[0]) || a.rang[1].localeCompare(b.rang[1]) || a.rang[2].localeCompare(b.rang[2]));
-    gewaehlt.push(paar);
-    stand[paar.id] = heute;
-  }
-  return gewaehlt;
-}
 
 /** Welche Zeilen dieser Lauf nachliest: die am längsten nicht geprüften, so viele, dass jede einmal im Jahr drankommt. */
 export function waehlePruefungen(orte, unlesbar, heute, anzahl = Math.min(PRUEFUNGEN_MAX, Math.max(PRUEFUNGEN_JE_LAUF, Math.ceil(orte.length / 12)))) {
@@ -238,30 +210,18 @@ export function waehlePruefungen(orte, unlesbar, heute, anzahl = Math.min(PRUEFU
 /** Die genannten Seiten und danach ihre Startseiten: Von dort führt meist ein Link zu den Zeiten, auch wenn die Unterseite umgezogen oder falsch genannt ist. */
 const mitStartseiten = (adressen) => [...new Set([...adressen, ...adressen.map((adresse) => new URL('/', adresse).href)])];
 
-export function suchauftrag({ gebiet, art }, orte, heute) {
-  const bekannte = orte.filter((zeile) => zeile.land === gebiet.land && zeile.art === art).map(({ name, ort }) => `${name} (${ort})`);
-  return `Heute ist der ${heute}. Suche bis zu ${ORTE_JE_FRAGE} Ausflugsziele.
-Art: ${ARTEN[art]}
-Gegend: ${gebiet.worte ?? gebiet.land}
-Nutze dafür web_search, höchstens ${SUCHEN_JE_FRAGE} Suchen für alle zusammen, am besten gleich nach den Öffnungszeiten.
-
-Regeln:
-- Nur Orte, die es heute gibt, die jeder besuchen kann und für die sich eine Fahrt lohnt, möglichst über die ganze Gegend verteilt. Kein Ort, der gerade länger geschlossen ist oder umgebaut wird.
-- "name" ist der Name, den der Ort selbst trägt, ohne Zusatz. "ort" ist die Stadt oder Gemeinde, in der er liegt.
-- "seiten" sind eine oder zwei Adressen, die in deinen Suchen vorkamen, die verlässlichste zuerst: die Seite des Orts, auf der seine Öffnungszeiten stehen, sonst die seines Betreibers oder der Gemeinde. Du erfindest keine Adresse und baust keine Unterseite zusammen; kennst du die Unterseite nicht sicher, nennst du die Startseite, die Zeiten werden dort nachgelesen. Keine Bewertungsportale, Branchenbücher, Lexika und sozialen Netzwerke.
-- Was du nicht belegen kannst, lässt du weg. Lieber drei sichere Orte als acht unsichere.
-- Schon bekannt und nicht noch einmal zu nennen: ${bekannte.length === 0 ? 'keine' : bekannte.join('; ')}
-
-Antworte nur mit diesem JSON, ohne Text davor oder danach. Ohne einen einzigen belegten Ort ist die Liste leer:
-{"orte": [{"name": "…", "ort": "…", "seiten": ["https://…"]}]}`;
-}
-
-/** Keine Quelle: Dort stehen Zeiten aus zweiter Hand. */
-const PORTALE = ['tripadvisor.de', 'tripadvisor.com', 'google.com', 'google.de', 'wikipedia.org', 'wikivoyage.org', 'yelp.de', 'yelp.com', 'golocal.de', '11880.com', 'dasoertliche.de', 'gelbeseiten.de', 'meinestadt.de', 'cylex.de', 'oeffnungszeitenbuch.de', 'komoot.com', 'komoot.de', 'openstreetmap.org', 'pinterest.de', 'pinterest.com'];
+/** Amtliche Verzeichnisse: Ihre Seiten beschreiben einen Ort, öffnen ihn aber nicht. */
+const REGISTER = ['geoportal.bayern.de', 'lfu.bayern.de', 'umweltatlas.bayern.de', 'leo-bw.de', 'protectedplanet.net', 'wsv.de'];
+/** Was unter den Klassen steht und doch kein Ausflugsziel ist. */
+const KEIN_ZIEL = /friedhof|rennbahn|campingplatz|touris|^stiftung |^KZ|konzentrationslager|gedenkst/i;
 
 const hostAus = (adresse) => (/^https?:\/\/([^/?#:]+)/i.exec(adresse)?.[1] ?? '').toLowerCase().replace(/^www\./, '');
 
-export const quelleAus = (wert) => (belegSeite(wert) === null || PORTALE.some((portal) => hostAus(wert) === portal || hostAus(wert).endsWith(`.${portal}`)) ? null : wert);
+/** Die Website als mögliche Quelle: öffentlich, mit https und kein Verzeichnis; sonst `null`. */
+export function quelleAus(wert) {
+  const seite = belegSeite(String(wert).replace(/^http:/i, 'https:'));
+  return seite === null || REGISTER.some((register) => hostAus(seite) === register || hostAus(seite).endsWith(`.${register}`)) ? null : seite;
+}
 
 /** Kleinbuchstaben, Ziffern und Leerzeichen: zum Vergleichen von Namen. */
 const kern = (text) =>
@@ -282,19 +242,67 @@ export const kennungFuer = (name, ort) => (kern(name).includes(kern(ort)) ? kenn
 /** Woran ein Ort wiederzuerkennen ist. „Stadtmuseum" gibt es oft im selben Land, dann zählt die Gemeinde mit. */
 const merkmalAus = ({ name, ort, land }) => `${land}|${kern(name)}|${eigeneWorte(name).length === 0 ? kern(ort) : ''}`;
 
-/** Was die Antwort auf eine Suchfrage nennt, ohne Bekanntes und ohne das, was keine Quelle hat. */
-export function kandidatenAus(antwort, { gebiet, art }, orte) {
+/** Auf einer fremdsprachigen Unterseite stehen andere Uhrzeiten („5.30 PM"); eine deutsche geht vor. */
+const fremdsprachig = (adresse) => /\/(?:en|fr|nl|da|pl|it|es)(?:\/|$)/i.test(adresse);
+
+/** Die Zeilen von Wikidata als Orte: jeder einmal, mit Namen, Seiten und Punkt, die bekanntesten zuerst. */
+export function orteAus(zeilen, art) {
+  return [...Map.groupBy(zeilen, ({ ort }) => ort).entries()]
+    .flatMap(([wikidata, gruppe]) => {
+      const [, laenge, breite] = /^Point\((-?[\d.]+) (-?[\d.]+)\)$/.exec(gruppe[0].punkt) ?? [];
+      const seiten = [...new Set(gruppe.map(({ website }) => quelleAus(website)))].filter((seite) => seite !== null).sort((a, b) => fremdsprachig(a) - fremdsprachig(b));
+      const name = gruppe[0].name.replace(/\s*\([^)]*\)$/, '').replace(/\s+/g, ' ').trim();
+      if (laenge === undefined || seiten.length === 0 || !/^Q\d+$/.test(wikidata) || KEIN_ZIEL.test(name)) return [];
+      const koordinate = { latitude: Number(Number(breite).toFixed(5)), longitude: Number(Number(laenge).toFixed(5)) };
+      return [{ wikidata, name, art, koordinate, seiten: seiten.slice(0, SEITEN_JE_ORT), sprachen: Number(gruppe[0].sprachen) }];
+    })
+    .sort((a, b) => b.sprachen - a.sprachen || a.wikidata.localeCompare(b.wikidata));
+}
+
+/** Ein Ort mit Gemeinde, Land und Kennung; `null`, wenn der Gemeindeschlüssel nicht zu seinem Punkt passt. */
+export function mitGemeinde(ort, gemeinden) {
+  const passend = gemeinden
+    .filter((zeile) => zeile.ort === ort.wikidata)
+    .map(({ schluessel, gemeinde }) => ({ schluessel, gemeinde, land: LAND_ZUM_SCHLUESSEL[Number(schluessel.slice(0, 2)) - 1] }))
+    .sort((a, b) => a.schluessel.localeCompare(b.schluessel))
+    .find(({ land }) => liegtIn(land, ort.koordinate));
+  if (passend === undefined) return null;
+  const name = ort.name.endsWith(`, ${passend.gemeinde}`) ? ort.name.slice(0, -passend.gemeinde.length - 2) : ort.name;
+  const id = kennungFuer(name, passend.gemeinde);
+  return istText(name) && istText(passend.gemeinde) && KENNUNG.test(id) ? { ...ort, id, name, ort: passend.gemeinde, land: passend.land } : null;
+}
+
+/** Ob ein Ort neu ist und nicht erst vor Kurzem verworfen wurde (`verworfen`: Kennung bei Wikidata → Tag und Grund). */
+export function istOffen({ wikidata }, orte, verworfen, heute) {
+  if (orte.some((zeile) => zeile.wikidata === wikidata)) return false;
+  if (!Object.hasOwn(verworfen, wikidata)) return true;
+  const { tag, grund } = verworfen[wikidata];
+  return tageZwischen(tag, heute) >= (grund === UNLESBAR ? SPERRE_UNLESBAR_TAGE : SPERRE_TAGE);
+}
+
+/**
+ * **Welche Orte einer Art dieser Lauf vorschlägt**, aus den offenen, die bekanntesten zuerst: reihum durch die Länder,
+ * beginnend mit denen, aus denen die Datei die wenigsten hat. Wer schon einmal verworfen wurde, steht hinter allen
+ * anderen seines Landes.
+ */
+export function waehleVorschlaege(offene, orte, verworfen, anzahl = VORSCHLAEGE_JE_ART) {
   const bekannt = new Set(orte.flatMap((zeile) => [zeile.id, merkmalAus(zeile)]));
-  return (istObjekt(antwort) && Array.isArray(antwort.orte) ? antwort.orte : []).slice(0, ORTE_JE_FRAGE).flatMap((roh) => {
-    if (!istObjekt(roh) || typeof roh.name !== 'string' || typeof roh.ort !== 'string') return [];
-    const [name, ort] = [roh.name, roh.ort].map((text) => text.replace(/\s+/g, ' ').trim());
-    const seiten = [...new Set(Array.isArray(roh.seiten) ? roh.seiten : [])].filter((seite) => quelleAus(seite) !== null).slice(0, SEITEN_JE_ORT);
-    const id = kennungFuer(name, ort);
-    const merkmal = merkmalAus({ name, ort, land: gebiet.land });
-    if (!istText(name) || !istText(ort) || !KENNUNG.test(id) || seiten.length === 0 || bekannt.has(id) || bekannt.has(merkmal)) return [];
-    bekannt.add(id).add(merkmal);
-    return [{ id, name, art, ort, land: gebiet.land, seiten }];
-  });
+  const jeLand = {};
+  for (const { art, land } of orte) if (art === offene[0]?.art) jeLand[land] = (jeLand[land] ?? 0) + 1;
+  return [...offene]
+    .sort((a, b) => Object.hasOwn(verworfen, a.wikidata) - Object.hasOwn(verworfen, b.wikidata))
+    .filter((ort) => {
+      if (bekannt.has(ort.id) || bekannt.has(merkmalAus(ort))) return false;
+      bekannt.add(ort.id).add(merkmalAus(ort));
+      return true;
+    })
+    .map((ort) => {
+      jeLand[ort.land] = (jeLand[ort.land] ?? 0) + 1;
+      return { ort, runde: Math.ceil(jeLand[ort.land] / (ANTEIL[ort.land] ?? 1)) };
+    })
+    .sort((a, b) => a.runde - b.runde || b.ort.sprachen - a.ort.sprachen)
+    .slice(0, anzahl)
+    .map(({ ort }) => ort);
 }
 
 // --- Die Seiten ----------------------------------------------------------------
@@ -360,20 +368,34 @@ export function leser(hole, schlafe = warte) {
     }
   };
   /**
-   * Die erste der Seiten, die die Zeiten des Orts trägt. Führt eine auf eine eigene Seite „Öffnungszeiten" derselben
-   * Gegenstelle, geht diese vor: Dort stehen alle Saisons, auf der Startseite oft nur der heutige Tag.
+   * Wohin eine Adresse führt, das Beste zuerst; geholt wird erst, was gebraucht wird. Führt die Seite auf eine eigene
+   * Seite „Öffnungszeiten" derselben Gegenstelle, geht diese vor: Dort stehen alle Saisons, auf der Startseite oft nur
+   * der heutige Tag. Ohne so einen Link stehen die Zeiten meist unter „Besuch" oder „Preise".
    */
+  async function* wegVon(adresse) {
+    let seite = await liesSeite(adresse);
+    const deutsch = deutscheFassung(seite.html, seite.adresse);
+    if (deutsch !== null) seite = await liesSeite(deutsch);
+    const zeiten = zeitenLink(seite.html, seite.adresse);
+    if (zeiten !== null) yield liesSeite(zeiten);
+    yield seite;
+    const besuch = zeiten === null ? besuchLink(seite.html, seite.adresse) : null;
+    if (besuch === null) return;
+    const fuerBesucher = await liesSeite(besuch);
+    const weiter = zeitenLink(fuerBesucher.html, fuerBesucher.adresse);
+    if (weiter !== null) yield liesSeite(weiter);
+    yield fuerBesucher;
+  }
+  /** Die erste Seite, die die Zeiten des Orts trägt, sonst der Grund, an dem die erste scheitert. */
   const seiteMitZeiten = async (adressen, ort) => {
     let grund = '';
     let offen = false;
     let punkt = null;
     for (const genannt of adressen) {
-      const seite = await liesSeite(genannt);
-      const link = zeitenLink(seite.html, seite.adresse);
-      punkt ??= punktAus(seite.html, ort);
-      for (const geladen of link === null ? [seite] : [await liesSeite(link), seite]) {
+      for await (const geladen of wegVon(genannt)) {
+        punkt = punktAus(geladen.html, ort) ?? punkt;
         const gelesen = seiteFuer(geladen, ort);
-        if (gelesen.grund === null) return { ...gelesen, quelle: quelleAus(geladen.adresse) ?? genannt, punkt: punktAus(geladen.html, ort) ?? punkt };
+        if (gelesen.grund === null) return { ...gelesen, quelle: quelleAus(geladen.adresse) ?? genannt, punkt };
         // Gemeldet wird, woran die genannte Seite scheitert, nicht ihre Startseite.
         grund ||= gelesen.grund;
         offen ||= gelesen.offen;
@@ -381,7 +403,7 @@ export function leser(hole, schlafe = warte) {
     }
     return { grund, offen };
   };
-  return { abruf, seiteMitZeiten };
+  return { seiteMitZeiten };
 }
 
 const ZEICHEN = { nbsp: ' ', thinsp: ' ', ensp: ' ', emsp: ' ', shy: '', ndash: '-', mdash: '-', minus: '-', amp: '&', quot: '"', apos: "'", bdquo: '"', ldquo: '"', rdquo: '"', rsquo: "'", middot: '·', bull: '·', szlig: 'ß', auml: 'ä', ouml: 'ö', uuml: 'ü' };
@@ -436,20 +458,36 @@ const worteAus = (text) => kern(umlautfrei(text)).split(' ');
 const eigeneWorte = (name) => worteAus(name).filter((wort) => wort.length > 2 && !GATTUNG.has(wort));
 const enthaelt = (text, worte) => worte.every((wort) => text.includes(wort));
 
+/** Ob ein Wort der Name der Gemeinde ist oder von ihm kommt („Heidelberger", „Saarbrücker"). */
+function kommtVon(wort, gemeinde) {
+  let gleich = 0;
+  while (gleich < gemeinde.length && wort[gleich] === gemeinde[gleich]) gleich += 1;
+  return wort === gemeinde || (wort.endsWith('er') && gleich >= Math.max(4, gemeinde.length - 2));
+}
+
 /**
  * Ob eine Seite von diesem Ort spricht: mindestens die Hälfte der eigenen Wörter seines Namens und seine Gemeinde. Trägt
- * die Gegenstelle selbst seinen Namen (`wildpark-eekholt.de`), muss die Gemeinde nicht dastehen.
+ * die Gegenstelle selbst seinen Namen (`wildpark-eekholt.de`), muss die Gemeinde nicht dastehen. Bleibt außer der Gemeinde
+ * kein eigenes Wort („Heidelberger Schloss"), müssen alle dastehen: Sonst passte jede Seite der Stadt. „Friesen-Museum"
+ * ist dasselbe wie „Friesenmuseum".
  */
 export function nenntOrt(text, { name, ort }, adresse = '') {
-  const inhalt = ` ${worteAus(text).join(' ')} `;
-  const eigene = eigeneWorte(name);
-  const gefunden = eigene.filter((wort) => inhalt.includes(wort)).length;
+  const worte = worteAus(text);
+  const inhalt = ` ${worte.join(' ')} `;
+  const zusammen = worte.join('');
   const gemeinde = worteAus(ort).sort((a, b) => b.length - a.length)[0];
-  const eigeneSeite = eigene.some((wort) => wort.length > 4 && hostAus(adresse).includes(wort));
-  return (eigeneSeite || inhalt.includes(gemeinde)) && (eigene.length === 0 ? enthaelt(inhalt, worteAus(name)) : gefunden * 2 >= eigene.length);
+  const eigene = eigeneWorte(name);
+  const nurGemeinde = eigene.every((wort) => kommtVon(wort, gemeinde));
+  const steht = (wort) => inhalt.includes(kommtVon(wort, gemeinde) ? gemeinde : wort) || (wort.length > 7 && zusammen.includes(wort));
+  const eigeneSeite = eigene.some((wort) => wort.length > 4 && hostAus(adresse).replace(/-/g, '').includes(wort));
+  return (eigeneSeite || inhalt.includes(gemeinde)) && (nurGemeinde ? worteAus(name).every(steht) : eigene.filter(steht).length * 2 >= eigene.length);
 }
 
 const gehoertZu = (knoten, ort) => typeof knoten.name === 'string' && (eigeneWorte(ort.name).length === 0 ? kern(knoten.name) === kern(ort.name) : enthaelt(worteAus(knoten.name).join(' '), eigeneWorte(ort.name)));
+
+/** „Jederzeit" allein sagt nicht, dass ein Ort immer offen ist: So steht es auch in jedem Hinweis zu Cookies. */
+const JEDERZEIT_OFFEN = /jederzeit (?:\p{L}+ ){0,2}(?:zugänglich|geöffnet|offen|begehbar|besucht|besichtigt)/iu;
+const IMMER_OFFEN = new RegExp(`rund um die uhr|24 stunden|frei zugänglich|immer (?:geöffnet|zugänglich|offen)|${JEDERZEIT_OFFEN.source}`, 'iu');
 
 /**
  * Die Stücke der Seite, in denen ihre Zeiten stehen, in ihrer Reihenfolge, höchstens {@link AUSZUG_MAX} Zeichen. Das Wort
@@ -459,7 +497,7 @@ export function auszugAus(text) {
   const stuecke = Array.from({ length: Math.ceil(text.length / STUECK) }, (_, stelle) => text.slice(stelle * STUECK, (stelle + 1) * STUECK));
   const punkte = stuecke.map((stueck) => {
     const hat = (muster) => (muster.test(stueck) ? 1 : 0);
-    const zeit = hat(/\d\s*(?:uhr|h)\b|\d{1,2}[:.]\d{2}\s*(?:-|bis)/i);
+    const zeit = hat(/\d\s*(?:uhr|h)\b|\d{1,2}[:.]\d{2}\s*(?:-|bis)/i) || hat(IMMER_OFFEN);
     return 3 * hat(/öffnungszeit|geöffnet|einlasszeit/i) + 3 * zeit + 2 * hat(/montag|dienstag|sonntag|täglich|\b(?:Mo|Di|Sa|So)\b/) + hat(/geschlossen|ruhetag/i) + hat(/januar|märz|april|oktober|november|saison/i);
   });
   const gewaehlt = new Set();
@@ -476,21 +514,44 @@ export function auszugAus(text) {
     .trim();
 }
 
-const hatUhrzeit = (text) => /\d\s*(?:uhr|h)\b|\d{1,2}[:.]\d{2}|rund um die uhr|jederzeit/i.test(text);
+/** Zwei Uhrzeiten nebeneinander ohne Strich: So liest sich eine Tabelle mit den Spalten „von" und „bis". */
+const SPALTEN = /\d{1,2}:\d{2}\D{1,12}\d{1,2}:\d{2}|\d{1,2}\.\d{2} ?uhr \d{1,2}\.\d{2} ?uhr/i;
+/** Ohne eine Spanne („10 bis 18 Uhr") trägt ein Auszug keine Zeiten; „heute bis 18 Uhr geöffnet" reicht nicht. */
+const hatZeiten = (text) => spannenIn(text).sicher.size > 0 || SPALTEN.test(text) || IMMER_OFFEN.test(text);
 
 const ZEITEN_SEITE = /(?:ö|oe|%C3%B6|o%CC%88)ffnungszeit/i;
+/** Wo die Zeiten sonst stehen, das Genaueste zuerst. */
+const BESUCH_SEITEN = [/besucher-?\s?info|(?:preise|eintritt)\W*(?:und|u\.)?\W*zeiten|zeiten\W*(?:und|u\.)?\W*(?:preise|eintritt)/i, /(?:ihr|dein|euer)\W?besuch|besuch\W?(?:planen|vorbereiten)|^besuch(?:en|er)?$|^eintritt(?:spreise)?$/i];
 
-/** Der Link einer Seite auf ihre Öffnungszeiten, auf derselben Gegenstelle; `null`, wenn sie schon selbst danach heißt. */
-export function zeitenLink(html, adresse) {
-  if (ZEITEN_SEITE.test(adresse)) return null;
+/** Der erste Link derselben Gegenstelle, dessen Text oder letzter Teil der Adresse passt. Der Weg davor zählt nicht: Unter „/preise-oeffnungszeiten/" liegen auch die Angebote. */
+function linkZu(muster, html, adresse) {
   for (const [, ziel, inhalt] of html.matchAll(/<a\b[^>]*?\shref\s*=\s*["']([^"']+)["'][^>]*>([\s\S]{0,400}?)<\/a>/gi)) {
-    const worte = `${ziel} ${textAus(inhalt)}`;
-    if (!ZEITEN_SEITE.test(worte) || /ferien|feiertag|weihnacht/i.test(worte) || !URL.canParse(ziel, adresse)) continue;
+    if (!URL.canParse(ziel, adresse)) continue;
     const link = new URL(ziel.replace(/&amp;/g, '&'), adresse);
     link.hash = '';
+    const letzter = link.pathname.split('/').filter((teil) => teil !== '').at(-1) ?? '';
+    const [wort, teil] = [textAus(inhalt), letzter.replace(/\.\w+$/, '')];
+    if ((!muster.test(wort) && !muster.test(teil)) || /ferien|feiertag|weihnacht|sonder/i.test(`${wort} ${teil}`)) continue;
     if (link.protocol === 'https:' && hostAus(link.href) === hostAus(adresse) && link.href !== adresse) return link.href;
   }
   return null;
+}
+
+/** Der Link einer Seite auf ihre Öffnungszeiten, auf derselben Gegenstelle; `null`, wenn sie schon selbst danach heißt. */
+export const zeitenLink = (html, adresse) => (ZEITEN_SEITE.test(adresse) ? null : linkZu(ZEITEN_SEITE, html, adresse));
+
+/** Der Link auf die Seite für Besucher („Ihr Besuch", „Preise & Zeiten", „Besucherinformation"). */
+export const besuchLink = (html, adresse) => BESUCH_SEITEN.reduce((link, muster) => link ?? linkZu(muster, html, adresse), null);
+
+/** Die deutsche Fassung einer fremdsprachigen Seite, wenn sie eine nennt. */
+export function deutscheFassung(html, adresse) {
+  const sprache = /<html\b[^>]*\slang=["']?([a-z]{2})/i.exec(html)?.[1]?.toLowerCase();
+  if (sprache === undefined || sprache === 'de') return null;
+  const ziel = [...html.matchAll(/<link\b[^>]*>/gi)].map(([marke]) => marke).find((marke) => /hreflang=["']?de\b/i.test(marke));
+  const href = /\shref=["']([^"']+)["']/i.exec(ziel ?? '')?.[1];
+  if (href === undefined || !URL.canParse(href, adresse)) return null;
+  const link = new URL(href.replace(/&amp;/g, '&'), adresse);
+  return link.protocol === 'https:' && hostAus(link.href) === hostAus(adresse) && link.href !== adresse ? link.href : null;
 }
 
 /** Die Koordinate, die die Daten der Seite für diesen Ort nennen, wenn sie in seinem Land liegt. */
@@ -507,14 +568,14 @@ export function punktAus(html, ort) {
  */
 export function seiteFuer({ status, html, adresse }, ort) {
   if (status === 404 || status === 410) return { grund: 'die Seite gibt es nicht', offen: false };
-  if (status < 200 || status >= 300) return { grund: 'die Seite ist nicht lesbar', offen: true };
+  if (status < 200 || status >= 300) return { grund: UNLESBAR, offen: true };
   const text = textAus(html);
   const zeiten = datenAus(html).filter((eintrag) => (eintrag.openingHours !== undefined || eintrag.openingHoursSpecification !== undefined) && gehoertZu(eintrag, ort));
   const daten = geglaettet(JSON.stringify(zeiten.map(({ openingHours, openingHoursSpecification }) => ({ openingHours, openingHoursSpecification })))).replace(/(\d{2}:\d{2}):00/g, '$1');
   const sichtbar = auszugAus(text);
   // Die Daten für Suchmaschinen sind oft älter als der Text; sie zählen nur, wenn im Text keine Zeit steht.
-  const auszug = hatUhrzeit(sichtbar) ? sichtbar : zeiten.length > 0 ? daten.slice(0, AUSZUG_MAX) : '';
-  if (text.length < SEITE_LEER && auszug === '') return { grund: 'die Seite ist nicht lesbar', offen: true };
+  const auszug = hatZeiten(sichtbar) ? sichtbar : zeiten.length > 0 ? daten.slice(0, AUSZUG_MAX) : '';
+  if (text.length < SEITE_LEER && auszug === '') return { grund: UNLESBAR, offen: true };
   if (!nenntOrt(`${text} ${zeiten.length > 0 ? ort.name : ''}`, ort, adresse)) return { grund: 'die Seite nennt den Ort nicht', offen: false };
   if (auszug === '') return { grund: 'die Seite nennt keine Öffnungszeiten', offen: false };
   return { grund: null, auszug, text: `${text} ${daten}` };
@@ -541,7 +602,7 @@ function tageIn(text) {
   const wochenende = /wochenende/i.test(text) ? ['sa', 'so'] : [];
   return {
     genannt: new Set([...alleAus(marken), ...wochenende]),
-    alle: /täglich|jeden tag|alle tage|ganze woche|rund um die uhr|jederzeit/i.test(text),
+    alle: /täglich|jeden tag|alle tage|ganze woche|rund um die uhr/i.test(text) || JEDERZEIT_OFFEN.test(text),
     zu: new Set([...marken.matchAll(ZU)].flatMap(([, davor, danach]) => alleAus(davor ?? danach))),
   };
 }
@@ -607,7 +668,7 @@ export function grundGegenZeiten({ regeln, geschlossen }, belege, seitentext, he
   const immer = regeln.every(({ zeiten }) => zeiten.every(({ von, bis }) => von === '00:00' && bis === '24:00'));
   const { moeglich, sicher } = spannenIn(text);
   const gesagt = new Set(regeln.flatMap(({ zeiten }) => zeiten.map(({ von, bis }) => alsPaar(inMinuten(...von.split(':')), inMinuten(...bis.split(':'))))));
-  if (immer ? !/jederzeit|rund um die uhr|24 stunden|frei zugänglich|immer (?:geöffnet|zugänglich|offen)/i.test(text) : [...gesagt].some((paar) => !moeglich.has(paar))) return 'die Uhrzeiten stehen nicht da';
+  if (immer ? !IMMER_OFFEN.test(text) : [...gesagt].some((paar) => !moeglich.has(paar))) return 'die Uhrzeiten stehen nicht da';
   if ([...sicher].some((paar) => !gesagt.has(paar))) return 'eine Zeit der Seite fehlt';
 
   const { genannt, alle, zu } = tageIn(text);
@@ -631,6 +692,9 @@ export function grundGegenZeiten({ regeln, geschlossen }, belege, seitentext, he
   const vonSteht = ({ von }) => steht(von, 'von') || steht(nachbar(von, -1), 'bis');
   const bisSteht = ({ bis }) => steht(bis, 'bis') || steht(nachbar(bis, 1), 'von');
   if (zeitraeume.some((zeitraum) => !vonSteht(zeitraum) || !bisSteht(zeitraum))) return 'die Saison steht nicht da';
+  // Manche Seiten nennen die Zeiten nur bis Silvester. Ob es danach gleich weitergeht, sagen sie nicht.
+  const giltAm = (tag) => [...zeitraeume, ...geschlossen].some((zeitraum) => imZeitraum(zeitraum, tag));
+  if (zeitraeume.length === regeln.length && giltAm('12-30') !== giltAm('01-02')) return 'die Zeiten enden mit dem Jahr';
   if (geschlossen.some(({ von, bis }) => !(von === bis ? steht(von, 'von') || steht(von, 'bis') : steht(von, 'von') && steht(bis, 'bis')))) return 'ein Schließtag steht nicht da';
   const raender = [...zeitraeume, ...geschlossen].flatMap(({ von, bis }) => [von, bis]);
   const erklaert = ({ monat, tag }) => raender.some((rand) => Number(rand.slice(0, 2)) === monat && (tag === null || Number(rand.slice(3)) === tag)) || (tag !== null && geschlossen.some((pause) => imZeitraum(pause, `${zwei(monat)}-${zwei(tag)}`)));
@@ -645,13 +709,14 @@ Ausflugsziele:
 ${JSON.stringify(liste, null, 1)}
 
 Regeln:
-- Es zählt nur, was im Auszug steht. Du ergänzt nichts aus dem Gedächtnis. Gemeint ist der ganze Ort: nicht die Kasse, der letzte Einlass, das Café, der Laden, das Telefon oder einzelne Führungen.
+- Es zählt nur, was im Auszug steht. Du ergänzt nichts aus dem Gedächtnis. Gemeint ist der ganze Ort: nicht die Kasse, der letzte Einlass, das Café, der Laden, das Büro, das Telefon oder einzelne Führungen und Gottesdienste.
+- Nennt ein Auszug mehrere Häuser oder handelt er von einem anderen Haus desselben Betreibers (etwa vom Wildpark neben dem Freizeitpark), zählen nur Zeiten, die klar bei diesem Ort stehen; steht dort keine, lässt du ihn weg.
 - "regeln": je Regel die Wochentage ("mo", "di", "mi", "do", "fr", "sa", "so") und ihre Zeiten als HH:MM, höchstens drei Spannen. Gelten im Jahr verschiedene Zeiten, steht je Saison eine eigene Regel mit "von" und "bis" als MM-TT (erster und letzter Tag); sonst lässt du "von" und "bis" weg. Nenne alle Saisons. Für jeden Tag gilt höchstens eine Regel. Ein Tag ohne Regel heißt geschlossen; Ruhetage und Winterpause lässt du also einfach weg.
 - Ist der Ort immer offen, ist die Zeit 00:00 bis 24:00.
 - "geschlossen": nur Schließtage, die jedes Jahr am selben Datum wiederkehren, als MM-TT. Ein Tag allein steht in beiden Feldern. Sonst ist die Liste leer.
 - Andere Zeiten an Feiertagen, in Ferien und an einzelnen Terminen lässt du weg, auch aus den Belegen.
 - "belege": die Stellen des Auszugs, aus denen du die Zeiten, Wochentage, Ruhetage, Saisons und Schließtage hast, Zeichen für Zeichen abgeschrieben, so kurz wie möglich, aber vollständig.
-- Du lässt einen Ort ganz weg, wenn Zeiten fehlen oder unklar sind, wenn sie sich widersprechen, wenn sie nur für ein vergangenes Jahr gelten, wenn die Saison nicht auf Monat oder Tag genannt ist (etwa „ab Ostern"), wenn ein Ende fehlt („bis zur Dämmerung") oder wenn der Ort länger geschlossen ist.
+- Du lässt einen Ort ganz weg, wenn Zeiten fehlen oder unklar sind, wenn sie sich widersprechen, wenn sie nur für heute, für einzelne Kalendertage oder für ein vergangenes Jahr dastehen, wenn die Saison nicht auf Monat oder Tag genannt ist (etwa „ab Ostern"), wenn ein Ende fehlt („bis zur Dämmerung") oder wenn der Ort länger geschlossen ist.
 
 Antworte nur mit diesem JSON, ohne Text davor oder danach:
 {"orte": [{"id": "<id von oben>", "oeffnung": {"regeln": [{"von": "04-01", "bis": "10-31", "tage": ["di", "mi"], "zeiten": [{"von": "10:00", "bis": "18:00"}]}], "geschlossen": [{"von": "12-24", "bis": "12-24"}]}, "belege": ["…"]}]}`;
@@ -669,117 +734,125 @@ export function zeitenAus(antwort, orte, heute) {
   });
 }
 
-// --- Wo der Ort liegt -------------------------------------------------------------
+// --- Wikidata ------------------------------------------------------------------------
 
-const WIKIDATA = 'https://www.wikidata.org/w/api.php?format=json&';
+const WIKIDATA = 'https://query.wikidata.org/sparql';
+const WIKIDATA_MS = 60_000;
+/** Für so viele Orte fragt eine Abfrage nach der Gemeinde: weit mehr, als ein Lauf vorschlägt, damit jedes Land dabei ist. */
+const GEMEINDEN_JE_FRAGE = 300;
 /** So weit dürfen der Punkt bei Wikidata und der in den Daten der Seite auseinanderliegen. */
 const PUNKTE_KM = 5;
 
 const kmZwischen = (a, b) => Math.hypot((a.latitude - b.latitude) * 111.2, (a.longitude - b.longitude) * 111.2 * Math.cos((a.latitude * Math.PI) / 180));
-
-const werteAus = (eintrag, merkmal) => (eintrag.claims?.[merkmal] ?? []).filter(({ rank }) => rank !== 'deprecated').map(({ mainsnak }) => mainsnak?.datavalue?.value).filter((wert) => wert !== undefined);
+const alsWerte = (kennungen) => kennungen.map((kennung) => `wd:${kennung}`).join(' ');
 
 /**
- * **Der Eintrag bei Wikidata, der diesen Ort meint**, oder `null`. Er liegt im Land, ist nicht geschlossen oder abgerissen
- * und trägt entweder die Website der Quelle und ein Wort des Namens oder genau den Namen. Ein Name aus lauter
- * Gattungswörtern („Stadtmuseum") braucht dazu die Gemeinde. Bleiben mehrere an verschiedenen Stellen, zählt keiner.
+ * Alle Orte dieser Klassen in Deutschland mit Website und Punkt, die es noch gibt (`P576`) und die offen sind (`P3999`).
+ * `sprachen` ist die Zahl der Sprachfassungen bei Wikipedia, das Maß für die Bekanntheit; von den Kirchengebäuden
+ * (`Q16970`) zählen erst die mit zehn. Die Reihenfolge ist vorgegeben (`optimizer "None"`): Der Plan des Diensts braucht
+ * für dieselbe Frage über eine Minute.
  */
-export function eintragFuer(ort, eintraege) {
-  const passend = eintraege.flatMap((eintrag) => {
-    const [stelle] = werteAus(eintrag, 'P625');
-    const punkt = { latitude: stelle?.latitude, longitude: stelle?.longitude };
-    if (!liegtIn(ort.land, punkt) || werteAus(eintrag, 'P576').length > 0 || werteAus(eintrag, 'P3999').length > 0) return [];
-    const namen = [eintrag.labels?.de?.value, ...(eintrag.aliases?.de ?? []).map(({ value }) => value)].filter((name) => typeof name === 'string');
-    const gleich = namen.some((name) => kern(name) === kern(ort.name) || kern(name) === kern(`${ort.name} ${ort.ort}`) || `${kern(name)} ${kern(ort.ort)}` === kern(ort.name));
-    const website = werteAus(eintrag, 'P856').some((adresse) => typeof adresse === 'string' && hostAus(adresse) === hostAus(ort.quelle));
-    const wort = namen.some((name) => worteAus(name).some((teil) => teil.length > 2 && worteAus(ort.name).includes(teil)));
-    const gemeinde = worteAus([...namen, eintrag.descriptions?.de?.value ?? ''].join(' ')).join(' ').includes(worteAus(ort.ort).join(' '));
-    const rang = gleich && website ? 3 : gleich && (eigeneWorte(ort.name).length > 0 || gemeinde) ? 2 : website && wort ? 1 : 0;
-    return rang === 0 ? [] : [{ id: eintrag.id, punkt: { latitude: Number(punkt.latitude.toFixed(5)), longitude: Number(punkt.longitude.toFixed(5)) }, rang }];
-  });
-  const beste = passend.filter(({ rang }) => rang === Math.max(...passend.map((eintrag) => eintrag.rang)));
-  return beste.length === 0 || beste.some(({ punkt }) => kmZwischen(punkt, beste[0].punkt) > 1) ? null : beste[0];
-}
+export const frageNachOrten = (klassen) => `SELECT DISTINCT ?ort ?name ?website ?punkt ?sprachen WHERE {
+  hint:Query hint:optimizer "None".
+  VALUES ?klasse { ${alsWerte(klassen)} }
+  ?ort wdt:P31 ?klasse. ?ort wdt:P17 wd:Q183. ?ort wdt:P856 ?website. ?ort wikibase:sitelinks ?sprachen.
+  FILTER(?klasse != wd:Q16970 || ?sprachen >= 10)
+  ?ort wdt:P625 ?punkt. ?ort rdfs:label ?name. FILTER(LANG(?name) = "de")
+  FILTER NOT EXISTS { ?ort wdt:P576 [] } FILTER NOT EXISTS { ?ort wdt:P3999 [] }
+}`;
 
-async function wikidataFuer(ort, abruf) {
-  const lies = async (frage) => {
-    for (let versuch = 1; versuch <= 3; versuch += 1) {
-      const antwort = await abruf(`${WIKIDATA}${new URLSearchParams(frage)}`);
-      // Ist die Suche dort überlastet, kommt ein Fehler mit Status 200.
-      const daten = antwort.ok ? await antwort.json() : null;
-      if (daten !== null && daten.error === undefined) return daten;
+/** Die Gemeinden, in denen diese Orte liegen: Nur eine Gemeinde trägt einen Gemeindeschlüssel (`P439`). */
+export const frageNachGemeinden = (kennungen) => `SELECT DISTINCT ?ort ?schluessel ?gemeinde WHERE {
+  hint:Query hint:optimizer "None".
+  VALUES ?ort { ${alsWerte(kennungen)} }
+  ?ort wdt:P131* ?ebene. ?ebene wdt:P439 ?schluessel. ?ebene rdfs:label ?gemeinde. FILTER(LANG(?gemeinde) = "de")
+  FILTER NOT EXISTS { ?ebene wdt:P576 [] }
+}`;
+
+/** Fragt den freien Dienst höflich: eine Abfrage nach der anderen und bei einem Fehler nur ein zweites Mal. */
+export const wikidata = (hole, schlafe = warte) => async (abfrage) => {
+  for (let versuch = 1; ; versuch += 1) {
+    await schlafe(2 * ABSTAND_MS);
+    let pause = 15;
+    try {
+      const antwort = await hole(WIKIDATA, {
+        method: 'POST',
+        headers: { 'user-agent': USER_AGENT, accept: 'application/sparql-results+json', 'content-type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({ query: abfrage }).toString(),
+        signal: AbortSignal.timeout(WIKIDATA_MS),
+      });
+      if (antwort.ok) {
+        // Bricht der Dienst mitten in der Antwort ab, ist sie kein JSON; auch dann gilt sie nicht.
+        const { results } = JSON.parse(await antwort.text());
+        return results.bindings.map((zeile) => Object.fromEntries(Object.entries(zeile).map(([name, { value }]) => [name, value.replace(/^http:\/\/www\.wikidata\.org\/entity\//, '')])));
+      }
+      pause = Number(antwort.headers.get('retry-after')) || pause;
+    } catch {
+      // Netz, Zeit oder Antwort kaputt: Der zweite Versuch entscheidet.
     }
-    throw new Error('Wikidata antwortet nicht');
-  };
-  const eintraegeZu = async (ids) => (ids.length === 0 ? [] : Object.values((await lies({ action: 'wbgetentities', ids: ids.join('|'), props: 'labels|aliases|descriptions|claims', languages: 'de' })).entities ?? {}));
-  const nachName = (await lies({ action: 'wbsearchentities', search: ort.name, language: 'de', type: 'item', limit: '7' })).search ?? [];
-  const treffer = eintragFuer(ort, await eintraegeZu(nachName.map(({ id }) => id)));
-  if (treffer !== null) return treffer;
-  const imText = (await lies({ action: 'query', list: 'search', srsearch: `${ort.name} ${ort.ort}`, srlimit: '7' })).query?.search ?? [];
-  return eintragFuer(ort, await eintraegeZu(imText.map(({ title }) => title)));
-}
-
-/** Koordinate und Kennung eines neuen Orts, oder der Grund, aus dem keine zählt. */
-async function lageFuer(ort, punktDerSeite, abruf) {
-  let eintrag = null;
-  try {
-    eintrag = await wikidataFuer(ort, abruf);
-  } catch (fehler) {
-    if (punktDerSeite === null) return { grund: fehler.message };
+    if (versuch === 2) throw new Error('Wikidata antwortet nicht');
+    await schlafe(Math.min(60, pause) * 1000);
   }
-  if (eintrag === null) return punktDerSeite === null ? { grund: 'keine belegte Koordinate' } : { koordinate: punktDerSeite, koordinateAus: 'seite', wikidata: null };
-  if (punktDerSeite !== null && kmZwischen(eintrag.punkt, punktDerSeite) > PUNKTE_KM) return { grund: 'zwei Koordinaten widersprechen sich' };
-  return { koordinate: eintrag.punkt, koordinateAus: 'wikidata', wikidata: eintrag.id };
+};
+
+/** Die Vorschläge eines Laufs über alle Arten. Fällt Wikidata aus, bleibt es bei denen, die schon da sind. */
+export async function vorschlaegeAus(frageWikidata, { orte, verworfen }, heute, jeArt = VORSCHLAEGE_JE_ART) {
+  const vergeben = new Set();
+  const jeweils = [];
+  try {
+    for (const [art, klassen] of Object.entries(ARTEN)) {
+      const neue = orteAus(await frageWikidata(frageNachOrten(klassen)), art).filter(({ wikidata: kennung }) => !vergeben.has(kennung));
+      for (const ort of neue) vergeben.add(ort.wikidata);
+      const offene = neue.filter((ort) => istOffen(ort, orte, verworfen, heute));
+      const gefragt = offene.slice(0, GEMEINDEN_JE_FRAGE);
+      const gemeinden = gefragt.length === 0 ? [] : await frageWikidata(frageNachGemeinden(gefragt.map(({ wikidata: kennung }) => kennung)));
+      const gewaehlt = waehleVorschlaege(gefragt.flatMap((ort) => mitGemeinde(ort, gemeinden) ?? []), [...orte, ...jeweils.flat()], verworfen, jeArt);
+      console.log(`${art}: ${neue.length} bei Wikidata, ${offene.length} davon offen, ${gewaehlt.length} vorgeschlagen.`);
+      jeweils.push(gewaehlt);
+    }
+  } catch (fehler) {
+    console.log(`${fehler.message}. Neu kommt nur, was bis dahin da ist.`);
+  }
+  // Reihum durch die Arten: Endet der Lauf vorzeitig, fehlt nicht immer dieselbe.
+  return Array.from({ length: jeArt }, (_, stelle) => jeweils.flatMap((gewaehlt) => gewaehlt[stelle] ?? [])).flat();
 }
 
 // --- Das Geld und die Unterhaltung mit der Schnittstelle -----------------------------
 
 const ANTHROPIC = 'https://api.anthropic.com/v1/messages';
 const MODELL = 'claude-sonnet-5-5';
-/** Dollar je Million Token für {@link MODELL} und je Suche (Preisliste von Anthropic, gelesen am 02.01.2027). Mit dem Modell ändern sich die Preise. */
-const PREIS = { eingabe: 2, schreiben: 4, lesen: 0.1, ausgabe: 10, suche: 0.01 };
+/** Dollar je Million Token für {@link MODELL} (Preisliste von Anthropic, gelesen am 02.01.2027). Mit dem Modell ändern sich die Preise. */
+const PREIS = { eingabe: 2, schreiben: 4, lesen: 0.1, ausgabe: 10 };
 /** So viel gibt ein Kalendermonat höchstens aus, auch über mehrere Läufe. */
 export const DECKEL_DOLLAR = 3;
-export const DECKEL_PROBE_DOLLAR = 0.75;
-/** Eingabe je Suche, gerechnet mit dem Dreifachen dessen, was die App im Mittel misst (rund 12 000 Token). */
-const EINGABE_JE_SUCHE = 36_000;
-const RUNDEN_MAX = 6;
-const SUCH_AUSGABE = 8000;
-const LESE_AUSGABE = 8000;
+export const DECKEL_PROBE_DOLLAR = 0.5;
+const AUSGABE_MAX = 8000;
 const NUR_JSON = 'Antworte jetzt nur mit dem JSON im verlangten Format, ohne Text davor oder danach.';
 
 export class DeckelErreicht extends Error {}
 
 /** Was eine Anfrage gekostet hat, aus der Quittung (`usage`) gerechnet. */
 export function dollarAus(usage) {
-  const { input_tokens: eingabe = 0, cache_creation_input_tokens: schreiben = 0, cache_read_input_tokens: lesen = 0, output_tokens: ausgabe = 0, server_tool_use: werkzeuge } = usage;
-  return (eingabe * PREIS.eingabe + schreiben * PREIS.schreiben + lesen * PREIS.lesen + ausgabe * PREIS.ausgabe) / 1_000_000 + (werkzeuge?.web_search_requests ?? 0) * PREIS.suche;
+  const { input_tokens: eingabe = 0, cache_creation_input_tokens: schreiben = 0, cache_read_input_tokens: lesen = 0, output_tokens: ausgabe = 0 } = usage;
+  return (eingabe * PREIS.eingabe + schreiben * PREIS.schreiben + lesen * PREIS.lesen + ausgabe * PREIS.ausgabe) / 1_000_000;
 }
 
 /**
- * **Die Kasse des Laufs.** Vor jeder Anfrage steht, was sie schlimmstenfalls kostet; passt das nicht mehr unter den
- * Deckel, geht sie nicht hinaus. Ohne Suche ist das eine feste Obergrenze (ein Token ist mindestens ein Byte). Mit Suche
- * ist die Eingabe nicht zu begrenzen: Dort gilt das Dreifache des Gemessenen und mindestens das Anderthalbfache der
- * teuersten Suchanfrage des Monats (`teuersteSuche` bringt die der früheren Läufe mit).
+ * **Die Kasse des Laufs.** Vor jeder Anfrage steht, was sie schlimmstenfalls kostet (ein Token ist mindestens ein Byte);
+ * passt das nicht mehr unter den Deckel, geht sie nicht hinaus.
  */
-export function kasse(deckel, teuersteSuche = 0) {
-  const stand = { dollar: 0, anfragen: 0, suchen: 0, eingabe: 0, ausgabe: 0, teuersteSuche };
+export function kasse(deckel) {
+  const stand = { dollar: 0, anfragen: 0, eingabe: 0, ausgabe: 0 };
   return {
-    stand: () => ({ ...stand, dollar: Number(stand.dollar.toFixed(4)), teuersteSuche: Number(stand.teuersteSuche.toFixed(4)) }),
-    reserve: (bytes, ausgabe, suchen) => {
-      const gerechnet = ((bytes + 1000 + suchen * EINGABE_JE_SUCHE) * PREIS.eingabe + ausgabe * PREIS.ausgabe) / 1_000_000 + suchen * PREIS.suche;
-      return suchen === 0 ? gerechnet : Math.max(gerechnet, stand.teuersteSuche * 1.5);
-    },
+    stand: () => ({ ...stand, dollar: Number(stand.dollar.toFixed(4)) }),
+    reserve: (bytes) => ((bytes + 1000) * PREIS.eingabe + AUSGABE_MAX * PREIS.ausgabe) / 1_000_000,
     reicht: (betrag) => stand.dollar + betrag <= deckel,
     /** Ohne Quittung (Abbruch im Netz nach dem Senden) gilt die Reserve als ausgegeben. */
-    buche: (usage, reserve, mitSuche) => {
-      const dollar = istObjekt(usage) ? dollarAus(usage) : reserve;
-      stand.dollar += dollar;
+    buche: (usage, reserve) => {
+      stand.dollar += istObjekt(usage) ? dollarAus(usage) : reserve;
       stand.anfragen += 1;
-      stand.suchen += usage?.server_tool_use?.web_search_requests ?? 0;
       stand.eingabe += (usage?.input_tokens ?? 0) + (usage?.cache_creation_input_tokens ?? 0) + (usage?.cache_read_input_tokens ?? 0);
       stand.ausgabe += usage?.output_tokens ?? 0;
-      if (mitSuche) stand.teuersteSuche = Math.max(stand.teuersteSuche, dollar);
     },
   };
 }
@@ -789,7 +862,7 @@ const NICHT_GESENDET = ['ENOTFOUND', 'ECONNREFUSED', 'EAI_AGAIN', 'UND_ERR_CONNE
 
 /** Stellt Fragen, solange die Kasse reicht. Die Schleife ist die der Festivals (`naechsterSchritt`). */
 export function fragesteller({ schluessel, geld, hole, schlafe = warte }) {
-  const sende = async (body, reserve, mitSuche) => {
+  const sende = async (body, reserve) => {
     for (let versuch = 1; ; versuch += 1) {
       if (!geld.reicht(reserve)) throw new DeckelErreicht('Der Deckel ist erreicht.');
       let antwort = null;
@@ -797,11 +870,11 @@ export function fragesteller({ schluessel, geld, hole, schlafe = warte }) {
         antwort = await hole(ANTHROPIC, { method: 'POST', headers: { 'content-type': 'application/json', 'x-api-key': schluessel, 'anthropic-version': '2023-06-01' }, body });
         if (antwort.ok) {
           const daten = await antwort.json();
-          geld.buche(daten?.usage, reserve, mitSuche);
+          geld.buche(daten?.usage, reserve);
           return daten;
         }
       } catch (fehler) {
-        if (!NICHT_GESENDET.includes(fehler?.cause?.code)) geld.buche(null, reserve, mitSuche);
+        if (!NICHT_GESENDET.includes(fehler?.cause?.code)) geld.buche(null, reserve);
         console.log(`Abruf ${versuch} fehlgeschlagen: ${fehler.message} ${fehler.cause?.code ?? ''}`);
         if (versuch === 3) throw fehler;
       }
@@ -814,32 +887,13 @@ export function fragesteller({ schluessel, geld, hole, schlafe = warte }) {
       await schlafe(15_000 * versuch);
     }
   };
-  return async function frage(inhalt, { suchen = 0 } = {}) {
+  return async function frage(inhalt) {
     let nachrichten = [{ role: 'user', content: inhalt }];
-    let behaelter = null;
-    let nachgefragt = false;
-    const ausgabe = suchen === 0 ? LESE_AUSGABE : SUCH_AUSGABE;
-    // Über alle Runden dieselben Werkzeuge: Sonst passt eine angehaltene Antwort nicht mehr zu ihrer Fortsetzung.
-    const werkzeuge = suchen === 0 ? {} : { tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: suchen, user_location: { type: 'approximate', country: 'DE' } }] };
-    for (let runde = 0; runde < RUNDEN_MAX; runde += 1) {
-      const body = JSON.stringify({
-        model: MODELL,
-        max_tokens: ausgabe,
-        output_config: { effort: suchen === 0 ? 'low' : 'medium' },
-        ...werkzeuge,
-        ...(behaelter === null ? {} : { container: behaelter }),
-        messages: nachrichten,
-      });
-      const daten = await sende(body, geld.reserve(Buffer.byteLength(body), ausgabe, suchen), suchen > 0);
-      if (typeof daten?.container?.id === 'string') behaelter = daten.container.id;
-      const schritt = naechsterSchritt(nachrichten, daten);
+    for (let runde = 1; runde <= 2; runde += 1) {
+      const body = JSON.stringify({ model: MODELL, max_tokens: AUSGABE_MAX, output_config: { effort: 'low' }, messages: nachrichten });
+      const schritt = naechsterSchritt(nachrichten, await sende(body, geld.reserve(Buffer.byteLength(body))));
       if (schritt.art === 'fertig') return jsonAus(schritt.text);
-      nachrichten = schritt.nachrichten;
-      if (schritt.art === 'nachfragen') {
-        if (nachgefragt) break;
-        nachgefragt = true;
-        nachrichten = [...nachrichten.slice(0, -1), { role: 'user', content: NUR_JSON }];
-      }
+      nachrichten = [...schritt.nachrichten.slice(0, -1), { role: 'user', content: NUR_JSON }];
     }
     throw new Error('Die Antwort enthält kein JSON.');
   };
@@ -851,7 +905,7 @@ const WURZEL = dirname(fileURLToPath(import.meta.url));
 const ORDNER = join(WURZEL, 'ausfluege');
 /** Danach beginnt kein neuer Teil: Der Job endet nach 40 Minuten, und bis dahin muss auch der Commit fertig sein. */
 export const LAUF_MS = 25 * 60_000;
-const PROBE_FRAGEN = 2;
+const PROBE_VORSCHLAEGE_JE_ART = 2;
 const PROBE_PRUEFUNGEN = 5;
 
 const liesJson = (pfad) => (existsSync(pfad) ? JSON.parse(readFileSync(pfad, 'utf8')) : null);
@@ -865,16 +919,16 @@ function liesStand(ordner, monat) {
   const datei = liesJson(join(ordner, 'aktuell.json'));
   const gelesen = pruefeDatei(datei);
   if (datei !== null && gelesen === null) throw new Error('ausfluege/aktuell.json ist nicht lesbar. Nichts geschrieben.');
-  const gefragt = liesJson(join(ordner, 'gefragt.json')) ?? {};
+  const gemerkt = liesJson(join(ordner, 'gemerkt.json')) ?? {};
   const archiv = liesJson(join(ordner, 'archiv', `${monat}.json`));
-  return { orte: gelesen?.orte ?? [], fragen: gefragt.fragen ?? {}, unlesbar: gefragt.unlesbar ?? {}, laeufe: archiv?.laeufe ?? [] };
+  return { orte: gelesen?.orte ?? [], unlesbar: gemerkt.unlesbar ?? {}, verworfen: gemerkt.verworfen ?? {}, laeufe: archiv?.laeufe ?? [] };
 }
 
 /** Schreibt den Stand; nach jedem Teil, damit ein Abbruch keine bezahlte Antwort kostet. */
-function sichere(ordner, monat, { orte, fragen, unlesbar, laeufe }, bericht) {
+function sichere(ordner, monat, { orte, unlesbar, verworfen, laeufe }, bericht) {
   mkdirSync(join(ordner, 'archiv'), { recursive: true });
   const schreibe = (name, text) => writeFileSync(join(ordner, name), text);
-  schreibe('gefragt.json', `${JSON.stringify({ fragen: geordnet(fragen), unlesbar: geordnet(unlesbar) }, null, 1)}\n`);
+  schreibe('gemerkt.json', `${JSON.stringify({ unlesbar: geordnet(unlesbar), verworfen: geordnet(verworfen) }, null, 1)}\n`);
   schreibe(join('archiv', `${monat}.json`), `${JSON.stringify({ monat, laeufe: [...laeufe, bericht] }, null, 1)}\n`);
   // Die App nimmt eine Datei ohne Zeilen nicht; dann bleibt die alte.
   if (orte.length > 0) schreibe('aktuell.json', alsText(monat, orte));
@@ -885,10 +939,9 @@ export async function laufe({ probe, heute, schluessel, hole = fetch, schlafe = 
   const monat = heute.slice(0, 7);
   const stand = liesStand(ordner, monat);
   const schonAusgegeben = stand.laeufe.reduce((summe, { kosten }) => summe + (kosten?.dollar ?? 0), 0);
-  const teuersteSuche = Math.max(0, ...stand.laeufe.map(({ kosten }) => kosten?.teuersteSuche ?? 0));
-  const geld = kasse(probe ? DECKEL_PROBE_DOLLAR : DECKEL_DOLLAR - schonAusgegeben, teuersteSuche);
+  const geld = kasse(probe ? DECKEL_PROBE_DOLLAR : DECKEL_DOLLAR - schonAusgegeben);
   const frage = fragesteller({ schluessel, geld, hole, schlafe });
-  const { abruf, seiteMitZeiten } = leser(hole, schlafe);
+  const { seiteMitZeiten } = leser(hole, schlafe);
   const bericht = { tag: heute, kosten: geld.stand(), bestaetigt: 0, neu: [], geaendert: [], gefallen: [], verworfen: [] };
 
   const lege = (ort) => {
@@ -896,13 +949,11 @@ export async function laufe({ probe, heute, schluessel, hole = fetch, schlafe = 
     delete stand.unlesbar[ort.id];
   };
   const zeige = (wort, { name, ort, quelle, oeffnung }) => console.log(`${wort}: ${name}, ${ort} · ${alsOpeningHours(oeffnung)} · ${quelle}`);
-  /** Lässt die Zeiten ablesen, in Fragen zu {@link LESEN_JE_FRAGE}. */
-  const liesZeiten = async (orte) => {
-    const gelesen = [];
-    for (const teil of inTeile(orte, LESEN_JE_FRAGE)) {
-      gelesen.push(...zeitenAus(await frage(leseauftrag(teil, heute)), teil, heute));
-    }
-    return gelesen;
+  /** Lässt die Zeiten von höchstens {@link LESEN_JE_FRAGE} Orten ablesen. */
+  const liesZeiten = async (orte) => (orte.length === 0 ? [] : zeitenAus(await frage(leseauftrag(orte, heute)), orte, heute));
+  /** Merkt sich, warum ein Ort nicht in die Datei kommt; solange er gesperrt ist ({@link istOffen}), schlägt ihn kein Lauf vor. */
+  const merke = (kennung, grund) => {
+    if (kennung !== null) stand.verworfen[kennung] = { tag: heute, grund };
   };
 
   const pruefeTeil = async (zeilen) => {
@@ -910,6 +961,7 @@ export async function laufe({ probe, heute, schluessel, hole = fetch, schlafe = 
       console.log(`fällt: ${zeile.name}, ${zeile.ort}: ${grund}`);
       stand.orte = stand.orte.filter(({ id }) => id !== zeile.id);
       delete stand.unlesbar[zeile.id];
+      merke(zeile.wikidata, grund);
       bericht.gefallen.push({ grund, zeile });
     };
     const seiten = await Promise.all(zeilen.map(async (zeile) => ({ zeile, seite: await seiteMitZeiten(mitStartseiten([zeile.quelle]), zeile) })));
@@ -934,81 +986,86 @@ export async function laufe({ probe, heute, schluessel, hole = fetch, schlafe = 
     }
   };
 
-  /** Ein Vorschlag mit seiner Seite, seinen Zeiten im Wortlaut und seiner Koordinate. */
-  const bereite = async (kandidat) => {
-    const seite = await seiteMitZeiten(mitStartseiten(kandidat.seiten), kandidat);
-    return { ...kandidat, ...seite, ...(seite.grund === null ? await lageFuer({ ...kandidat, quelle: seite.quelle }, seite.punkt, abruf) : {}) };
+  const verwirf = ({ name, ort, wikidata: kennung }, grund) => {
+    console.log(`verworfen: ${name}, ${ort}: ${grund}`);
+    merke(kennung, grund);
+    bericht.verworfen.push({ name, ort, wikidata: kennung, grund });
   };
-
-  const sucheTeil = async (paar) => {
-    const verwirf = ({ name, ort }, grund) => {
-      console.log(`verworfen: ${name}, ${ort}: ${grund}`);
-      bericht.verworfen.push({ name, ort, grund });
-    };
-    const antwort = await frage(suchauftrag(paar, stand.orte, heute), { suchen: SUCHEN_JE_FRAGE });
-    const kandidaten = kandidatenAus(antwort, paar, stand.orte);
-    console.log(`${paar.id}: ${antwort?.orte?.length ?? 0} genannt, ${kandidaten.length} davon brauchbar.`);
-    const bereit = await Promise.all(kandidaten.map(bereite));
-    for (const kandidat of bereit.filter(({ grund }) => grund !== null)) verwirf(kandidat, kandidat.grund);
-    for (const { ort: kandidat, grund, oeffnung } of await liesZeiten(bereit.filter(({ koordinate }) => koordinate !== undefined))) {
-      const zeile = pruefeZeile({ ...kandidat, oeffnung, geprueftAm: heute });
-      const doppelt = stand.orte.some(({ wikidata }) => wikidata !== null && wikidata === kandidat.wikidata);
-      if (grund !== null || doppelt || zeile === null) {
-        verwirf(kandidat, grund ?? (doppelt ? 'steht schon da' : 'eine Angabe fehlt'));
+  const beginn = uhr();
+  const zeitIstUm = () => uhr() - beginn > LAUF_MS;
+  const frageWikidata = async (abfrage) => {
+    if (zeitIstUm()) throw new Error('Die Zeit ist um');
+    return wikidata(hole, schlafe)(abfrage);
+  };
+  /** Die Vorschläge mit ihren Seiten, ohne KI; verworfen ist gleich, was keine Zeiten trägt. */
+  const bereiteVor = async () => {
+    const vorschlaege = await vorschlaegeAus(frageWikidata, stand, heute, probe ? PROBE_VORSCHLAEGE_JE_ART : undefined);
+    const mitSeite = await Promise.all(vorschlaege.map(async (ort) => ({ ...ort, ...(await seiteMitZeiten(mitStartseiten(ort.seiten), ort)) })));
+    return mitSeite.filter((ort) => {
+      const grund = ort.grund ?? (ort.punkt !== null && kmZwischen(ort.koordinate, ort.punkt) > PUNKTE_KM ? 'zwei Koordinaten widersprechen sich' : null);
+      if (grund !== null) verwirf(ort, grund);
+      return grund === null;
+    });
+  };
+  const nimmAuf = async (orte) => {
+    for (const { ort, grund, oeffnung } of await liesZeiten(orte)) {
+      const zeile = pruefeZeile({ ...ort, koordinateAus: 'wikidata', oeffnung, geprueftAm: heute });
+      if (grund !== null || zeile === null) {
+        verwirf(ort, grund ?? 'eine Angabe fehlt');
         continue;
       }
       zeige('neu', zeile);
       lege(zeile);
+      delete stand.verworfen[zeile.wikidata];
       bericht.neu.push(zeile.id);
     }
-    stand.fragen[paar.id] = heute;
   };
 
   const faellig = waehlePruefungen(stand.orte, stand.unlesbar, heute, probe ? PROBE_PRUEFUNGEN : undefined);
-  const teile = [
-    ...inTeile(faellig, LESEN_JE_FRAGE).map((zeilen) => ({ worte: zeilen.map(({ id }) => id).join(', '), tu: () => pruefeTeil(zeilen) })),
-    ...waehleFragen(stand.fragen, heute, probe ? PROBE_FRAGEN : FRAGEN_JE_LAUF).map((paar) => ({ worte: paar.id, sucht: true, tu: () => sucheTeil(paar) })),
-  ];
-  const beginn = uhr();
   let versucht = 0;
   let ausgefallen = 0;
-  for (const { worte, sucht, tu } of teile) {
-    if (uhr() - beginn > LAUF_MS) {
-      console.log('Die Zeit ist um; was offen ist, nimmt der nächste Lauf zuerst.');
-      break;
+  /** Arbeitet Teil für Teil ab und sichert nach jedem; `false`, wenn Zeit oder Geld zu Ende sind. */
+  const schaffe = async (teile, tu) => {
+    for (const teil of teile) {
+      if (zeitIstUm()) {
+        console.log('Die Zeit ist um; was offen ist, nimmt der nächste Lauf zuerst.');
+        return false;
+      }
+      versucht += 1;
+      try {
+        await tu(teil);
+      } catch (fehler) {
+        // Was dieser Teil noch nicht geschrieben hat, nimmt der nächste Lauf zuerst.
+        ausgefallen += 1;
+        console.log(`Ein Teil fällt aus (${teil.map(({ id }) => id).join(', ')}): ${fehler.message}`);
+        if (fehler instanceof DeckelErreicht) return false;
+      } finally {
+        bericht.kosten = geld.stand();
+        if (!probe) sichere(ordner, monat, stand, bericht);
+      }
     }
-    // Ist die Datei voll, prüft der Lauf nur noch.
-    if (sucht && stand.orte.length + ORTE_JE_FRAGE > ORTE_MAX) break;
-    versucht += 1;
-    try {
-      await tu();
-    } catch (fehler) {
-      // Was dieser Teil noch nicht geschrieben hat, nimmt der nächste Lauf zuerst.
-      ausgefallen += 1;
-      console.log(`Ein Teil fällt aus (${worte}): ${fehler.message}`);
-      if (fehler instanceof DeckelErreicht) break;
-    } finally {
-      bericht.kosten = geld.stand();
-      if (!probe) sichere(ordner, monat, stand, bericht);
-    }
+    return true;
+  };
+  const weiter = await schaffe(inTeile(faellig, LESEN_JE_FRAGE), pruefeTeil);
+  // Ist die Datei voll, prüft der Lauf nur noch.
+  const platz = ORTE_MAX - stand.orte.length;
+  if (weiter && platz > 0) {
+    const bereit = await bereiteVor();
+    if (!probe) sichere(ordner, monat, stand, bericht);
+    await schaffe(inTeile(bereit.slice(0, platz), LESEN_JE_FRAGE), nimmAuf);
   }
-  const { dollar, anfragen, suchen, eingabe, ausgabe } = geld.stand();
+  const { dollar, anfragen, eingabe, ausgabe } = geld.stand();
   console.log(`${bericht.neu.length} neu, ${bericht.bestaetigt} bestätigt, ${bericht.geaendert.length} geändert, ${bericht.gefallen.length} gefallen, ${bericht.verworfen.length} verworfen; ${stand.orte.length} Orte.`);
-  console.log(`Kosten: ${dollar.toFixed(2)} $ (${anfragen} Anfragen, ${suchen} Suchen, ${eingabe} Token Eingabe, ${ausgabe} Token Ausgabe).`);
+  console.log(`Kosten: ${dollar.toFixed(2)} $ (${anfragen} Anfragen, ${eingabe} Token Eingabe, ${ausgabe} Token Ausgabe).`);
   if (versucht > 0 && ausgefallen === versucht) throw new Error('Kein Teil ist gelungen. Die alte Datei bleibt.');
   return bericht;
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
   const ablauf = async () => {
-    const [, , befehl, wert] = process.argv;
+    const [, , befehl] = process.argv;
     if (befehl === '--pruefe') {
       process.stdout.write(JSON.stringify(pruefeDatei(JSON.parse(readFileSync(0, 'utf8')))));
-    } else if (befehl === '--auftrag') {
-      const heute = wert ?? heuteInBerlin();
-      const { orte, fragen } = liesStand(ORDNER, heute.slice(0, 7));
-      const [paar] = waehleFragen(fragen, heute, 1);
-      process.stdout.write(suchauftrag(paar, orte, heute));
     } else {
       const schluessel = process.env.ANTHROPIC_API_KEY ?? '';
       if (schluessel === '') throw new Error('ANTHROPIC_API_KEY fehlt.');

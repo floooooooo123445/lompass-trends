@@ -2,7 +2,8 @@
 # im Monat ergänzt und nachgelesen. Läuft am 10. jedes Monats um 04:41 UTC:
 # nach „In der Nähe" (täglich 03:29), vor den Läufen am Montag (ab 05:43) und an
 # keinem Tag der anderen Monatsläufe (1. und 3.); und auf Knopfdruck
-# („Run workflow").
+# („Run workflow"). Die Orte nennt Wikidata; die KI sucht nichts, sie liest nur die
+# Zeiten aus der Seite des Orts ab.
 #
 # Der Schalter „Nur Probe" ist vorgewählt: Die Probe zeigt die Ausflugsziele mit
 # ihrer Seite nur im Protokoll und speichert nichts.
@@ -44,7 +45,7 @@ jobs:
 
       # Keine Abhängigkeit: Node bringt `fetch` mit. Den Deckel von 3 $ im Monat
       # hält das Skript selbst.
-      - name: Ausflugsziele suchen und prüfen
+      - name: Ausflugsziele prüfen und ergänzen
         if: ${{ !inputs.probe }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

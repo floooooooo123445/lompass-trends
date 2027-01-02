@@ -11,30 +11,36 @@ import {
   ARTEN,
   auszugAus,
   AUSZUG_MAX,
+  besuchLink,
   DECKEL_DOLLAR,
   DeckelErreicht,
+  deutscheFassung,
   dollarAus,
-  eintragFuer,
   fragesteller,
-  FRAGEN_JE_LAUF,
-  GEBIETE,
   grundGegenZeiten,
-  kandidatenAus,
+  istOffen,
   kasse,
-  LAENDER,
   LAUF_MS,
   laufe,
+  mitGemeinde,
+  nenntOrt,
   ORTE_MAX,
-  PAARE,
+  orteAus,
   pruefeDatei,
   pruefeOeffnung,
   PRUEFUNGEN_JE_LAUF,
   PRUEFUNGEN_MAX,
+  quelleAus,
   seiteFuer,
+  SPERRE_TAGE,
+  SPERRE_UNLESBAR_TAGE,
   TAGE,
   textAus,
-  waehleFragen,
+  VORSCHLAEGE_JE_ART,
+  vorschlaegeAus,
   waehlePruefungen,
+  waehleVorschlaege,
+  wikidata,
   zeitenLink,
 } from './ausfluege.mjs';
 
@@ -108,21 +114,29 @@ test('die Zeiten in der Schreibweise von OpenStreetMap', () => {
 
 // --- Die Auswahl ----------------------------------------------------------------
 
-test('reihum: jede Gegend in drei Läufen, jede Art in zwei, jedes Paar in gut zwei Jahren', () => {
-  assert.ok(GEBIETE.every(({ land }) => Object.hasOwn(LAENDER, land)));
-  assert.deepEqual(new Set(GEBIETE.map(({ land }) => land)), new Set(Object.keys(LAENDER)));
-  let gefragt = {};
-  const laeufe = Array.from({ length: Math.ceil(PAARE.length / FRAGEN_JE_LAUF) }, (_, monat) => {
-    const tag = new Date(Date.UTC(2027, monat, 10)).toISOString().slice(0, 10);
-    const gewaehlt = waehleFragen(gefragt, tag);
-    gefragt = { ...gefragt, ...Object.fromEntries(gewaehlt.map(({ id }) => [id, tag])) };
-    return gewaehlt;
-  });
-  assert.ok(laeufe.every((lauf) => new Set(lauf.map(({ id }) => id)).size === FRAGEN_JE_LAUF));
-  assert.equal(new Set(laeufe.slice(0, 3).flat().map(({ gebiet }) => gebiet.id)).size, GEBIETE.length);
-  assert.equal(new Set(laeufe.slice(0, 2).flat().map(({ art }) => art)).size, Object.keys(ARTEN).length);
-  assert.equal(new Set(laeufe.flat().map(({ id }) => id)).size, PAARE.length);
-  assert.ok(laeufe.length <= 26);
+const vorschlag = (nummer, land, sprachen, mehr = {}) => ({ wikidata: `Q${nummer}`, id: `burg-o${nummer}`, name: `Burg O${nummer}`, art: 'burg-schloss', ort: 'Musterstadt', land, sprachen, ...mehr });
+const kennungen = (orte) => orte.map(({ wikidata: kennung }) => kennung);
+
+test('Vorschläge: die bekanntesten zuerst, reihum durch die Länder, die vier größten öfter', () => {
+  const offene = [vorschlag(1, 'Bayern', 90), vorschlag(2, 'Bayern', 80), vorschlag(3, 'Bayern', 70), vorschlag(4, 'Bayern', 60), vorschlag(5, 'Hessen', 50), vorschlag(6, 'Hessen', 40), vorschlag(7, 'Saarland', 3)];
+  assert.deepEqual(kennungen(waehleVorschlaege(offene, [], {}, 6)), ['Q1', 'Q2', 'Q3', 'Q5', 'Q7', 'Q4']);
+  const bestand = ['a', 'b', 'c'].map((id) => zeile(id, { wikidata: `Q9${id}` }));
+  assert.deepEqual(kennungen(waehleVorschlaege(offene, bestand, {}, 3)), ['Q5', 'Q7', 'Q1'], 'Bayern hat schon drei');
+  assert.equal(waehleVorschlaege(Array.from({ length: 40 }, (_, nummer) => vorschlag(nummer, 'Hessen', 1)), [], {}).length, VORSCHLAEGE_JE_ART);
+});
+
+test('Vorschläge: nichts Bekanntes, nichts doppelt, und Verworfenes erst nach der Sperre und hinter den anderen', () => {
+  const verworfen = { Q1: { tag: '2026-12-10', grund: 'x' }, Q2: { tag: '2026-06-10', grund: 'x' } };
+  assert.ok(SPERRE_TAGE > 31 && SPERRE_TAGE < 214);
+  assert.ok(SPERRE_UNLESBAR_TAGE > 31 && SPERRE_UNLESBAR_TAGE < 59, 'setzt genau einen Lauf aus');
+  const unlesbar = { Q5: { tag: '2026-12-10', grund: 'die Seite ist nicht lesbar' } };
+  assert.deepEqual(['2027-01-10', '2027-02-10'].map((tag) => istOffen(vorschlag(5), [], unlesbar, tag)), [false, true]);
+  assert.deepEqual([1, 2, 3, 4].map((nummer) => istOffen(vorschlag(nummer), [zeile('x', { wikidata: 'Q3' })], verworfen, HEUTE)), [false, true, false, true]);
+  assert.deepEqual(kennungen(waehleVorschlaege([vorschlag(2, 'Hessen', 50), vorschlag(4, 'Hessen', 5)], [], verworfen)), ['Q4', 'Q2']);
+  const gleich = [vorschlag(5, 'Bayern', 9), vorschlag(6, 'Bayern', 8, { id: 'burg-o5' }), vorschlag(7, 'Bayern', 7, { id: 'adler', name: 'Adler' }), vorschlag(8, 'Bayern', 6)];
+  assert.deepEqual(kennungen(waehleVorschlaege(gleich, [zeile('adler')], {})), ['Q5', 'Q8']);
+  const stadtmuseum = (ort) => ({ name: 'Stadtmuseum', ort, land: 'Bayern', id: `stadtmuseum-${ort.toLowerCase()}` });
+  assert.equal(waehleVorschlaege([vorschlag(1, 'Bayern', 1, stadtmuseum('Roth'))], [zeile('x', stadtmuseum('Erlangen'))], {}).length, 1);
 });
 
 test('geprüft werden die ältesten Zeilen zuerst, keine junge, und jede einmal im Jahr', () => {
@@ -131,29 +145,6 @@ test('geprüft werden die ältesten Zeilen zuerst, keine junge, und jede einmal 
   const viele = (zahl) => Array.from({ length: zahl }, (_, nummer) => zeile(`o${nummer}`));
   assert.equal(waehlePruefungen(viele(300), {}, HEUTE).length, PRUEFUNGEN_JE_LAUF);
   assert.equal(waehlePruefungen(viele(ORTE_MAX), {}, HEUTE).length, PRUEFUNGEN_MAX);
-});
-
-test('Vorschläge: nur mit eigener Seite, nur neue, jeder einmal', () => {
-  const paar = PAARE.find(({ id }) => id === 'franken|burg-schloss');
-  const vorschlag = (name, seiten, ort = 'Kulmbach') => ({ name, ort, seiten });
-  const antwort = {
-    orte: [
-      vorschlag(' Plassenburg ', ['https://de.wikipedia.org/wiki/Plassenburg', 'https://plassenburg.example/', 'https://kulmbach.example/a', 'https://kulmbach.example/b']),
-      vorschlag('PLASSENBURG', ['https://plassenburg.example/']),
-      vorschlag('Burg adler', ['https://adler.example/']),
-      vorschlag('Burg Ohneseite', ['https://www.tripadvisor.de/x', 'http://unsicher.example/']),
-      vorschlag('Burg Rabenstein', ['https://rabenstein.example/'], 'Ahorntal'),
-      'kein Objekt',
-    ],
-  };
-  assert.deepEqual(kandidatenAus(antwort, paar, [zeile('adler')]), [
-    { id: 'plassenburg-kulmbach', name: 'Plassenburg', art: 'burg-schloss', ort: 'Kulmbach', land: 'Bayern', seiten: ['https://plassenburg.example/', 'https://kulmbach.example/a'] },
-    { id: 'burg-rabenstein-ahorntal', name: 'Burg Rabenstein', art: 'burg-schloss', ort: 'Ahorntal', land: 'Bayern', seiten: ['https://rabenstein.example/'] },
-  ]);
-  assert.deepEqual(kandidatenAus(null, paar, []), []);
-  const stadtmuseum = vorschlag('Stadtmuseum', ['https://fuerth.example/'], 'Fürth');
-  assert.equal(kandidatenAus({ orte: [stadtmuseum] }, paar, [zeile('x', { name: 'Stadtmuseum', ort: 'Erlangen' })]).length, 1);
-  assert.equal(kandidatenAus({ orte: [stadtmuseum] }, paar, [zeile('x', { name: 'Stadtmuseum', ort: 'Fürth' })]).length, 0);
 });
 
 // --- Die Seiten -------------------------------------------------------------------
@@ -180,6 +171,33 @@ test('der Weg zur Seite mit den Öffnungszeiten, nur auf derselben Gegenstelle',
   assert.equal(zeitenLink('<a href="/oeffnungszeiten-weihnachtsferien">mehr</a><a href="https://adler.example/%C3%B6ffnungszeiten">mehr</a>', start), 'https://adler.example/%C3%B6ffnungszeiten');
   assert.equal(zeitenLink('<a href="https://portal.example/oeffnungszeiten">Öffnungszeiten</a><a href="#oeffnungszeiten">Öffnungszeiten</a>', start), null);
   assert.equal(zeitenLink('<a href="/b">Öffnungszeiten</a>', 'https://www.adler.example/oeffnungszeiten'), null);
+  assert.equal(zeitenLink('<a href="/preise-oeffnungszeiten/angebote">Angebote</a><a href="/preise-oeffnungszeiten">Preise</a>', start), 'https://www.adler.example/preise-oeffnungszeiten');
+});
+
+test('der Weg zur Seite für Besucher, die genaueste zuerst', () => {
+  const start = 'https://www.adler.example/';
+  const finde = (...links) => besuchLink(links.map(([ziel, text]) => `<a href="${ziel}">${text}</a>`).join(''), start);
+  assert.equal(finde(['/besuch/', 'Besuch'], ['/a', 'Besucherinformationen']), 'https://www.adler.example/a');
+  assert.equal(finde(['/service/preise-zeiten', 'Mehr']), 'https://www.adler.example/service/preise-zeiten');
+  assert.equal(finde(['/b', 'Ihr Besuch']), 'https://www.adler.example/b');
+  assert.equal(finde(['/besuchte-laender', 'Besuchte Länder'], ['/shop', 'Gutscheine']), null);
+});
+
+test('die deutsche Fassung einer fremdsprachigen Seite', () => {
+  const englisch = '<html lang="en"><head><link rel="alternate" hreflang="de" href="/schloss"></head>';
+  assert.equal(deutscheFassung(englisch, 'https://adler.example/en/castle'), 'https://adler.example/schloss');
+  assert.equal(deutscheFassung(englisch.replace('"en"', '"de-DE"'), 'https://adler.example/en/castle'), null);
+  assert.equal(deutscheFassung('<html lang="en">', 'https://adler.example/en/castle'), null);
+});
+
+test('ob eine Seite den Ort nennt: auch mit dem Namen der Gemeinde darin, aber nicht jede Seite der Stadt', () => {
+  const schloss = { name: 'Heidelberger Schloss', ort: 'Heidelberg' };
+  assert.ok(nenntOrt('Schloss Heidelberg: Öffnungszeiten', schloss));
+  assert.ok(!nenntOrt('Rathaus Heidelberg: Öffnungszeiten', schloss));
+  assert.ok(nenntOrt('Der Zoo der Stadt Saarbrücken', { name: 'Saarbrücker Zoo', ort: 'Saarbrücken' }));
+  assert.ok(nenntOrt('Dr.-Carl-Häberlin-Friesen-Museum in Wyk auf Föhr', { name: 'Friesenmuseum', ort: 'Wyk auf Föhr' }));
+  assert.ok(nenntOrt('Kloster Maulbronn', { name: 'Zisterzienserabtei Maulbronn', ort: 'Maulbronn' }));
+  assert.ok(!nenntOrt('Schloss Anderswo', { name: 'Schloss Falkenau', ort: 'Musterstadt' }));
 });
 
 test('was eine Seite hergibt, und sonst der Grund', () => {
@@ -189,6 +207,9 @@ test('was eine Seite hergibt, und sonst der Grund', () => {
   assert.deepEqual(lies('', 503), { grund: 'die Seite ist nicht lesbar', offen: true });
   assert.equal(lies('<div id="app"></div>').offen, true);
   assert.equal(lies(seite('')).grund, 'die Seite nennt keine Öffnungszeiten');
+  assert.equal(lies(seite('Öffnungszeiten: heute bis 18 Uhr geöffnet. Sie können Ihre Einwilligung jederzeit widerrufen.')).grund, 'die Seite nennt keine Öffnungszeiten');
+  assert.equal(lies(seite('Öffnungszeiten täglich von bis Winterzeit 09.00 Uhr 17.00 Uhr')).grund, null);
+  assert.equal(lies(seite('Öffnungszeiten: Das Gelände ist jederzeit frei zugänglich')).grund, null);
   const fremd = seite('Öffnungszeiten: täglich 10-18 Uhr').replace('Musterstadt', 'Anderswo');
   assert.equal(lies(fremd).grund, 'die Seite nennt den Ort nicht');
   assert.equal(lies(fremd, 200, 'https://www.burg-adler.example/').grund, null);
@@ -237,6 +258,8 @@ test('Zeiten, die die Stelle nicht trägt, fallen', () => {
     ['ein Datum der Seite fehlt', oeffnung([jeden]), 'April bis Oktober täglich 10-18 Uhr'],
     ['ein Schließtag steht nicht da', oeffnung([jeden], [{ von: '12-24', bis: '12-24' }]), 'täglich 10-18 Uhr'],
     ['die Zeiten sind von 2025', oeffnung([jeden]), 'Saison 2025: täglich 10-18 Uhr'],
+    ['die Uhrzeiten stehen nicht da', oeffnung([regel(TAGE, '00:00', '24:00')]), 'Führungen sind jederzeit möglich'],
+    ['die Zeiten enden mit dem Jahr', oeffnung([regel(TAGE, '10:00', '16:00', { von: '11-01', bis: '12-31' }), regel(TAGE, '10:00', '18:00', SOMMER)]), 'November/Dezember täglich 10-16 Uhr, April bis Oktober täglich 10-18 Uhr'],
   ];
   for (const [erwartet, zeiten, beleg] of falsch) assert.equal(grund(zeiten, beleg), erwartet, beleg);
   const wortlaut = 'die Stelle steht nicht auf der Seite';
@@ -246,63 +269,93 @@ test('Zeiten, die die Stelle nicht trägt, fallen', () => {
 
 // --- Wikidata ---------------------------------------------------------------------
 
-const eintrag = (id, name, { latitude = 49.5, longitude = 11.1, ...mehr } = {}, text = 'Burg in Musterstadt') => ({
-  id,
-  labels: { de: { value: name } },
-  descriptions: { de: { value: text } },
-  claims: Object.fromEntries(Object.entries({ P625: { latitude, longitude }, ...mehr }).map(([merkmal, wert]) => [merkmal, [{ rank: 'normal', mainsnak: { datavalue: { value: wert } } }]])),
+const fund = (nummer, mehr = {}) => ({ ort: `Q${nummer}`, name: `Burg O${nummer}`, website: `http://www.o${nummer}.example/`, punkt: 'Point(11.1 49.5)', sprachen: '5', ...mehr });
+
+test('die Zeilen von Wikidata werden Orte: jeder einmal, mit https, die bekanntesten zuerst', () => {
+  const zeilen = [
+    fund(1, { website: 'https://adler.example/en/castle' }),
+    fund(1, { website: 'http://adler.example/' }),
+    fund(2, { name: 'Burg Bussard (Musterstadt)', sprachen: '12', punkt: 'Point(11.123456789 49.5)' }),
+    fund(3, { website: 'https://www.umweltatlas.bayern.de/bericht.pdf' }),
+    fund(4, { website: 'https://www.facebook.com/burg' }),
+    fund(5, { name: 'KZ-Gedenkstätte Musterstadt' }),
+    fund(6, { punkt: 'unbekannt' }),
+  ];
+  assert.deepEqual(orteAus(zeilen, 'burg-schloss'), [
+    { wikidata: 'Q2', name: 'Burg Bussard', art: 'burg-schloss', koordinate: { latitude: 49.5, longitude: 11.12346 }, seiten: ['https://www.o2.example/'], sprachen: 12 },
+    { wikidata: 'Q1', name: 'Burg O1', art: 'burg-schloss', koordinate: { latitude: 49.5, longitude: 11.1 }, seiten: ['https://adler.example/', 'https://adler.example/en/castle'], sprachen: 5 },
+  ]);
+  assert.equal(quelleAus('http://www.adler.example/'), 'https://www.adler.example/');
+  assert.equal(quelleAus('https://www.wsa-toenning.wsv.de/turm'), null);
 });
 
-test('der Eintrag bei Wikidata: im Land, mit dem Namen oder der Website, und nur ein eindeutiger', () => {
-  const ort = { ...ADLER, quelle: 'https://www.adler.example/zeiten' };
-  const kennung = (...eintraege) => eintragFuer(ort, eintraege)?.id ?? null;
-  assert.equal(kennung(eintrag('Q1', 'Burg Adler')), 'Q1');
-  assert.equal(kennung(eintrag('Q1', 'Burg Adler (Musterstadt)')), 'Q1');
-  assert.equal(kennung(eintrag('Q1', 'Burg Bussard')), null);
-  assert.equal(kennung(eintrag('Q1', 'Burg Adler', { latitude: 47, longitude: 12.5 })), null, 'nicht in Bayern');
-  assert.equal(kennung(eintrag('Q1', 'Burg Adler', { P576: { time: '+2020' } })), null, 'es gibt ihn nicht mehr');
-  assert.equal(kennung(eintrag('Q1', 'Adlerburg Musterstadt'), eintrag('Q2', 'Adler-Burg', { P856: 'http://adler.example/' })), 'Q2');
-  assert.equal(kennung(eintrag('Q1', 'Burg Adler'), eintrag('Q2', 'Burg Adler', { latitude: 48.2 })), null, 'zwei gleichnamige');
-  assert.equal(eintragFuer({ ...ort, name: 'Stadtmuseum' }, [eintrag('Q1', 'Stadtmuseum', {}, 'Museum in Anderswo')]), null);
-  assert.equal(eintragFuer({ ...ort, name: 'Stadtmuseum' }, [eintrag('Q1', 'Stadtmuseum', {}, 'Museum in Musterstadt')])?.id, 'Q1');
+test('Gemeinde und Land kommen aus dem Gemeindeschlüssel und müssen zum Punkt passen', () => {
+  const [ort] = orteAus([fund(1, { name: 'Frauenkirche, Nürnberg' })], 'kloster-kirche');
+  const gemeinde = (schluessel, name) => ({ ort: 'Q1', schluessel, gemeinde: name });
+  const gefunden = mitGemeinde(ort, [{ ...gemeinde('09162000', 'München'), ort: 'Q2' }, gemeinde('01001000', 'Flensburg'), gemeinde('09564000', 'Nürnberg')]);
+  assert.deepEqual([gefunden.id, gefunden.name, gefunden.ort, gefunden.land], ['frauenkirche-nuernberg', 'Frauenkirche', 'Nürnberg', 'Bayern']);
+  assert.equal(mitGemeinde(ort, [gemeinde('01001000', 'Flensburg')]), null);
+  assert.equal(mitGemeinde(ort, []), null);
+});
+
+test('ein Ort mit mehreren Klassen gehört zur ersten Art, und fällt Wikidata aus, bleibt, was schon da ist', async () => {
+  const antworten = async (abfrage) => {
+    if (abfrage.includes('?schluessel')) return [...abfrage.matchAll(/wd:(Q\d+)/g)].map(([, ort]) => ({ ort, schluessel: '09564000', gemeinde: 'Nürnberg' }));
+    if (abfrage.includes(`wd:${ARTEN.therme[0]}`)) throw new Error('Wikidata antwortet nicht');
+    return abfrage.includes(`wd:${ARTEN['burg-schloss'][0]}`) ? [fund(1), fund(2)] : abfrage.includes(`wd:${ARTEN.tierpark[0]}`) ? [fund(1), fund(3)] : [];
+  };
+  const stumm = console.log;
+  console.log = () => undefined;
+  try {
+    const orte = await vorschlaegeAus(antworten, { orte: [], verworfen: {} }, HEUTE);
+    assert.deepEqual(orte.map(({ wikidata: kennung, art }) => [kennung, art]), [['Q1', 'burg-schloss'], ['Q3', 'tierpark'], ['Q2', 'burg-schloss']]);
+  } finally {
+    console.log = stumm;
+  }
+});
+
+test('Wikidata: ein zweiter Versuch nach der genannten Pause, dann ist Schluss', async () => {
+  const pausen = [];
+  const mit = (...schritte) => wikidata(async () => schritte.shift(), async (ms) => void pausen.push(ms));
+  const gut = () => new Response(JSON.stringify({ results: { bindings: [{ ort: { value: 'http://www.wikidata.org/entity/Q1' } }] } }));
+  assert.deepEqual(await mit(new Response('', { status: 429, headers: { 'retry-after': '40' } }), gut())('x'), [{ ort: 'Q1' }]);
+  assert.ok(pausen.includes(40_000));
+  await assert.rejects(mit(new Response('{"results": {"bind'), new Response('', { status: 503 }), gut())('x'), /antwortet nicht/);
 });
 
 // --- Das Geld -----------------------------------------------------------------------
 
-const USAGE = { input_tokens: 48_000, output_tokens: 4000, server_tool_use: { web_search_requests: 4 } };
+const USAGE = { input_tokens: 5000, output_tokens: 1000 };
 
 test('der Preis einer Anfrage aus ihrer Quittung', () => {
-  assert.equal(Number(dollarAus(USAGE).toFixed(4)), 0.176);
+  assert.equal(Number(dollarAus(USAGE).toFixed(4)), 0.02);
   assert.equal(Number(dollarAus({ input_tokens: 0, output_tokens: 0, cache_creation_input_tokens: 1_000_000, cache_read_input_tokens: 1_000_000 }).toFixed(4)), 4.1);
 });
 
 test('die Kasse: nichts geht hinaus, was nicht mehr unter den Deckel passt', () => {
   const geld = kasse(1);
-  const reserve = geld.reserve(2000, 8000, 4);
-  assert.ok(reserve > 2 * dollarAus(USAGE), 'weit mehr als das Übliche');
+  const reserve = geld.reserve(2000);
+  assert.ok(reserve > 4 * dollarAus(USAGE), 'weit mehr als das Übliche');
   assert.ok(geld.reicht(reserve));
-  geld.buche({ input_tokens: 300_000, output_tokens: 0 }, reserve, true);
+  geld.buche({ input_tokens: 300_000, output_tokens: 0 }, reserve);
   assert.equal(geld.stand().dollar, 0.6);
-  assert.ok(Math.abs(geld.reserve(2000, 8000, 4) - 0.9) < 1e-9, 'nach einer teuren Suche gilt das Anderthalbfache');
-  assert.ok(!geld.reicht(geld.reserve(2000, 8000, 4)));
-  geld.buche(undefined, 0.3, false);
-  assert.equal(geld.stand().dollar, 0.9, 'ohne Quittung gilt die Reserve');
+  geld.buche(undefined, 0.35);
+  assert.equal(geld.stand().dollar, 0.95, 'ohne Quittung gilt die Reserve');
+  assert.ok(!geld.reicht(reserve));
 });
 
 const antwortet = (daten, status = 200) => new Response(JSON.stringify(daten), { status });
 const fertig = (json, usage = USAGE) => antwortet({ stop_reason: 'end_turn', content: [{ type: 'text', text: JSON.stringify(json) }], usage });
 const ohnePause = async () => undefined;
 
-test('eine angehaltene Antwort geht mit denselben Werkzeugen und demselben Behälter weiter', async () => {
+test('eine Antwort ohne JSON wird einmal nachgefragt, und die KI bekommt keine Werkzeuge', async () => {
   const gesendet = [];
-  const antworten = [antwortet({ stop_reason: 'pause_turn', container: { id: 'c1' }, content: [{ type: 'text', text: 'Ich suche.' }], usage: USAGE }), antwortet({ stop_reason: 'end_turn', content: [{ type: 'text', text: 'Nichts.' }], usage: USAGE }), fertig({ orte: [] })];
-  const geld = kasse(3);
-  const frage = fragesteller({ schluessel: 'x', geld, schlafe: ohnePause, hole: async (_, { body }) => (gesendet.push(JSON.parse(body)), antworten.shift()) });
-  assert.deepEqual(await frage('Suche', { suchen: 4 }), { orte: [] });
-  assert.deepEqual(gesendet[1].tools, gesendet[0].tools);
-  assert.equal(gesendet[1].container, 'c1');
-  assert.match(gesendet[2].messages.at(-1).content, /nur mit dem JSON/);
-  assert.equal(geld.stand().suchen, 12);
+  const ohneJson = () => antwortet({ stop_reason: 'end_turn', content: [{ type: 'text', text: 'Nichts.' }], usage: USAGE });
+  const mit = (...antworten) => fragesteller({ schluessel: 'x', geld: kasse(3), schlafe: ohnePause, hole: async (_, { body }) => (gesendet.push(JSON.parse(body)), antworten.shift()) });
+  assert.deepEqual(await mit(ohneJson(), fertig({ orte: [] }))('Lies'), { orte: [] });
+  assert.match(gesendet[1].messages.at(-1).content, /nur mit dem JSON/);
+  assert.ok(gesendet.every((body) => body.tools === undefined));
+  await assert.rejects(mit(ohneJson(), ohneJson(), fertig({}))('Lies'), /kein JSON/);
 });
 
 test('Fehler: 429 kostet nichts, ein Abbruch nach dem Senden die Reserve, 400 wird nicht wiederholt', async () => {
@@ -326,39 +379,41 @@ test('Fehler: 429 kostet nichts, ein Abbruch nach dem Senden die Reserve, 400 wi
 
 test('ist der Deckel erreicht, geht keine Anfrage hinaus', async () => {
   let anfragen = 0;
-  const frage = fragesteller({ schluessel: 'x', geld: kasse(0.2), schlafe: ohnePause, hole: async () => ((anfragen += 1), fertig({})) });
-  await assert.rejects(frage('Suche', { suchen: 4 }), DeckelErreicht);
+  const frage = fragesteller({ schluessel: 'x', geld: kasse(0.05), schlafe: ohnePause, hole: async () => ((anfragen += 1), fertig({})) });
+  await assert.rejects(frage('Lies'), DeckelErreicht);
   assert.equal(anfragen, 0);
 });
 
 // --- Ganze Läufe mit künstlichen Antworten ---------------------------------------------
 
-/** Ein Netz aus künstlichen Seiten; `frage` beantwortet die Anfragen an die KI. */
-function netz({ seiten = {}, suche = () => ({ orte: [] }), lies, usage = USAGE }) {
+/** Ein Netz aus künstlichen Seiten; `funde` nennt Wikidata als Burgen, `lies` beantwortet die Anfragen an die KI. */
+function netz({ seiten = {}, funde = [], lies = () => null, usage = USAGE }) {
   const gesendet = [];
+  const abfragen = [];
   const hole = async (adresse, { body } = {}) => {
     const url = new URL(adresse);
     if (url.host === 'api.anthropic.com') {
       const inhalt = JSON.parse(body).messages[0].content;
       gesendet.push(inhalt);
-      if (inhalt.includes('Ausflugsziele:\n[')) {
-        const orte = JSON.parse(inhalt.slice(inhalt.indexOf('Ausflugsziele:\n[') + 15, inhalt.indexOf('\n\nRegeln:')));
-        return fertig({ orte: orte.flatMap((ort) => lies(ort) ?? []) }, { input_tokens: 5000, output_tokens: 1000 });
-      }
-      const antwort = suche(inhalt, gesendet.length);
-      return antwort instanceof Response ? antwort : fertig(antwort, usage);
+      const antwort = lies === null ? null : JSON.parse(inhalt.slice(inhalt.indexOf('Ausflugsziele:\n[') + 15, inhalt.indexOf('\n\nRegeln:'))).map((ort) => lies(ort, gesendet.length));
+      const fehler = antwort?.find((eintrag) => eintrag instanceof Response);
+      return fehler ?? fertig({ orte: antwort.filter((eintrag) => eintrag !== null) }, usage);
     }
-    if (url.host === 'www.wikidata.org') {
-      if (url.searchParams.get('action') === 'wbsearchentities') return antwortet({ search: [{ id: 'Q7' }] });
-      if (url.searchParams.get('action') === 'query') return antwortet({ query: { search: [] } });
-      return antwortet({ entities: { Q7: eintrag('Q7', 'Burg Adler', { latitude: 49.77, longitude: 11.4 }) } });
+    if (url.host === 'query.wikidata.org') {
+      const abfrage = new URLSearchParams(body).get('query');
+      abfragen.push(abfrage);
+      if (funde === null) return new Response('überlastet', { status: 503 });
+      const zeilen = abfrage.includes('?schluessel')
+        ? [...abfrage.matchAll(/wd:(Q\d+)/g)].map(([, ort]) => ({ ort, schluessel: '09999999', gemeinde: 'Musterstadt' }))
+        : abfrage.includes(`wd:${ARTEN['burg-schloss'][0]} `) ? funde : [];
+      return antwortet({ results: { bindings: zeilen.map((eine) => Object.fromEntries(Object.entries(eine).map(([name, value]) => [name, { value }]))) } });
     }
     if (url.pathname === '/robots.txt') return new Response('User-agent: *\nDisallow: /geheim', { status: 200 });
     const inhalt = seiten[adresse];
     if (inhalt instanceof Error) throw inhalt;
     return inhalt === undefined ? new Response('', { status: 404 }) : inhalt instanceof Response ? inhalt.clone() : new Response(inhalt, { headers: { 'content-type': 'text/html; charset=utf-8' } });
   };
-  return { hole, gesendet };
+  return { hole, gesendet, abfragen };
 }
 
 const liest = ({ id, text }) => {
@@ -383,50 +438,83 @@ async function imOrdner(tu) {
 
 const mitBestand = (ordner, orte) => writeFileSync(join(ordner, 'aktuell.json'), alsText('2026-12', orte));
 const starte = (ordner, { hole }, mehr = {}) => laufe({ probe: false, heute: HEUTE, schluessel: 'x', hole, schlafe: ohnePause, ordner, ...mehr });
-const nurErste = (orte) => (_, nummer) => ({ orte: nummer === 1 ? orte : [] });
+/** So viele Burgen, jede mit ihrer Seite. */
+const burgen = (anzahl) => {
+  const nummern = Array.from({ length: anzahl }, (_, stelle) => stelle + 1);
+  return {
+    funde: nummern.map((nummer) => fund(nummer, { name: `Burg Adler${nummer}`, sprachen: String(100 - nummer) })),
+    seiten: Object.fromEntries(nummern.map((nummer) => [`https://www.o${nummer}.example/`, seite('Öffnungszeiten: täglich 9-18 Uhr').replace('Burg Adler', `Burg Adler${nummer}`)])),
+  };
+};
 
-test('ein erster Lauf: die Vorschläge mit belegten Zeiten und Koordinate werden Zeilen, der Rest wird verworfen', () =>
+test('ein erster Lauf: die Vorschläge mit belegten Zeiten werden Zeilen, der Rest wird verworfen und nicht gleich wieder gelesen', () =>
   imOrdner(async ({ ordner, json, protokoll }) => {
-    const vorschlaege = [
-      { name: 'Burg Adler', ort: 'Musterstadt', seiten: ['https://adler.example/'] },
-      { name: 'Schloss Falkenau', ort: 'Musterstadt', seiten: ['https://falkenau.example/'] },
-      { name: 'Burg Geheim', ort: 'Musterstadt', seiten: ['https://geheim.example/geheim'] },
-      { name: 'Burg Weg', ort: 'Musterstadt', seiten: ['https://weg.example/'] },
-    ];
-    const falkenau = seite('Öffnungszeiten: Di-So 11-17 Uhr', ld({ name: 'Schloss Falkenau', geo: { latitude: '49.9', longitude: '10.9' } })).replace('Burg Adler', 'Schloss Falkenau');
+    const falkenau = (punkt) => seite('Öffnungszeiten: Di-So 11-17 Uhr', ld({ name: 'Schloss Falkenau', geo: punkt })).replace('Burg Adler', 'Schloss Falkenau');
     const kuenstlich = netz({
-      suche: nurErste(vorschlaege),
+      funde: [
+        fund(1, { name: 'Burg Adler', website: 'http://adler.example/', sprachen: '90' }),
+        fund(2, { name: 'Schloss Falkenau', website: 'https://falkenau.example/', sprachen: '80' }),
+        fund(3, { name: 'Schloss Falkenau am Berg', website: 'https://falkenau.example/berg', sprachen: '70' }),
+        fund(4, { name: 'Burg Geheim', website: 'https://geheim.example/geheim', sprachen: '60' }),
+        fund(5, { name: 'Burg Weg', website: 'https://weg.example/', sprachen: '50' }),
+        fund(6, { name: 'Burg Unklar', website: 'https://unklar.example/', sprachen: '40' }),
+      ],
       lies: liest,
-      seiten: { 'https://adler.example/': seite('<a href="/oeffnungszeiten">Öffnungszeiten</a> Heute 10-12 Uhr'), 'https://adler.example/oeffnungszeiten': seite('Öffnungszeiten: täglich 9-18 Uhr'), 'https://falkenau.example/': falkenau },
+      seiten: {
+        'https://adler.example/': seite('<a href="/oeffnungszeiten">Öffnungszeiten</a> Heute 10-12 Uhr'),
+        'https://adler.example/oeffnungszeiten': seite('Öffnungszeiten: täglich 9-18 Uhr'),
+        'https://falkenau.example/': falkenau({ latitude: '49.51', longitude: '11.1' }),
+        'https://falkenau.example/berg': falkenau({ latitude: '49.9', longitude: '10.9' }).replaceAll('Schloss Falkenau', 'Schloss Falkenau am Berg'),
+        'https://unklar.example/': seite('Öffnungszeiten: samstags 10-12 Uhr').replace('Burg Adler', 'Burg Unklar'),
+      },
     });
     const bericht = await starte(ordner, kuenstlich);
 
     const { monat, orte } = pruefeDatei(json('aktuell.json'));
     assert.equal(monat, '2027-01');
-    assert.deepEqual(orte.map(({ id, quelle, wikidata, koordinateAus, koordinate, geprueftAm }) => [id, quelle, wikidata, koordinateAus, koordinate.latitude, geprueftAm]), [
-      ['burg-adler-musterstadt', 'https://adler.example/oeffnungszeiten', 'Q7', 'wikidata', 49.77, HEUTE],
-      ['schloss-falkenau-musterstadt', 'https://falkenau.example/', null, 'seite', 49.9, HEUTE],
+    assert.deepEqual(orte.map(({ id, quelle, wikidata: kennung, koordinateAus, koordinate, geprueftAm }) => [id, quelle, kennung, koordinateAus, koordinate.latitude, geprueftAm]), [
+      ['burg-adler-musterstadt', 'https://adler.example/oeffnungszeiten', 'Q1', 'wikidata', 49.5, HEUTE],
+      ['schloss-falkenau-musterstadt', 'https://falkenau.example/', 'Q2', 'wikidata', 49.5, HEUTE],
     ]);
     assert.equal(alsOpeningHours(orte[0].oeffnung), 'Mo,Tu,We,Th,Fr,Sa,Su 09:00-18:00');
-    assert.deepEqual(bericht.verworfen.map(({ name, grund: warum }) => [name, warum]), [['Burg Geheim', 'die Seite ist nicht lesbar'], ['Burg Weg', 'die Seite gibt es nicht']]);
-    assert.equal(Object.keys(json('gefragt.json').fragen).length, FRAGEN_JE_LAUF);
+    const gruende = { Q3: 'zwei Koordinaten widersprechen sich', Q4: 'die Seite ist nicht lesbar', Q5: 'die Seite gibt es nicht', Q6: 'die Seite nennt keine klaren Zeiten' };
+    assert.deepEqual(Object.fromEntries(bericht.verworfen.map(({ wikidata: kennung, grund: warum }) => [kennung, warum])), gruende);
+    assert.deepEqual(json('gemerkt.json').verworfen, Object.fromEntries(Object.entries(gruende).map(([kennung, warum]) => [kennung, { tag: HEUTE, grund: warum }])));
     const [lauf] = json('archiv/2027-01.json').laeufe;
     assert.deepEqual(lauf.neu, orte.map(({ id }) => id));
-    assert.equal(lauf.kosten.suchen, 32);
-    assert.ok(Math.abs(lauf.kosten.dollar - (8 * 0.176 + 0.02)) < 1e-6);
-    assert.match(protokoll.at(-1), /^Kosten: 1\.43 \$ \(9 Anfragen, 32 Suchen/);
+    assert.deepEqual(lauf.kosten, { dollar: 0.02, anfragen: 1, eingabe: 5000, ausgabe: 1000 });
+    assert.match(protokoll.at(-1), /^Kosten: 0\.02 \$ \(1 Anfragen/);
+
+    const zweiter = await starte(ordner, kuenstlich, { heute: '2027-02-10' });
+    assert.deepEqual([zweiter.neu, zweiter.verworfen, kuenstlich.gesendet.length], [[], [], 1]);
   }));
 
-test('ein Vorschlag mit einer Unterseite, die es nicht gibt, wird über die Startseite gefunden', () =>
+test('eine Unterseite, die es nicht gibt, wird über die Startseite gefunden, auch über die Seite für Besucher', () =>
   imOrdner(async ({ ordner, json }) => {
     const kuenstlich = netz({
-      suche: nurErste([{ name: 'Burg Adler', ort: 'Musterstadt', seiten: ['https://adler.example/besuch/zeiten'] }]),
+      funde: [fund(1, { name: 'Burg Adler', website: 'https://adler.example/alt/burg' })],
       lies: liest,
-      seiten: { 'https://adler.example/': seite('<a href="/oeffnungszeiten.html">Öffnungszeiten</a>'), 'https://adler.example/oeffnungszeiten.html': seite('Öffnungszeiten: täglich 9-18 Uhr') },
+      seiten: {
+        'https://adler.example/': seite('<a href="/besuch">Ihr Besuch</a>'),
+        'https://adler.example/besuch': seite('<a href="/oeffnungszeiten.html">Öffnungszeiten</a>'),
+        'https://adler.example/oeffnungszeiten.html': seite('Öffnungszeiten: täglich 9-18 Uhr'),
+      },
     });
     const bericht = await starte(ordner, kuenstlich);
     assert.deepEqual(bericht.verworfen, []);
     assert.deepEqual(pruefeDatei(json('aktuell.json')).orte.map(({ quelle }) => quelle), ['https://adler.example/oeffnungszeiten.html']);
+  }));
+
+test('fällt Wikidata aus, prüft der Lauf die vorhandenen Orte und endet ohne Fehler', () =>
+  imOrdner(async ({ ordner, json, protokoll }) => {
+    const ohneAlles = netz({ funde: null });
+    assert.deepEqual((await starte(ordner, ohneAlles)).neu, []);
+    assert.equal(ohneAlles.abfragen.length, 2, 'nach dem zweiten Versuch ist Schluss');
+    mitBestand(ordner, [zeile('gleich')]);
+    const bericht = await starte(ordner, netz({ funde: null, lies: liest, seiten: { 'https://gleich.example/zeiten': seite('Öffnungszeiten: Di-So 10-18 Uhr').replace('Burg Adler', 'Burg gleich') } }));
+    assert.equal(bericht.bestaetigt, 1);
+    assert.equal(json('aktuell.json').orte[0].geprueftAm, HEUTE);
+    assert.ok(protokoll.some((worte) => worte.startsWith('Wikidata antwortet nicht')));
   }));
 
 test('die Prüfung: bestätigt, geändert, umgezogen, weg, gerade nicht lesbar', () =>
@@ -452,7 +540,7 @@ test('die Prüfung: bestätigt, geändert, umgezogen, weg, gerade nicht lesbar',
     assert.deepEqual([orte.gleich.geprueftAm, orte.neuzeit.geprueftAm, orte.zu.geprueftAm], [HEUTE, HEUTE, '2026-09-10']);
     assert.equal(alsOpeningHours(orte.neuzeit.oeffnung), 'Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00');
     assert.equal(orte.umzug.quelle, 'https://umzug.example/neu');
-    assert.deepEqual(json('gefragt.json').unlesbar, { netzlos: HEUTE, zu: HEUTE });
+    assert.deepEqual(json('gemerkt.json').unlesbar, { netzlos: HEUTE, zu: HEUTE });
     assert.equal(bericht.bestaetigt, 2);
     assert.deepEqual(bericht.geaendert, [{ id: 'neuzeit', vorher: ZEITEN, geprueftAm: '2026-09-10' }]);
     assert.deepEqual(bericht.gefallen.map(({ grund: warum, zeile: { id } }) => [id, warum]).sort(), [['uralt', 'die Seite ist nicht lesbar'], ['weg', 'die Seite gibt es nicht']]);
@@ -462,26 +550,25 @@ test('jeder Teil wird gleich gesichert, und ein Ausfall kostet nur seinen Teil',
   imOrdner(async ({ ordner, json }) => {
     const staende = [];
     const kuenstlich = netz({
-      lies: liest,
-      seiten: { 'https://adler.example/': seite('Öffnungszeiten: täglich 9-18 Uhr') },
-      suche: (_, nummer) => {
-        staende.push(existsSync(join(ordner, 'aktuell.json')) ? json('aktuell.json').orte.length : 0);
-        if (nummer === 4) return antwortet({ error: 'kaputt' }, 400);
-        return { orte: nummer === 1 ? [{ name: 'Burg Adler', ort: 'Musterstadt', seiten: ['https://adler.example/'] }] : [] };
+      ...burgen(12),
+      lies: (ort, nummer) => {
+        staende[nummer - 1] = existsSync(join(ordner, 'aktuell.json')) ? json('aktuell.json').orte.length : 0;
+        return nummer === 2 ? antwortet({ error: 'kaputt' }, 400) : liest(ort);
       },
     });
-    await starte(ordner, kuenstlich);
-    assert.deepEqual(staende, [0, 1, 1, 1, 1, 1, 1, 1]);
-    assert.equal(Object.keys(json('gefragt.json').fragen).length, FRAGEN_JE_LAUF - 1);
+    const bericht = await starte(ordner, kuenstlich);
+    assert.deepEqual(staende, [0, 5, 5]);
+    assert.equal(json('aktuell.json').orte.length, 7);
+    assert.deepEqual([bericht.verworfen, json('gemerkt.json').verworfen], [[], {}], 'die fünf kommen im nächsten Lauf wieder');
   }));
 
 test('der Deckel hält den Monat: teure Antworten beenden den Lauf, und ein zweiter Lauf zählt sie mit', () =>
   imOrdner(async ({ ordner, json }) => {
-    const teuer = { input_tokens: 350_000, output_tokens: 8000, server_tool_use: { web_search_requests: 4 } };
-    const erster = netz({ usage: teuer });
+    const teuer = { input_tokens: 1_000_000, output_tokens: 95_000 };
+    const erster = netz({ ...burgen(12), usage: teuer });
     await starte(ordner, erster);
-    assert.equal(erster.gesendet.length, 3);
-    const zweiter = netz({ usage: teuer });
+    assert.equal(erster.gesendet.length, 1);
+    const zweiter = netz({ ...burgen(24), usage: teuer });
     await assert.rejects(starte(ordner, zweiter), /Kein Teil/);
     assert.equal(zweiter.gesendet.length, 0);
     const { laeufe } = json('archiv/2027-01.json');
@@ -491,30 +578,34 @@ test('der Deckel hält den Monat: teure Antworten beenden den Lauf, und ein zwei
 
 test('die Probe schreibt nichts und fragt wenig', () =>
   imOrdner(async ({ ordner }) => {
-    const kuenstlich = netz({});
-    await starte(ordner, kuenstlich, { probe: true });
-    assert.equal(kuenstlich.gesendet.length, 2);
-    assert.ok(!existsSync(join(ordner, 'gefragt.json')) && !existsSync(join(ordner, 'archiv')));
+    const kuenstlich = netz({ ...burgen(12), lies: liest });
+    assert.equal((await starte(ordner, kuenstlich, { probe: true })).neu.length, 2);
+    assert.equal(kuenstlich.gesendet.length, 1);
+    assert.ok(!existsSync(join(ordner, 'gemerkt.json')) && !existsSync(join(ordner, 'archiv')));
   }));
 
-test('nach 25 Minuten beginnt kein neuer Teil', () =>
+test('nach 25 Minuten beginnt kein neuer Teil, und auch Wikidata fragt niemand mehr', () =>
   imOrdner(async ({ ordner, json }) => {
-    const zeiten = [0, 0, LAUF_MS + 1];
-    await starte(ordner, netz({}), { uhr: () => zeiten.shift() });
-    assert.equal(Object.keys(json('gefragt.json').fragen).length, 1);
+    const kuenstlich = netz({ ...burgen(12), lies: liest });
+    await starte(ordner, kuenstlich, { uhr: () => (kuenstlich.gesendet.length === 0 ? 0 : LAUF_MS + 1) });
+    assert.equal(json('aktuell.json').orte.length, 5);
+    const spaet = netz(burgen(3));
+    let gefragt = 0;
+    await starte(ordner, spaet, { heute: '2027-02-10', uhr: () => (gefragt++ === 0 ? 0 : LAUF_MS + 1) });
+    assert.deepEqual(spaet.abfragen, []);
   }));
 
 test('eine volle Datei wird nur noch geprüft', () =>
   imOrdner(async ({ ordner }) => {
     mitBestand(ordner, Array.from({ length: ORTE_MAX }, (_, nummer) => zeile(`o${nummer}`, { geprueftAm: '2026-12-20' })));
-    const kuenstlich = netz({});
+    const kuenstlich = netz(burgen(3));
     await starte(ordner, kuenstlich);
-    assert.equal(kuenstlich.gesendet.length, 0);
+    assert.deepEqual([kuenstlich.gesendet, kuenstlich.abfragen], [[], []]);
   }));
 
 test('eine unlesbare Datei hält den Lauf an, und scheitert jeder Teil, ist der Lauf rot', () =>
   imOrdner(async ({ ordner }) => {
-    await assert.rejects(starte(ordner, netz({ suche: () => antwortet({ error: 'Schlüssel' }, 401) })), /Kein Teil/);
+    await assert.rejects(starte(ordner, netz({ ...burgen(3), lies: () => antwortet({ error: 'Schlüssel' }, 401) })), /Kein Teil/);
     assert.ok(!existsSync(join(ordner, 'aktuell.json')));
     writeFileSync(join(ordner, 'aktuell.json'), '{"version":2}');
     await assert.rejects(starte(ordner, netz({})), /nicht lesbar/);
