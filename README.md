@@ -193,3 +193,119 @@ Seite im Protokoll, ohne zu speichern; für einen echten Lauf ihn abwählen.
 **Die Liste** `festivals-quellen.json` kommt aus der App: Dort schreibt
 `node tools/trends/festivals-quellen.mjs` sie neu, wenn die Festivalliste wächst.
 Die Tests der reinen Teile laufen ohne Netz: `node --test`.
+
+## Ausflugsziele mit Öffnungszeiten (seit Stufe 1246)
+
+Am 10. jedes Monats um 04:41 UTC tut `ausfluege.mjs` zweierlei:
+
+1. **Prüfen:** Er öffnet die Seiten der Zeilen, die am längsten niemand geprüft
+   hat (60 je Lauf, bei mehr als 720 Zeilen ein Zwölftel, höchstens 120, keine
+   jünger als 90 Tage), und lässt die Zeiten neu ablesen, ohne Websuche.
+2. **Suchen:** Acht Fragen mit Websuche, jede nach einer Gegend und einer Art,
+   je bis zu acht Ausflugsziele. Gefragt wird zuerst, wonach am längsten nicht
+   gefragt wurde (`ausfluege/gefragt.json`): Die 21 Gegenden kommen in drei
+   Läufen einmal dran, die zehn Arten in zwei, alle 201 Paare in gut zwei Jahren.
+   Ab 1440 Zeilen prüft er nur noch.
+
+**Jede Zeile ist nachgelesen.** Die KI nennt nur Name, Ort und Seite. Der Job öffnet
+die Seite selbst (höflich, mit `robots.txt`) und folgt ihrem Link „Öffnungszeiten".
+Eine zweite Anfrage liest die Zeiten aus dem Auszug und nennt die Stellen im
+Wortlaut; der Job vergleicht jede Uhrzeit, jeden Wochentag und jede Saison damit.
+Was fehlt oder widerspricht, fällt. Die Koordinate kommt von Wikidata (CC0), sonst
+aus den Daten der Seite; gibt es keine, gibt es keine Zeile.
+
+Findet eine Prüfung die Seite nicht mehr oder keine klaren Zeiten, fällt die Zeile.
+Ist die Seite nur gerade nicht zu lesen, bleibt sie mit ihrem alten Prüfdatum stehen,
+höchstens 400 Tage.
+
+### Die Datei
+
+Die App lädt nur diese, ohne Schlüssel:
+`https://raw.githubusercontent.com/floooooooo123445/lompass-trends/main/ausfluege/aktuell.json`
+
+```json
+{
+  "version": 1,
+  "monat": "2027-01",
+  "orte": [
+    {
+      "id": "burg-muster-musterstadt",
+      "name": "Burg Muster",
+      "art": "burg-schloss",
+      "ort": "Musterstadt",
+      "land": "Bayern",
+      "koordinate": { "latitude": 49.77, "longitude": 11.4 },
+      "koordinateAus": "wikidata",
+      "wikidata": "Q1",
+      "oeffnung": {
+        "regeln": [
+          { "von": "04-01", "bis": "10-31", "tage": ["di", "mi", "do", "fr", "sa", "so"], "zeiten": [{ "von": "10:00", "bis": "18:00" }] },
+          { "von": "11-01", "bis": "03-31", "tage": ["sa", "so"], "zeiten": [{ "von": "11:00", "bis": "16:00" }] }
+        ],
+        "geschlossen": [{ "von": "12-24", "bis": "12-26" }]
+      },
+      "quelle": "https://burg-muster.example/oeffnungszeiten",
+      "geprueftAm": "2027-01-10"
+    }
+  ]
+}
+```
+
+| Feld | Bedeutung |
+| --- | --- |
+| `id` | Kennung aus Name und Ort, bleibt gleich, solange die Zeile steht |
+| `art` | eine der zehn Arten unten |
+| `ort`, `land` | Stadt oder Gemeinde, Bundesland |
+| `koordinate` | liegt immer im Bundesland |
+| `koordinateAus` | `wikidata` oder `seite` |
+| `wikidata` | Kennung des Eintrags oder `null`; dieselbe steht bei OpenStreetMap am Ort |
+| `oeffnung.regeln` | je Regel Wochentage (`mo` bis `so`) und ein bis drei Zeiten. `von` und `bis` (MM-TT, beide Tage mitgezählt) grenzen die Saison ein, sie darf über Neujahr gehen; ohne sie gilt die Regel das ganze Jahr |
+| `oeffnung.geschlossen` | Schließtage jedes Jahres, gehen den Regeln vor |
+| `quelle` | die Seite, auf der die Zeiten stehen |
+| `geprueftAm` | der Tag, an dem sie zuletzt dort gelesen wurden |
+
+Für jeden Tag gilt höchstens eine Regel. **Ein Tag ohne Regel heißt geschlossen.**
+`00:00` bis `24:00` heißt immer offen; ist `bis` kleiner als `von`, endet die Zeit am
+nächsten Tag. Andere Zeiten an Feiertagen und in Ferien stehen nicht in der Datei.
+
+`alsOpeningHours(oeffnung)` in `ausfluege.mjs` schreibt die Zeiten in der
+Schreibweise `opening_hours` von OpenStreetMap, die die App schon liest.
+`node ausfluege.mjs --pruefe -` prüft eine Datei von stdin mit denselben Regeln, die
+die App anlegen soll, und `--auftrag 2027-01-10` zeigt eine Suchfrage; beides ohne Netz.
+
+| `art` | Art unter den Ausflugszielen der App |
+| --- | --- |
+| `burg-schloss`, `kloster-kirche`, `hoehle-bergwerk` | `sehenswuerdigkeit` |
+| `museum`, `freilicht-technik` | `museum` |
+| `tierpark`, `freizeitpark`, `therme` | `erlebnis` |
+| `garten`, `aussicht-natur` | `natur` |
+
+`ausfluege/archiv/JJJJ-MM.json` hält je Lauf die Kosten, was neu, geändert, gefallen
+(mit der alten Zeile) und verworfen ist, und warum.
+
+### Was er kostet
+
+Gerechnet mit Claude Sonnet 5.5 (2 $ je Million Token Eingabe, 10 $ Ausgabe, 10 $ je
+1000 Suchen) und 12 000 Token Eingabe je Suche:
+
+| Teil | Rechnung | Dollar |
+| --- | --- | --- |
+| acht Suchfragen | 8 × (4 Suchen × 0,034 + 4000 Token Ausgabe) | 1,40 |
+| Zeiten neuer Vorschläge | 8 bis 16 Anfragen zu 0,03 | 0,25 bis 0,50 |
+| 60 Prüfungen | 12 Anfragen zu 0,03 | 0,35 |
+
+Also rund 1,70 bis 2,30 $ je Lauf; sobald die Datei voll ist, unter 1 $.
+Was ein Lauf wirklich gekostet hat, steht am Ende des Protokolls und im Archiv.
+
+**Der Deckel:** höchstens 3 $ im Kalendermonat, auch über mehrere Läufe
+(`DECKEL_DOLLAR`). Vor jeder Anfrage steht, was sie schlimmstenfalls kostet; passt das
+nicht mehr darunter, endet der Lauf und sichert, was er hat. Beim Ablesen ist das eine
+feste Grenze. Bei einer Suche lässt sich die Eingabe nicht begrenzen: Dort gilt das
+Dreifache des Üblichen. Eine einzelne, noch teurere Suche könnte den Deckel also
+überschreiten. Ganz dicht macht ihn nur ein Ausgabenlimit in der Anthropic-Konsole.
+Die Probe zählt nicht mit und hat ihren eigenen Deckel von 0,75 $.
+
+**Einrichten:** nichts Neues. Der Lauf nimmt das Secret `ANTHROPIC_API_KEY` und die
+„Read and write permissions" der Trends. Actions → „Ausflugsziele des Monats" → „Run
+workflow": Der Schalter „Nur Probe" ist vorgewählt; er zeigt zwei Suchfragen und fünf
+Prüfungen im Protokoll, ohne zu speichern.

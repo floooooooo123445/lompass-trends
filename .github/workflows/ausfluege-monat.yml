@@ -1,0 +1,71 @@
+# Stufe 1246 — Ausflugsziele in Deutschland mit geprüften Öffnungszeiten, einmal
+# im Monat ergänzt und nachgelesen. Läuft am 10. jedes Monats um 04:41 UTC:
+# nach „In der Nähe" (täglich 03:29), vor den Läufen am Montag (ab 05:43) und an
+# keinem Tag der anderen Monatsläufe (1. und 3.); und auf Knopfdruck
+# („Run workflow").
+#
+# Der Schalter „Nur Probe" ist vorgewählt: Die Probe zeigt die Ausflugsziele mit
+# ihrer Seite nur im Protokoll und speichert nichts.
+name: Ausflugsziele des Monats
+
+on:
+  schedule:
+    - cron: '41 4 10 * *'
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: 'Nur Probe: Ausflugsziele mit Quellen ins Protokoll, nichts speichern'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ausfluege-des-monats
+  cancel-in-progress: false
+
+jobs:
+  erzeugen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Probe (nichts wird gespeichert)
+        if: ${{ inputs.probe }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node ausfluege.mjs --probe
+
+      # Keine Abhängigkeit: Node bringt `fetch` mit. Den Deckel von 3 $ im Monat
+      # hält das Skript selbst.
+      - name: Ausflugsziele suchen und prüfen
+        if: ${{ !inputs.probe }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node ausfluege.mjs
+
+      # Auch nach einem Abbruch: Der Lauf sichert nach jedem Teil, und was er schon
+      # bezahlt gefragt hat, bleibt so stehen, samt seinen Kosten.
+      - name: Dateien committen
+        if: ${{ always() && !inputs.probe }}
+        run: |
+          if [ ! -d ausfluege ]; then
+            echo "Nichts geschrieben."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ausfluege/
+          if git diff --cached --quiet; then
+            echo "Keine Änderung."
+            exit 0
+          fi
+          git commit -m "Ausflugsziele $(date -u +%Y-%m)"
+          git pull --rebase
+          git push
