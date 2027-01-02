@@ -1,6 +1,6 @@
 {
   "stadt": "karlsruhe",
-  "stand": "2027-01-01",
+  "stand": "2027-01-02",
   "quellen": [
     {
       "herausgeber": "Stadt Karlsruhe",
@@ -9,86 +9,6 @@
     }
   ],
   "termine": [
-    {
-      "titel": "Polaris & das Rätsel der Polarnacht",
-      "ort": "Karlsruhe",
-      "beginn": "2027-01-01T15:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/polaris_das_ratsel_der_polarnacht-6",
-      "bild": null
-    },
-    {
-      "titel": "Aurora - Wunder des Nordlichts",
-      "ort": "Karlsruhe",
-      "beginn": "2027-01-01T17:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aurora_wunder_des_nordlichts-138",
-      "bild": null
-    },
-    {
-      "titel": "Festliches Neujahrskonzert mit zwei Trompeten und Orgel",
-      "ort": "Ev. Stadtkirche Karlsruhe",
-      "beginn": "2027-01-01T17:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/festliches_neujahrskonzert_mit_zwei_trompeten_und_orgel",
-      "bild": null
-    },
-    {
-      "titel": "Die Wut, die bleibt (Zum vorletzten Mal in dieser Spielzeit)",
-      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
-      "beginn": "2027-01-01T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/die_wut_die_bleibt_zum_vorletzten_mal",
-      "bild": null
-    },
-    {
-      "titel": "Neujahrskonzert",
-      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
-      "beginn": "2027-01-01T18:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/neujahrskonzert",
-      "bild": null
-    },
-    {
-      "titel": "Musik & Kosmos: \"Stars of Classic\"",
-      "ort": "Karlsruhe",
-      "beginn": "2027-01-01T19:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/musik_kosmos_stars_of_classic-64",
-      "bild": null
-    },
-    {
-      "titel": "Pink Floyd - The DARK SIDE of the MOON",
-      "ort": "Karlsruhe",
-      "beginn": "2027-01-01T21:00",
-      "kategorie": "konzert",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/pink_floyd_the_dark_side_of_the_moon-64",
-      "bild": null
-    },
-    {
-      "titel": "Der Karlsruher Flughafen - Zeppeline, Heinkel, Zuverlässigkeitsflüge",
-      "ort": "Karlsruhe",
-      "beginn": "2027-01-02T11:00",
-      "kategorie": "sonstiges",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/der_karlsruher_flughafen_zeppeline_heinkel",
-      "bild": null
-    },
-    {
-      "titel": "Der Grüffelo (ab 4 Jahren)",
-      "ort": "marotte Theater, Karlsruhe",
-      "beginn": "2027-01-02T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/der_gruffelo_ab_4_jahren",
-      "bild": null
-    },
-    {
-      "titel": "Nils Karlsson Däumling",
-      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
-      "beginn": "2027-01-02T11:00",
-      "kategorie": "kultur",
-      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/nils_karlsson_daumling",
-      "bild": null
-    },
     {
       "titel": "Dinosaurier - die Geschichte des Überlebens",
       "ort": "Karlsruhe",
@@ -1607,6 +1527,262 @@
       "beginn": "2027-01-15T10:00",
       "kategorie": "kultur",
       "quelle": "https://kalender.karlsruhe.de/db/termine/theater/robin_hood-6",
+      "bild": null
+    },
+    {
+      "titel": "Performance: Rauschenberg Residents",
+      "ort": "Zentrum für Kunst und Medien (ZKM) | Kubus, Karlsruhe",
+      "beginn": "2027-01-15T14:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/performance_rauschenberg_residents",
+      "bild": null
+    },
+    {
+      "titel": "„Mit Kindern Ansehen“ Interkultureller Museumsnachmittag für Eltern und Kinder (3–12 Jahre) mit Eva Wittig",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-15T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/mit_kindern_ansehen_interkultureller-34",
+      "bild": null
+    },
+    {
+      "titel": "Führung „Martin Parr. Parrathon“",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-15T16:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-12",
+      "bild": null
+    },
+    {
+      "titel": "Bilderbuchkino in der Kinemathek: \"Wie der Franz verlorenging\"",
+      "ort": "Kinemathek Karlsruhe",
+      "beginn": "2027-01-15T16:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/bilderbuchkino_in_der_kinemathek_wie-1",
+      "bild": null
+    },
+    {
+      "titel": "Deutschland – unser aller Land",
+      "ort": "vhs Karlsruhe",
+      "beginn": "2027-01-15T17:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/deutschland_unser_aller_land",
+      "bild": null
+    },
+    {
+      "titel": "Sprache verbindet Menschen – Finnisch als Brücke zwischen Kulturen",
+      "ort": "Badische Landesbibliothek, Karlsruhe",
+      "beginn": "2027-01-15T17:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/sprache_verbindet_menschen_finnisch",
+      "bild": null
+    },
+    {
+      "titel": "Lichterzeremonie- Einladung zum Gedenken",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-15T17:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/lichterzeremonie_einladung_zum_gedenken-3",
+      "bild": null
+    },
+    {
+      "titel": "Robin Hood (Staatstheater entspannt)",
+      "ort": "Badisches Staatstheater, INSEL, Karlsruhe",
+      "beginn": "2027-01-15T18:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/robin_hood_staatstheater_entspannt",
+      "bild": null
+    },
+    {
+      "titel": "COMEBACK KID",
+      "ort": "Substage Karlsruhe e.V.",
+      "beginn": "2027-01-15T18:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/comeback_kid",
+      "bild": null
+    },
+    {
+      "titel": "PRIMA Abend Gesang",
+      "ort": "Hochschule für Musik, Velte-Saal, Karlsruhe",
+      "beginn": "2027-01-15T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_gesang",
+      "bild": null
+    },
+    {
+      "titel": "Zimmer 205",
+      "ort": "Hochschule für Musik Karlsruhe, CampusOne, MUT",
+      "beginn": "2027-01-15T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/zimmer205n",
+      "bild": null
+    },
+    {
+      "titel": "Klangwerk (Jamsession) | Café NUN",
+      "ort": "Café NUN, Karlsruhe",
+      "beginn": "2027-01-15T19:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/klangwerk_jamsession_cafe_nun-10",
+      "bild": null
+    },
+    {
+      "titel": "The boys are kissing (Premiere)",
+      "ort": "Badisches Staatstheater, Kleines Haus, Karlsruhe",
+      "beginn": "2027-01-15T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/the_boys_are_kissing_premiere",
+      "bild": null
+    },
+    {
+      "titel": "Les Boréades (Wiederaufnahme)",
+      "ort": "Badisches Staatstheater, Großes Haus, Karlsruhe",
+      "beginn": "2027-01-15T19:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/les_boreades_wiederaufnahme",
+      "bild": null
+    },
+    {
+      "titel": "Disco Queen - Im Fieber der 70er",
+      "ort": "Das Sandkorn Theater & Mehr, Karlsruhe",
+      "beginn": "2027-01-15T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-83",
+      "bild": null
+    },
+    {
+      "titel": "SWR BIGBAND live@school",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2027-01-15T19:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/swr_bigband_liveschool",
+      "bild": null
+    },
+    {
+      "titel": "Prima Facie",
+      "ort": "KIT Campus Süd, Gaede-Hörsaal, Geb. 30.22, Karlsruhe",
+      "beginn": "2027-01-15T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/prima_facie-4",
+      "bild": null
+    },
+    {
+      "titel": "Magnus Mehl Tiny Brass Band",
+      "ort": "Hemingway Lounge in Karlsruhe",
+      "beginn": "2027-01-15T20:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/magnus_mehl_tiny_brass_band",
+      "bild": null
+    },
+    {
+      "titel": "In Jackson Heights (engl. OV)",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-15T20:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/in_jackson_heights_engl_ov",
+      "bild": null
+    },
+    {
+      "titel": "HELENE BOCKHORST",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2027-01-15T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/helene_bockhorst",
+      "bild": null
+    },
+    {
+      "titel": "Thomas Schreckenberger - IRRE SIND MENSCHLICH",
+      "ort": "Kabarett in der Orgelfabrik, die Spiegelfechter, Karlsruhe",
+      "beginn": "2027-01-15T20:15",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/thomas_schreckenberger_irre_sind_menschlich-1",
+      "bild": null
+    },
+    {
+      "titel": "Einstieg Beruf 2027",
+      "ort": "Messe Karlsruhe",
+      "beginn": "2027-01-16",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/messen_und_kongresse/einstieg_beruf2027n",
+      "bild": null
+    },
+    {
+      "titel": "Die Nacht der Musicals",
+      "ort": "Kongresszentrum Karlsruhe",
+      "beginn": "2027-01-16",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/die_nacht_der_musicals",
+      "bild": null
+    },
+    {
+      "titel": "Regionalwettbewerb Jugend musiziert Karlsruhe 2027",
+      "ort": "Hochschule für Musik, Karlsruhe",
+      "beginn": "2027-01-16T10:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/regionalwettbewerb_jugend_musiziert_karlsruhe2027n",
+      "bild": null
+    },
+    {
+      "titel": "Vorbeugung und Reaktion im Zivilschutz und Katastrophenfall",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-16T10:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/vorbeugung_und_reaktion_im_zivilschutz",
+      "bild": null
+    },
+    {
+      "titel": "Wettbewerb „Jugend musiziert“",
+      "ort": "Hochschule für Musik, Karlsruhe",
+      "beginn": "2027-01-16T10:00",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/wettbewerb_jugend_musiziert",
+      "bild": null
+    },
+    {
+      "titel": "Historischer Schwertkampf - Einsteiger Workshop",
+      "ort": "Karlsruhe",
+      "beginn": "2027-01-16T10:15",
+      "kategorie": "sport",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/historischer_schwertkampf_einsteiger_workshop-1",
+      "bild": null
+    },
+    {
+      "titel": "Furzipups, der Knatterdrache (ab 3 Jahren)",
+      "ort": "marotte Theater, Karlsruhe",
+      "beginn": "2027-01-16T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/theater/furzipups_der_knatterdrache_ab_3_jahren-2",
+      "bild": null
+    },
+    {
+      "titel": "Kostümtauschparty für Kinder & Erwachsene",
+      "ort": "Stadtbibliothek Karlsruhe, Zentralbibliothek im Neuen Ständehaus",
+      "beginn": "2027-01-16T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/literatur/kostumtauschparty_fur_kinder_erwachsene",
+      "bild": null
+    },
+    {
+      "titel": "WEIBBLICK MIT WEITBLICK",
+      "ort": "Kulturzentrum Tollhaus, Karlsruhe",
+      "beginn": "2027-01-16T11:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/weibblick_mit_weitblick",
+      "bild": null
+    },
+    {
+      "titel": "Neujahrsempfang Karlsruher Frauenorganisationen",
+      "ort": "Tollhaus Karlsruhe",
+      "beginn": "2027-01-16T11:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/stadtleben/neujahrsempfang_karlsruher_frauenorganisationen",
+      "bild": null
+    },
+    {
+      "titel": "jazz market . Gary Burton Projekt",
+      "ort": "Hemingway Lounge in Karlsruhe",
+      "beginn": "2027-01-16T11:30",
+      "kategorie": "konzert",
+      "quelle": "https://kalender.karlsruhe.de/db/termine/musik/jazz_market_gary_burton_projekt",
       "bild": null
     }
   ]

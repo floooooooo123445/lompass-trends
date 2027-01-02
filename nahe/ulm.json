@@ -1,6 +1,6 @@
 {
   "stadt": "ulm",
-  "stand": "2027-01-01",
+  "stand": "2027-01-02",
   "quellen": [
     {
       "herausgeber": "Stadt Ulm, Digitale Agenda",
@@ -111,6 +111,22 @@
       "beginn": "2027-01-06T11:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53821/",
+      "bild": null
+    },
+    {
+      "titel": "Neujahrskonzert 2027",
+      "ort": "Theater UlmGROSSES HAUS, GROSSES HAUS",
+      "beginn": "2027-01-06T11:00",
+      "kategorie": "konzert",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53857/",
+      "bild": null
+    },
+    {
+      "titel": "Die Einsteins - Museum einer Ulmer Familie",
+      "ort": "Museum „Die Einsteins“, Ulm",
+      "beginn": "2027-01-06T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53881/",
       "bild": null
     },
     {
@@ -279,6 +295,14 @@
       "beginn": "2027-01-08T16:00",
       "kategorie": "sonstiges",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/49634/",
+      "bild": null
+    },
+    {
+      "titel": "Spazieren und Leute treffen - jeden Freitag 17 Uhr",
+      "ort": "Treffpunkt: vor der Stadtbibliothek Ulm",
+      "beginn": "2027-01-08T17:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/45203/",
       "bild": null
     },
     {
@@ -695,6 +719,142 @@
       "beginn": "2027-01-14T20:00",
       "kategorie": "kultur",
       "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50756/",
+      "bild": null
+    },
+    {
+      "titel": "Hans (Nick) Roericht, Erscheinungsbild Heinle, Wischer und Partner",
+      "ort": "HfG-Archiv Ulm",
+      "beginn": "2027-01-15T15:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53601/",
+      "bild": null
+    },
+    {
+      "titel": "Begegnungscafe",
+      "ort": "Friedenskirche Neu-Ulm",
+      "beginn": "2027-01-15T15:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/46615/",
+      "bild": null
+    },
+    {
+      "titel": "karst",
+      "ort": "PUTTE - Projektraum für aktuelle Kunst in Neu-Ulm",
+      "beginn": "2027-01-15T16:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54334/",
+      "bild": null
+    },
+    {
+      "titel": "Osteoporose Selbsthilfe Treff",
+      "ort": "Naturheilverein Ulm/Neu-Ulm e.V.",
+      "beginn": "2027-01-15T16:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/40318/",
+      "bild": null
+    },
+    {
+      "titel": "Pfadfindertreff \"Royal Rangers\"",
+      "ort": "Connect Church Ulm",
+      "beginn": "2027-01-15T17:00",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50844/",
+      "bild": null
+    },
+    {
+      "titel": "Was von uns bleibt",
+      "ort": "HEINERSAnna-Pfänder-Saal, Anna-Pfänder-Saal, Neu-Ulm",
+      "beginn": "2027-01-15T17:30",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54482/",
+      "bild": null
+    },
+    {
+      "titel": "Wine Glass Painting & Wine Workshop Ulm",
+      "ort": "werk.stadt.ulm",
+      "beginn": "2027-01-15T18:30",
+      "kategorie": "sonstiges",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51201/",
+      "bild": null
+    },
+    {
+      "titel": "Lange Saunaabende mit Motto",
+      "ort": "Donaubad Neu-Ulm",
+      "beginn": "2027-01-15T19:00",
+      "kategorie": "festival",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/37710/",
+      "bild": null
+    },
+    {
+      "titel": "Der kleine Bauchkasten",
+      "ort": "Zum fröhlichen Nix - Kleinkunst-Cafe, Blaubeuren",
+      "beginn": "2027-01-15T19:30",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54232/",
+      "bild": null
+    },
+    {
+      "titel": "Ein Geschenk der Götter",
+      "ort": "theaterWerkstatt Ulm e.V.",
+      "beginn": "2027-01-15T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53048/",
+      "bild": null
+    },
+    {
+      "titel": "COSTA RICA",
+      "ort": "Edwin-Scharff-HausKleiner Saal, Kleiner Saal, Neu-Ulm",
+      "beginn": "2027-01-15T20:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53947/",
+      "bild": null
+    },
+    {
+      "titel": "Neon & Paint",
+      "ort": "KreativEvents Studio., Ulm",
+      "beginn": "2027-01-15T20:00",
+      "kategorie": "festival",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54115/",
+      "bild": null
+    },
+    {
+      "titel": "Elternkurs \"Kinder besser verstehen\"- Das Kleinkind (1-5 Jahre)",
+      "ort": "Haus der Begegnung, Ulm",
+      "beginn": "2027-01-16T09:30",
+      "kategorie": "kurs",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54338/",
+      "bild": null
+    },
+    {
+      "titel": "Ulms größte Baustelle verstehen!",
+      "ort": "Aussichtsplattform ulm baut um",
+      "beginn": "2027-01-16T10:00",
+      "kategorie": "kurs",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51639/",
+      "bild": null
+    },
+    {
+      "titel": "Eröffnungswochenende bei freiem Eintritt für alle im Museum Ulm",
+      "ort": "Museum Ulm",
+      "beginn": "2027-01-16T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54382/",
+      "bild": null
+    },
+    {
+      "titel": "Dem Menschsein auf der Spur. Archäologie rund um Ulm",
+      "ort": "Museum Ulm",
+      "beginn": "2027-01-16T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54397/",
+      "bild": null
+    },
+    {
+      "titel": "Ausstellung \"Dem Menschsein auf der Spur. Archäologie rund um Ulm",
+      "ort": "Museum Ulm",
+      "beginn": "2027-01-16T11:00",
+      "kategorie": "kultur",
+      "quelle": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54443/",
       "bild": null
     }
   ]
