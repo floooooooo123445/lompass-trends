@@ -235,6 +235,9 @@ export function waehlePruefungen(orte, unlesbar, heute, anzahl = Math.min(PRUEFU
     .slice(0, anzahl);
 }
 
+/** Die genannten Seiten und danach ihre Startseiten: Von dort führt meist ein Link zu den Zeiten, auch wenn die Unterseite umgezogen oder falsch genannt ist. */
+const mitStartseiten = (adressen) => [...new Set([...adressen, ...adressen.map((adresse) => new URL('/', adresse).href)])];
+
 export function suchauftrag({ gebiet, art }, orte, heute) {
   const bekannte = orte.filter((zeile) => zeile.land === gebiet.land && zeile.art === art).map(({ name, ort }) => `${name} (${ort})`);
   return `Heute ist der ${heute}. Suche bis zu ${ORTE_JE_FRAGE} Ausflugsziele.
@@ -245,7 +248,7 @@ Nutze dafür web_search, höchstens ${SUCHEN_JE_FRAGE} Suchen für alle zusammen
 Regeln:
 - Nur Orte, die es heute gibt, die jeder besuchen kann und für die sich eine Fahrt lohnt, möglichst über die ganze Gegend verteilt. Kein Ort, der gerade länger geschlossen ist oder umgebaut wird.
 - "name" ist der Name, den der Ort selbst trägt, ohne Zusatz. "ort" ist die Stadt oder Gemeinde, in der er liegt.
-- "seiten" sind eine oder zwei Adressen, die in deinen Suchen vorkamen, die verlässlichste zuerst: die Seite des Orts, auf der seine Öffnungszeiten stehen, sonst die seines Betreibers oder der Gemeinde. Du erfindest keine Adresse. Keine Bewertungsportale, Branchenbücher, Lexika und sozialen Netzwerke.
+- "seiten" sind eine oder zwei Adressen, die in deinen Suchen vorkamen, die verlässlichste zuerst: die Seite des Orts, auf der seine Öffnungszeiten stehen, sonst die seines Betreibers oder der Gemeinde. Du erfindest keine Adresse und baust keine Unterseite zusammen; kennst du die Unterseite nicht sicher, nennst du die Startseite, die Zeiten werden dort nachgelesen. Keine Bewertungsportale, Branchenbücher, Lexika und sozialen Netzwerke.
 - Was du nicht belegen kannst, lässt du weg. Lieber drei sichere Orte als acht unsichere.
 - Schon bekannt und nicht noch einmal zu nennen: ${bekannte.length === 0 ? 'keine' : bekannte.join('; ')}
 
@@ -371,7 +374,8 @@ export function leser(hole, schlafe = warte) {
       for (const geladen of link === null ? [seite] : [await liesSeite(link), seite]) {
         const gelesen = seiteFuer(geladen, ort);
         if (gelesen.grund === null) return { ...gelesen, quelle: quelleAus(geladen.adresse) ?? genannt, punkt: punktAus(geladen.html, ort) ?? punkt };
-        grund = gelesen.grund;
+        // Gemeldet wird, woran die genannte Seite scheitert, nicht ihre Startseite.
+        grund ||= gelesen.grund;
         offen ||= gelesen.offen;
       }
     }
@@ -908,8 +912,7 @@ export async function laufe({ probe, heute, schluessel, hole = fetch, schlafe = 
       delete stand.unlesbar[zeile.id];
       bericht.gefallen.push({ grund, zeile });
     };
-    // Zieht die Seite um, führt meist noch die Startseite zu den Zeiten.
-    const seiten = await Promise.all(zeilen.map(async (zeile) => ({ zeile, seite: await seiteMitZeiten([zeile.quelle, new URL('/', zeile.quelle).href], zeile) })));
+    const seiten = await Promise.all(zeilen.map(async (zeile) => ({ zeile, seite: await seiteMitZeiten(mitStartseiten([zeile.quelle]), zeile) })));
     const gelesen = await liesZeiten(seiten.filter(({ seite }) => seite.grund === null).map(({ zeile, seite }) => ({ ...zeile, ...seite })));
     for (const { zeile, seite } of seiten.filter((eintrag) => eintrag.seite.grund !== null)) {
       if (seite.offen && tageZwischen(zeile.geprueftAm, heute) <= HALTBAR_TAGE) {
@@ -933,7 +936,7 @@ export async function laufe({ probe, heute, schluessel, hole = fetch, schlafe = 
 
   /** Ein Vorschlag mit seiner Seite, seinen Zeiten im Wortlaut und seiner Koordinate. */
   const bereite = async (kandidat) => {
-    const seite = await seiteMitZeiten(kandidat.seiten, kandidat);
+    const seite = await seiteMitZeiten(mitStartseiten(kandidat.seiten), kandidat);
     return { ...kandidat, ...seite, ...(seite.grund === null ? await lageFuer({ ...kandidat, quelle: seite.quelle }, seite.punkt, abruf) : {}) };
   };
 
@@ -942,8 +945,9 @@ export async function laufe({ probe, heute, schluessel, hole = fetch, schlafe = 
       console.log(`verworfen: ${name}, ${ort}: ${grund}`);
       bericht.verworfen.push({ name, ort, grund });
     };
-    const kandidaten = kandidatenAus(await frage(suchauftrag(paar, stand.orte, heute), { suchen: SUCHEN_JE_FRAGE }), paar, stand.orte);
-    console.log(`${paar.id}: ${kandidaten.length} Vorschläge.`);
+    const antwort = await frage(suchauftrag(paar, stand.orte, heute), { suchen: SUCHEN_JE_FRAGE });
+    const kandidaten = kandidatenAus(antwort, paar, stand.orte);
+    console.log(`${paar.id}: ${antwort?.orte?.length ?? 0} genannt, ${kandidaten.length} davon brauchbar.`);
     const bereit = await Promise.all(kandidaten.map(bereite));
     for (const kandidat of bereit.filter(({ grund }) => grund !== null)) verwirf(kandidat, kandidat.grund);
     for (const { ort: kandidat, grund, oeffnung } of await liesZeiten(bereit.filter(({ koordinate }) => koordinate !== undefined))) {

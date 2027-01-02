@@ -417,6 +417,18 @@ test('ein erster Lauf: die Vorschläge mit belegten Zeiten und Koordinate werden
     assert.match(protokoll.at(-1), /^Kosten: 1\.43 \$ \(9 Anfragen, 32 Suchen/);
   }));
 
+test('ein Vorschlag mit einer Unterseite, die es nicht gibt, wird über die Startseite gefunden', () =>
+  imOrdner(async ({ ordner, json }) => {
+    const kuenstlich = netz({
+      suche: nurErste([{ name: 'Burg Adler', ort: 'Musterstadt', seiten: ['https://adler.example/besuch/zeiten'] }]),
+      lies: liest,
+      seiten: { 'https://adler.example/': seite('<a href="/oeffnungszeiten.html">Öffnungszeiten</a>'), 'https://adler.example/oeffnungszeiten.html': seite('Öffnungszeiten: täglich 9-18 Uhr') },
+    });
+    const bericht = await starte(ordner, kuenstlich);
+    assert.deepEqual(bericht.verworfen, []);
+    assert.deepEqual(pruefeDatei(json('aktuell.json')).orte.map(({ quelle }) => quelle), ['https://adler.example/oeffnungszeiten.html']);
+  }));
+
 test('die Prüfung: bestätigt, geändert, umgezogen, weg, gerade nicht lesbar', () =>
   imOrdner(async ({ ordner, json }) => {
     mitBestand(ordner, ['gleich', 'neuzeit', 'umzug', 'weg', 'zu', 'uralt', 'netzlos'].map((id) => zeile(id, id === 'uralt' ? { geprueftAm: '2025-11-01' } : {})));
@@ -443,7 +455,7 @@ test('die Prüfung: bestätigt, geändert, umgezogen, weg, gerade nicht lesbar',
     assert.deepEqual(json('gefragt.json').unlesbar, { netzlos: HEUTE, zu: HEUTE });
     assert.equal(bericht.bestaetigt, 2);
     assert.deepEqual(bericht.geaendert, [{ id: 'neuzeit', vorher: ZEITEN, geprueftAm: '2026-09-10' }]);
-    assert.deepEqual(bericht.gefallen.map(({ grund: warum, zeile: { id } }) => [id, warum]).sort(), [['uralt', 'die Seite gibt es nicht'], ['weg', 'die Seite gibt es nicht']]);
+    assert.deepEqual(bericht.gefallen.map(({ grund: warum, zeile: { id } }) => [id, warum]).sort(), [['uralt', 'die Seite ist nicht lesbar'], ['weg', 'die Seite gibt es nicht']]);
   }));
 
 test('jeder Teil wird gleich gesichert, und ein Ausfall kostet nur seinen Teil', () =>
