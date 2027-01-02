@@ -1,6 +1,30 @@
 {
  "unlesbar": {},
  "verworfen": {
+  "Q1067427": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Nur Bürozeiten, keine Besuchszeiten genannt)"
+  },
+  "Q1152064": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Öffnung erst ab 20. März 2027, Zeiten unklar)"
+  },
+  "Q122946299": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Zeiten je Bereich verschieden, kein Ort insgesamt)"
+  },
+  "Q1230917": {
+   "tag": "2027-01-02",
+   "grund": "eine Zeit der Seite fehlt"
+  },
+  "Q1321463": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
+  },
+  "Q1377888": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Keine konkreten Uhrzeiten im Auszug)"
+  },
   "Q1388062": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Winterpause; Saisonende nicht genannt)"
@@ -9,6 +33,42 @@
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Keine öffentlichen Besuchszeiten, nur Vermietung und Trauungen)"
   },
+  "Q1400997": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Mehrere Angebote, Schließung im Januar, Zeiten uneinheitlich)"
+  },
+  "Q1401150": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
+  },
+  "Q1454963": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q1454976": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Zeiten nur für Stadtwerke-Kundenzentrum, nicht fürs Bad)"
+  },
+  "Q1457877": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
+  },
+  "Q1472679": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q1498410": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Öffnungstage nur im Kalender, nicht im Text)"
+  },
+  "Q1509363": {
+   "tag": "2027-01-02",
+   "grund": "die Stelle steht nicht auf der Seite"
+  },
+  "Q15116493": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Nur jeden letzten Sonntag im Monat, nicht als Wochentagsregel darstellbar)"
+  },
   "Q151330": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Nur Besuchszentren, keine Schlossöffnungszeiten genannt)"
@@ -16,6 +76,18 @@
   "Q151545": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Zeiten 2027 wegen Bauarbeiten verändert, nicht angegeben)"
+  },
+  "Q153135": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Nur aktuelle Winterzeiten, Saison nicht datiert)"
+  },
+  "Q153426": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Widersprüchliche Zeiten (17:00 und 17:30))"
+  },
+  "Q1543263": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
   },
   "Q154996": {
    "tag": "2027-01-02",
@@ -29,9 +101,21 @@
    "tag": "2027-01-02",
    "grund": "die Zeiten enden mit dem Jahr"
   },
+  "Q156308": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Keine Parköffnungszeiten, nur Fahrradverleih und Tourismuszentrum)"
+  },
+  "Q156457": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Nur Winterzeiten bis Januar, übrige Saison fehlt)"
+  },
   "Q156675": {
    "tag": "2027-01-02",
    "grund": "die Saison steht nicht da"
+  },
+  "Q156803": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
   },
   "Q157298": {
    "tag": "2027-01-02",
@@ -44,6 +128,18 @@
   "Q158324": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Besichtigungszeiten der Kirche fehlen; nur Gemeindebüro)"
+  },
+  "Q159144": {
+   "tag": "2027-01-02",
+   "grund": "die Saison steht nicht da"
+  },
+  "Q159556": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q1615965": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Nur Winterzeiten des Besucherstollens, Sommer fehlt)"
   },
   "Q162077": {
    "tag": "2027-01-02",
@@ -65,6 +161,30 @@
    "tag": "2027-01-02",
    "grund": "die Zeiten sind von 2026"
   },
+  "Q170152": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Galerie für mehrere Jahre geschlossen)"
+  },
+  "Q2025028": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Saisonzeiten ohne Monatsdaten, Winterzeit/Sommerzeit nicht datiert)"
+  },
+  "Q2132175": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
+  },
+  "Q220029": {
+   "tag": "2027-01-02",
+   "grund": "eine Zeit der Seite fehlt"
+  },
+  "Q220033": {
+   "tag": "2027-01-02",
+   "grund": "ein Datum der Seite fehlt"
+  },
+  "Q220035": {
+   "tag": "2027-01-02",
+   "grund": "die Saison steht nicht da"
+  },
   "Q220036": {
    "tag": "2027-01-02",
    "grund": "ein Datum der Seite fehlt"
@@ -77,15 +197,55 @@
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Bereiche mit verschiedenen Zeiten, Auszug unvollständig)"
   },
+  "Q250212": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q2529989": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
   "Q256160": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt den Ort nicht"
+  },
+  "Q2570257": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Zeiten nur für Winterzeitraum, Saison fehlt)"
+  },
+  "Q260223": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
+  },
+  "Q2603300": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
   },
   "Q264691": {
    "tag": "2027-01-02",
    "grund": "die Saison steht nicht da"
   },
+  "Q265505": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Nur einzelne Kalendertage, kein fester Wochenplan)"
+  },
+  "Q27478902": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q280268": {
+   "tag": "2027-01-02",
+   "grund": "ein Wochentag steht nicht da"
+  },
+  "Q314847": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
   "Q315313": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
+  },
+  "Q317091": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine Öffnungszeiten"
   },
@@ -97,9 +257,29 @@
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Feiertage im Winter nicht datiert bestimmbar)"
   },
+  "Q321783": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt den Ort nicht"
+  },
+  "Q321789": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
+  },
   "Q383296": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine Öffnungszeiten"
+  },
+  "Q42699682": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q436381": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q442538": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Zeiten nur im Kalender, Tage nicht zuordenbar)"
   },
   "Q44562": {
    "tag": "2027-01-02",
@@ -109,6 +289,10 @@
    "tag": "2027-01-02",
    "grund": "die Seite gibt es nicht"
   },
+  "Q471633": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt den Ort nicht"
+  },
   "Q487104": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine Öffnungszeiten"
@@ -116,6 +300,18 @@
   "Q4890": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Zeiten nur für einzelne Kalendertage, widersprüchlich)"
+  },
+  "Q494440": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q502326": {
+   "tag": "2027-01-02",
+   "grund": "ein Datum der Seite fehlt"
+  },
+  "Q510121": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
   },
   "Q511276": {
    "tag": "2027-01-02",
@@ -125,9 +321,37 @@
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Schließzeiten nur für 2027 genannt, Jahresregel unklar)"
   },
+  "Q520675": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Nur Wildparadies-Zeiten, andere Haus des Betreibers)"
+  },
+  "Q522946": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
+  },
+  "Q523126": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q525190": {
+   "tag": "2027-01-02",
+   "grund": "die Saison steht nicht da"
+  },
+  "Q529586": {
+   "tag": "2027-01-02",
+   "grund": "die Saison steht nicht da"
+  },
+  "Q539709": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
+  },
   "Q543764": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Geschlossen bis 4. Januar 2027)"
+  },
+  "Q561442": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
   },
   "Q565945": {
    "tag": "2027-01-02",
@@ -141,6 +365,38 @@
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Regelmäßige Zeiten fehlen, nur einzelner Zeitraum genannt)"
   },
+  "Q57341": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
+  },
+  "Q60643610": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Saisondaten der Wintersaison fehlen, Zeiten unklar)"
+  },
+  "Q637827": {
+   "tag": "2027-01-02",
+   "grund": "ein Wochentag fehlt"
+  },
+  "Q648375": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q663149": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Keine regulären Öffnungszeiten, nur Sonderzeiten und Termine.)"
+  },
+  "Q666937": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q674472": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Zeiten nur für heute, Wochentage fehlen)"
+  },
+  "Q679067": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
   "Q679491": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Nur Bar und Restaurant, keine Turmzeiten für Besucher)"
@@ -153,21 +409,105 @@
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Nur Winterzeiten genannt, Sommersaison fehlt)"
   },
+  "Q693591": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Nur einzelne Termine, keine Öffnungszeiten genannt)"
+  },
+  "Q700959": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
+  },
+  "Q701567": {
+   "tag": "2027-01-02",
+   "grund": "ein Wochentag steht nicht da"
+  },
   "Q702179": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Keine festen Tage und Zeiten, nur ungefähr)"
+  },
+  "Q707407": {
+   "tag": "2027-01-02",
+   "grund": "ein Wochentag steht nicht da"
+  },
+  "Q707660": {
+   "tag": "2027-01-02",
+   "grund": "ein Datum der Seite fehlt"
+  },
+  "Q707673": {
+   "tag": "2027-01-02",
+   "grund": "die Uhrzeiten stehen nicht da"
+  },
+  "Q73137679": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Schwimmbereich-Zeiten fehlen; Thermal/Sauna Teilbereiche, Auszug unvollständig)"
+  },
+  "Q76637093": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
   },
   "Q807725": {
    "tag": "2027-01-02",
    "grund": "die Seite gibt es nicht"
   },
+  "Q815261": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
+  },
   "Q819530": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Zeiten nur für Wintertraum bis Januar 2027)"
   },
+  "Q829299": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Schloss bis 03.01.2027 geschlossen; Winterpause heute)"
+  },
+  "Q830709": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt den Ort nicht"
+  },
+  "Q870156": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q875332": {
+   "tag": "2027-01-02",
+   "grund": "die Uhrzeiten stehen nicht da"
+  },
+  "Q880337": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q884139": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Sommermonatszeiten und Wintersaison nicht genannt)"
+  },
+  "Q885171": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Keine regulären Öffnungszeiten im Auszug)"
+  },
+  "Q8875": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
+  "Q895677": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine klaren Zeiten (Zeiten nur für 2026, nicht für 2027 angegeben)"
+  },
+  "Q968006": {
+   "tag": "2027-01-02",
+   "grund": "die Seite ist nicht lesbar"
+  },
   "Q99437": {
    "tag": "2027-01-02",
    "grund": "die Seite nennt keine klaren Zeiten (Zeiten nur für 2026/27, Widersprüche, Winterpause unklar)"
+  },
+  "Q99477": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt keine Öffnungszeiten"
+  },
+  "Q99531763": {
+   "tag": "2027-01-02",
+   "grund": "die Seite nennt den Ort nicht"
   }
  }
 }

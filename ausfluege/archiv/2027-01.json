@@ -606,6 +606,567 @@
      "grund": "die Saison steht nicht da"
     }
    ]
+  },
+  {
+   "tag": "2027-01-02",
+   "kosten": {
+    "dollar": 0.4059,
+    "anfragen": 16,
+    "eingabe": 119993,
+    "ausgabe": 16593
+   },
+   "bestaetigt": 0,
+   "neu": [
+    "schloss-neuschwanstein-schwangau",
+    "zoologischer-garten-berlin",
+    "miramar-freizeitzentrum-weinheim",
+    "trierer-dom",
+    "neues-museum-berlin",
+    "carolus-thermen-aachen",
+    "naumburger-dom-naumburg-saale",
+    "caracalla-therme-baden-baden",
+    "st-hedwigs-kathedrale-berlin",
+    "1-deutsches-bratwurstmuseum-muehlhausen-thueringen",
+    "heidelberger-schloss",
+    "taunus-therme-bad-homburg-vor-der-hoehe",
+    "katholische-hofkirche-dresden",
+    "ukranenland-torgelow",
+    "kristall-palm-beach-stein",
+    "herzog-anton-ulrich-museum-braunschweig",
+    "salztherme-lueneburg",
+    "museum-ludwig-koeln",
+    "wildpark-lueneburger-heide-hanstedt",
+    "freilichtmuseum-molfsee",
+    "maya-mare-halle-saale",
+    "miniaturenpark-kleiner-harz-im-buergerpark-wr-wernigerode",
+    "senckenberg-naturmuseum-frankfurt-am-main",
+    "molchner-stolln-marienberg",
+    "leuchtturm-warnemuende-rostock",
+    "kunsthalle-bielefeld",
+    "museum-karl-marx-haus-trier",
+    "tierpark-cottbus",
+    "st-michael-muenchen",
+    "europa-rosarium-sangerhausen",
+    "autostadt-wolfsburg",
+    "schloss-drachenburg-koenigswinter",
+    "zoo-am-meer-bremerhaven",
+    "doberaner-muenster-bad-doberan",
+    "technik-museum-sinsheim"
+   ],
+   "geaendert": [],
+   "gefallen": [],
+   "verworfen": [
+    {
+     "name": "LWL-Museum Hellerlecht",
+     "ort": "Detmold",
+     "wikidata": "Q314847",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Einsteinturm",
+     "ort": "Potsdam",
+     "wikidata": "Q321789",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Vogelherdhöhle",
+     "ort": "Niederstotzingen",
+     "wikidata": "Q2529989",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Walchenseekraftwerk",
+     "ort": "Kochel am See",
+     "wikidata": "Q968006",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Pilsumer Leuchtturm",
+     "ort": "Krummhörn",
+     "wikidata": "Q539709",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Englischer Garten",
+     "ort": "München",
+     "wikidata": "Q260223",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Zeche Zollern",
+     "ort": "Dortmund",
+     "wikidata": "Q2603300",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Schiffshebewerk Scharnebeck",
+     "ort": "Lüneburg",
+     "wikidata": "Q99477",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Heinrich-Hertz-Turm",
+     "ort": "Hamburg",
+     "wikidata": "Q648375",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Treptower Park",
+     "ort": "Berlin",
+     "wikidata": "Q666937",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Wallraf-Richartz-Museum & Fondation Corboud",
+     "ort": "Köln",
+     "wikidata": "Q700959",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Wilhelma",
+     "ort": "Stuttgart",
+     "wikidata": "Q679067",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "LVR-Freilichtmuseum Kommern",
+     "ort": "Mechernich",
+     "wikidata": "Q8875",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Neuer Leuchtturm Borkum",
+     "ort": "Borkum",
+     "wikidata": "Q522946",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Schloss Bellevue",
+     "ort": "Berlin",
+     "wikidata": "Q317091",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Feggendorfer Stollen",
+     "ort": "Lauenau",
+     "wikidata": "Q1401150",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Planten un Blomen",
+     "ort": "Hamburg",
+     "wikidata": "Q494440",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Freizeit-Land Geiselwind",
+     "ort": "Geiselwind",
+     "wikidata": "Q1454963",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Sammlung Philippi",
+     "ort": "Tholey",
+     "wikidata": "Q159556",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Cecilienhof",
+     "ort": "Potsdam",
+     "wikidata": "Q321783",
+     "grund": "die Seite nennt den Ort nicht"
+    },
+    {
+     "name": "Friedrich-Wilhelm-Stollen",
+     "ort": "Lichtenberg",
+     "wikidata": "Q1457877",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Internationales Wind- und Wassermühlen-Museum",
+     "ort": "Gifhorn",
+     "wikidata": "Q880337",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Kaiserdom St. Bartholomäus",
+     "ort": "Frankfurt am Main",
+     "wikidata": "Q57341",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Fuchsturm",
+     "ort": "Jena",
+     "wikidata": "Q1472679",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Belantis",
+     "ort": "Zwenkau",
+     "wikidata": "Q815261",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Schloss Moritzburg",
+     "ort": "Moritzburg",
+     "wikidata": "Q156803",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Freiburger Münster",
+     "ort": "Freiburg im Breisgau",
+     "wikidata": "Q250212",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Granusturm",
+     "ort": "Aachen",
+     "wikidata": "Q1543263",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Landschaftspark Duisburg-Nord",
+     "ort": "Duisburg",
+     "wikidata": "Q523126",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Leuchtturm Kaiserschleuse",
+     "ort": "Bremerhaven",
+     "wikidata": "Q1321463",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Rasti-Land",
+     "ort": "Salzhemmendorf",
+     "wikidata": "Q2132175",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Schloss Marienburg",
+     "ort": "Pattensen",
+     "wikidata": "Q561442",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Besucherbergwerk Abraumförderbrücke F60",
+     "ort": "Lichterfeld-Schacksdorf",
+     "wikidata": "Q830709",
+     "grund": "die Seite nennt den Ort nicht"
+    },
+    {
+     "name": "Baumwipfelpfad Saarschleife",
+     "ort": "Mettlach",
+     "wikidata": "Q27478902",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Schloss Friedrichshof",
+     "ort": "Kronberg im Taunus",
+     "wikidata": "Q510121",
+     "grund": "die Seite nennt keine Öffnungszeiten"
+    },
+    {
+     "name": "Bergbaumuseum Grube Friedrichssegen",
+     "ort": "Lahnstein",
+     "wikidata": "Q76637093",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Dom St. Peter",
+     "ort": "Osnabrück",
+     "wikidata": "Q471633",
+     "grund": "die Seite nennt den Ort nicht"
+    },
+    {
+     "name": "Alte Wasserkunst",
+     "ort": "Bautzen",
+     "wikidata": "Q436381",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Rennsteiggarten Oberhof",
+     "ort": "Oberhof",
+     "wikidata": "Q870156",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Freilichtmuseum Viktoriastollen Engelfangen",
+     "ort": "Püttlingen",
+     "wikidata": "Q99531763",
+     "grund": "die Seite nennt den Ort nicht"
+    },
+    {
+     "name": "Kristalltherme Ludwigsfelde",
+     "ort": "Ludwigsfelde",
+     "wikidata": "Q42699682",
+     "grund": "die Seite ist nicht lesbar"
+    },
+    {
+     "name": "Feengrotten",
+     "ort": "Saalfeld/Saale",
+     "wikidata": "Q1400997",
+     "grund": "die Seite nennt keine klaren Zeiten (Mehrere Angebote, Schließung im Januar, Zeiten uneinheitlich)"
+    },
+    {
+     "name": "Fürst-Pückler-Park Bad Muskau",
+     "ort": "Bad Muskau",
+     "wikidata": "Q156308",
+     "grund": "die Seite nennt keine klaren Zeiten (Keine Parköffnungszeiten, nur Fahrradverleih und Tourismuszentrum)"
+    },
+    {
+     "name": "Europa-Park",
+     "ort": "Rust",
+     "wikidata": "Q159144",
+     "grund": "die Saison steht nicht da"
+    },
+    {
+     "name": "Burg Hohenzollern",
+     "ort": "Bisingen",
+     "wikidata": "Q156457",
+     "grund": "die Seite nennt keine klaren Zeiten (Nur Winterzeiten bis Januar, übrige Saison fehlt)"
+    },
+    {
+     "name": "Tierpark Hagenbeck",
+     "ort": "Hamburg",
+     "wikidata": "Q502326",
+     "grund": "ein Datum der Seite fehlt"
+    },
+    {
+     "name": "Erlebnispark Tripsdrill",
+     "ort": "Cleebronn",
+     "wikidata": "Q520675",
+     "grund": "die Seite nennt keine klaren Zeiten (Nur Wildparadies-Zeiten, andere Haus des Betreibers)"
+    },
+    {
+     "name": "Neue Pinakothek",
+     "ort": "München",
+     "wikidata": "Q170152",
+     "grund": "die Seite nennt keine klaren Zeiten (Galerie für mehrere Jahre geschlossen)"
+    },
+    {
+     "name": "Burg Eltz",
+     "ort": "Wierschem",
+     "wikidata": "Q153426",
+     "grund": "die Seite nennt keine klaren Zeiten (Widersprüchliche Zeiten (17:00 und 17:30))"
+    },
+    {
+     "name": "Ozeaneum Stralsund",
+     "ort": "Stralsund",
+     "wikidata": "Q525190",
+     "grund": "die Saison steht nicht da"
+    },
+    {
+     "name": "Charlottenhöhle",
+     "ort": "Giengen an der Brenz",
+     "wikidata": "Q1067427",
+     "grund": "die Seite nennt keine klaren Zeiten (Nur Bürozeiten, keine Besuchszeiten genannt)"
+    },
+    {
+     "name": "Hofgarten",
+     "ort": "München",
+     "wikidata": "Q707673",
+     "grund": "die Uhrzeiten stehen nicht da"
+    },
+    {
+     "name": "Wunderland Kalkar",
+     "ort": "Kalkar",
+     "wikidata": "Q442538",
+     "grund": "die Seite nennt keine klaren Zeiten (Zeiten nur im Kalender, Tage nicht zuordenbar)"
+    },
+    {
+     "name": "Grünes Gewölbe",
+     "ort": "Dresden",
+     "wikidata": "Q707407",
+     "grund": "ein Wochentag steht nicht da"
+    },
+    {
+     "name": "Erlebnis-Zoo Hannover",
+     "ort": "Hannover",
+     "wikidata": "Q220033",
+     "grund": "ein Datum der Seite fehlt"
+    },
+    {
+     "name": "Saarland Therme",
+     "ort": "Kleinblittersdorf",
+     "wikidata": "Q1230917",
+     "grund": "eine Zeit der Seite fehlt"
+    },
+    {
+     "name": "Regensburger Dom",
+     "ort": "Regensburg",
+     "wikidata": "Q280268",
+     "grund": "ein Wochentag steht nicht da"
+    },
+    {
+     "name": "Breitachklamm",
+     "ort": "Oberstdorf",
+     "wikidata": "Q153135",
+     "grund": "die Seite nennt keine klaren Zeiten (Nur aktuelle Winterzeiten, Saison nicht datiert)"
+    },
+    {
+     "name": "Zoo Duisburg",
+     "ort": "Duisburg",
+     "wikidata": "Q220029",
+     "grund": "eine Zeit der Seite fehlt"
+    },
+    {
+     "name": "Botanischer Garten München-Nymphenburg",
+     "ort": "München",
+     "wikidata": "Q707660",
+     "grund": "ein Datum der Seite fehlt"
+    },
+    {
+     "name": "Kölner Zoo",
+     "ort": "Köln",
+     "wikidata": "Q529586",
+     "grund": "die Saison steht nicht da"
+    },
+    {
+     "name": "Bergbaumuseum Kupferberg",
+     "ort": "Kupferberg",
+     "wikidata": "Q15116493",
+     "grund": "die Seite nennt keine klaren Zeiten (Nur jeden letzten Sonntag im Monat, nicht als Wochentagsregel darstellbar)"
+    },
+    {
+     "name": "Museumsdorf Düppel",
+     "ort": "Berlin",
+     "wikidata": "Q885171",
+     "grund": "die Seite nennt keine klaren Zeiten (Keine regulären Öffnungszeiten im Auszug)"
+    },
+    {
+     "name": "Taunus Wunderland",
+     "ort": "Schlangenbad",
+     "wikidata": "Q1498410",
+     "grund": "die Seite nennt keine klaren Zeiten (Öffnungstage nur im Kalender, nicht im Text)"
+    },
+    {
+     "name": "Wewelsburg",
+     "ort": "Büren",
+     "wikidata": "Q637827",
+     "grund": "ein Wochentag fehlt"
+    },
+    {
+     "name": "Hessisches Braunkohle Bergbaumuseum",
+     "ort": "Borken",
+     "wikidata": "Q1615965",
+     "grund": "die Seite nennt keine klaren Zeiten (Nur Winterzeiten des Besucherstollens, Sommer fehlt)"
+    },
+    {
+     "name": "Erfurter Dom",
+     "ort": "Erfurt",
+     "wikidata": "Q701567",
+     "grund": "ein Wochentag steht nicht da"
+    },
+    {
+     "name": "Palmengarten Frankfurt",
+     "ort": "Frankfurt am Main",
+     "wikidata": "Q663149",
+     "grund": "die Seite nennt keine klaren Zeiten (Keine regulären Öffnungszeiten, nur Sonderzeiten und Termine.)"
+    },
+    {
+     "name": "Schloss Glücksburg",
+     "ort": "Glücksburg",
+     "wikidata": "Q829299",
+     "grund": "die Seite nennt keine klaren Zeiten (Schloss bis 03.01.2027 geschlossen; Winterpause heute)"
+    },
+    {
+     "name": "Zoo Heidelberg",
+     "ort": "Heidelberg",
+     "wikidata": "Q220035",
+     "grund": "die Saison steht nicht da"
+    },
+    {
+     "name": "Deutsches Dampflokomotiv-Museum",
+     "ort": "Neuenmarkt",
+     "wikidata": "Q884139",
+     "grund": "die Seite nennt keine klaren Zeiten (Sommermonatszeiten und Wintersaison nicht genannt)"
+    },
+    {
+     "name": "Arriba",
+     "ort": "Norderstedt",
+     "wikidata": "Q73137679",
+     "grund": "die Seite nennt keine klaren Zeiten (Schwimmbereich-Zeiten fehlen; Thermal/Sauna Teilbereiche, Auszug unvollständig)"
+    },
+    {
+     "name": "Hauptkirche St. Michaelis",
+     "ort": "Hamburg",
+     "wikidata": "Q674472",
+     "grund": "die Seite nennt keine klaren Zeiten (Zeiten nur für heute, Wochentage fehlen)"
+    },
+    {
+     "name": "DB Museum Koblenz",
+     "ort": "Koblenz",
+     "wikidata": "Q1152064",
+     "grund": "die Seite nennt keine klaren Zeiten (Öffnung erst ab 20. März 2027, Zeiten unklar)"
+    },
+    {
+     "name": "Nautimo",
+     "ort": "Wilhelmshaven",
+     "wikidata": "Q122946299",
+     "grund": "die Seite nennt keine klaren Zeiten (Zeiten je Bereich verschieden, kein Ort insgesamt)"
+    },
+    {
+     "name": "Wild- und Freizeitpark Klotten",
+     "ort": "Klotten",
+     "wikidata": "Q2570257",
+     "grund": "die Seite nennt keine klaren Zeiten (Zeiten nur für Winterzeitraum, Saison fehlt)"
+    },
+    {
+     "name": "Kunsthalle Bremen",
+     "ort": "Bremen",
+     "wikidata": "Q693591",
+     "grund": "die Seite nennt keine klaren Zeiten (Nur einzelne Termine, keine Öffnungszeiten genannt)"
+    },
+    {
+     "name": "Opel-Zoo",
+     "ort": "Kronberg im Taunus",
+     "wikidata": "Q2025028",
+     "grund": "die Seite nennt keine klaren Zeiten (Saisonzeiten ohne Monatsdaten, Winterzeit/Sommerzeit nicht datiert)"
+    },
+    {
+     "name": "Europäischer Kulturpark Bliesbruck-Reinheim",
+     "ort": "Gersheim",
+     "wikidata": "Q1377888",
+     "grund": "die Seite nennt keine klaren Zeiten (Keine konkreten Uhrzeiten im Auszug)"
+    },
+    {
+     "name": "Freizeitbad Greifswald",
+     "ort": "Greifswald",
+     "wikidata": "Q1454976",
+     "grund": "die Seite nennt keine klaren Zeiten (Zeiten nur für Stadtwerke-Kundenzentrum, nicht fürs Bad)"
+    },
+    {
+     "name": "Alpincenter Bottrop",
+     "ort": "Bottrop",
+     "wikidata": "Q265505",
+     "grund": "die Seite nennt keine klaren Zeiten (Nur einzelne Kalendertage, kein fester Wochenplan)"
+    },
+    {
+     "name": "Technikmuseum Hugo Junkers",
+     "ort": "Dessau-Roßlau",
+     "wikidata": "Q1509363",
+     "grund": "die Stelle steht nicht auf der Seite"
+    },
+    {
+     "name": "Jahrtausendturm",
+     "ort": "Magdeburg",
+     "wikidata": "Q895677",
+     "grund": "die Seite nennt keine klaren Zeiten (Zeiten nur für 2026, nicht für 2027 angegeben)"
+    },
+    {
+     "name": "Botanischer Garten Heidelberg",
+     "ort": "Heidelberg",
+     "wikidata": "Q875332",
+     "grund": "die Uhrzeiten stehen nicht da"
+    },
+    {
+     "name": "Playmobil FunPark",
+     "ort": "Zirndorf",
+     "wikidata": "Q60643610",
+     "grund": "die Seite nennt keine klaren Zeiten (Saisondaten der Wintersaison fehlen, Zeiten unklar)"
+    }
+   ]
   }
  ]
 }
