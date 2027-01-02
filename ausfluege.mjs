@@ -696,7 +696,8 @@ export function grundGegenZeiten({ regeln, geschlossen }, belege, seitentext, he
   const giltAm = (tag) => [...zeitraeume, ...geschlossen].some((zeitraum) => imZeitraum(zeitraum, tag));
   if (zeitraeume.length === regeln.length && giltAm('12-30') !== giltAm('01-02')) return 'die Zeiten enden mit dem Jahr';
   if (geschlossen.some(({ von, bis }) => !(von === bis ? steht(von, 'von') || steht(von, 'bis') : steht(von, 'von') && steht(bis, 'bis')))) return 'ein Schließtag steht nicht da';
-  const raender = [...zeitraeume, ...geschlossen].flatMap(({ von, bis }) => [von, bis]);
+  // „2. November bis 31. März geschlossen" sagt dasselbe wie eine Saison vom 1. April bis 1. November: Auch der Tag daneben ist erklärt.
+  const raender = [...zeitraeume, ...geschlossen].flatMap(({ von, bis }) => [von, nachbar(von, -1), bis, nachbar(bis, 1)]);
   const erklaert = ({ monat, tag }) => raender.some((rand) => Number(rand.slice(0, 2)) === monat && (tag === null || Number(rand.slice(3)) === tag)) || (tag !== null && geschlossen.some((pause) => imZeitraum(pause, `${zwei(monat)}-${zwei(tag)}`)));
   return daten.every(erklaert) ? null : 'ein Datum der Seite fehlt';
 }

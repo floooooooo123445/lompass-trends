@@ -622,3 +622,13 @@ test('liest die KI keine Zeiten ab, steht ihr Grund im Protokoll', () => {
     'die Seite nennt keine klaren Zeiten',
   ]);
 });
+
+test('eine Winterpause darf neben der Saison stehen, ein anderes Datum nicht', () => {
+  const regeln = [{ von: '04-01', bis: '11-01', tage: ['di', 'mi', 'do', 'fr', 'sa', 'so'], zeiten: [{ von: '10:00', bis: '17:00' }] }];
+  const grund = (pause) => {
+    const text = `${pause} geschlossen 1. April bis 1. November Di - So 10:00 - 17:00 Uhr`;
+    return grundGegenZeiten({ regeln, geschlossen: [] }, [text], text, HEUTE);
+  };
+  assert.equal(grund('2. November bis 31. März'), null);
+  assert.equal(grund('15. November bis 31. März'), 'ein Datum der Seite fehlt');
+});
