@@ -671,6 +671,23 @@ function datenIn(text) {
   });
 }
 
+/** So weit hinter einer Stelle mit „täglich" zählt ein Wochentag noch als Ausnahme davon. */
+const AUSNAHME_NAH = 150;
+
+/**
+ * „täglich 10:00 bis 17:45 Uhr, sonntags und an Feiertagen 13:30 bis 16:30 Uhr" (Kölner Dom): Lässt die KI den zweiten
+ * Halbsatz weg, tragen ihre Stellen „täglich", und der Sonntag wäre falsch. Zeiten einer Führung sind keine Ausnahme.
+ */
+function verschweigtAusnahme(stellen, seite, gesagt) {
+  return stellen.some((stelle) => {
+    if (!tageIn(stelle).alle) return false;
+    const ende = seite.indexOf(stelle.toLowerCase()) + stelle.length;
+    const danach = seite.slice(ende, ende + AUSNAHME_NAH).split(/führung|gottesdienst/)[0];
+    const tag = danach.search(/(?:sonn|mon|diens|donners|frei|sams)tag|mittwoch|wochenende|\b(?:mo|di|mi|do|fr|sa|so)\b/);
+    return tag >= 0 && [...spannenIn(danach.slice(tag)).sicher].some((paar) => !gesagt.has(paar));
+  });
+}
+
 /**
  * **Ob die Stellen, die die KI im Wortlaut nennt, die Zeiten tragen.** Jede Stelle steht so auf der Seite; jede Spanne,
  * jeder Wochentag und jede Grenze einer Saison steht in den Stellen; und die Stellen nennen nichts, was in den Zeiten
@@ -691,6 +708,7 @@ export function grundGegenZeiten({ regeln, geschlossen }, belege, seitentext, he
   const gesagt = new Set(regeln.flatMap(({ zeiten }) => zeiten.map(({ von, bis }) => alsPaar(inMinuten(...von.split(':')), inMinuten(...bis.split(':'))))));
   if (immer ? !IMMER_OFFEN.test(text) : [...gesagt].some((paar) => !moeglich.has(paar))) return 'die Uhrzeiten stehen nicht da';
   if ([...sicher].some((paar) => !gesagt.has(paar))) return 'eine Zeit der Seite fehlt';
+  if (verschweigtAusnahme(stellen, seite, gesagt)) return 'neben „täglich" steht eine andere Zeit';
 
   const { genannt, alle, zu } = tageIn(text);
   const offen = new Set(regeln.flatMap(({ tage }) => tage));
@@ -736,7 +754,7 @@ Regeln:
 - "regeln": je Regel die Wochentage ("mo", "di", "mi", "do", "fr", "sa", "so") und ihre Zeiten als HH:MM, höchstens drei Spannen. Gelten im Jahr verschiedene Zeiten, steht je Saison eine eigene Regel mit "von" und "bis" als MM-TT (erster und letzter Tag); sonst lässt du "von" und "bis" weg. Nenne alle Saisons. Für jeden Tag gilt höchstens eine Regel. Ein Tag ohne Regel heißt geschlossen; Ruhetage und Winterpause lässt du also einfach weg.
 - Ist der Ort immer offen, ist die Zeit 00:00 bis 24:00.
 - "geschlossen": nur Schließtage, die jedes Jahr am selben Datum wiederkehren, als MM-TT. Ein Tag allein steht in beiden Feldern. Sonst ist die Liste leer.
-- Andere Zeiten an Feiertagen, in Ferien und an einzelnen Terminen lässt du weg, auch aus den Belegen.
+- Andere Zeiten an Feiertagen, in Ferien und an einzelnen Terminen lässt du weg, auch aus den Belegen. Steht neben „täglich" eine eigene Zeit für einen Wochentag, etwa „sonntags und an Feiertagen 13 bis 16 Uhr", gilt sie an diesem Wochentag und gehört in die Belege.
 - "belege": die Stellen des Auszugs, aus denen du die Zeiten, Wochentage, Ruhetage, Saisons und Schließtage hast, Zeichen für Zeichen abgeschrieben, so kurz wie möglich, aber vollständig.
 - Jeder Ort von oben steht genau einmal in der Antwort. Lassen sich seine Zeiten nicht ablesen, steht bei ihm statt "oeffnung" und "belege" nur "grund" mit höchstens acht Worten. Das gilt, wenn Zeiten fehlen, wenn sie sich für diesen Ort widersprechen, wenn sie nur für heute, für einzelne Kalendertage oder für ein vergangenes Jahr dastehen, wenn die Saison nicht auf Monat oder Tag genannt ist (etwa „ab Ostern"), wenn ein Ende fehlt („bis zur Dämmerung") oder wenn der Ort länger geschlossen ist. Kein Grund ist, dass daneben ein letzter Einlass, Feiertage, ein kürzerer Heiligabend, die Zeiten anderer Angebote oder die von heute stehen.
 

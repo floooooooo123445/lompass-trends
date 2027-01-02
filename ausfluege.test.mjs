@@ -649,3 +649,17 @@ test('der Lauf holt nicht alle Seiten zugleich und behält die Reihenfolge', asy
   assert.deepEqual(ergebnis, liste.map((zahl) => zahl * 2));
   assert.equal(meiste, NEBENEINANDER);
 });
+
+test('neben „täglich" zählt die eigene Zeit eines Wochentags, die Zeit einer Führung nicht', () => {
+  const regel = (tage, von, bis) => ({ tage, zeiten: [{ von, bis }] });
+  const alleTage = ['mo', 'di', 'mi', 'do', 'fr', 'sa', 'so'];
+  const dom = 'Besichtigung: täglich in der Regel von 10:00 Uhr bis 17:45 Uhr (letzter Einlass: 17:30 Uhr) sonntags und an kirchlichen Feiertagen in der Regel von 13:30 Uhr bis 16:30 Uhr (letzter Einlass: 16:15 Uhr)';
+  const taeglich = 'täglich in der Regel von 10:00 Uhr bis 17:45 Uhr';
+  const sonntags = 'sonntags und an kirchlichen Feiertagen in der Regel von 13:30 Uhr bis 16:30 Uhr';
+  const nur = pruefeOeffnung({ regeln: [regel(alleTage, '10:00', '17:45')], geschlossen: [] });
+  const beide = pruefeOeffnung({ regeln: [regel(alleTage.slice(0, 6), '10:00', '17:45'), regel(['so'], '13:30', '16:30')], geschlossen: [] });
+  assert.equal(grundGegenZeiten(nur, [taeglich], dom, HEUTE), 'neben „täglich" steht eine andere Zeit');
+  assert.equal(grundGegenZeiten(beide, [taeglich, sonntags], dom, HEUTE), null);
+  const stadt = 'Öffnungszeiten täglich 10 - 17 Uhr öffentliche Führungen: SA, SO und feiertags 11 - 13 Uhr';
+  assert.equal(grundGegenZeiten(pruefeOeffnung({ regeln: [regel(alleTage, '10:00', '17:00')], geschlossen: [] }), ['täglich 10 - 17 Uhr'], stadt, HEUTE), null);
+});
