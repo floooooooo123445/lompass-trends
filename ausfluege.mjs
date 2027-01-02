@@ -318,6 +318,27 @@ const STUECK = 300;
 
 const warte = (ms) => new Promise((fertig) => setTimeout(fertig, ms));
 
+/**
+ * So viele Orte holt der Lauf nebeneinander. Am 02.01.2027 waren es alle 120 zugleich, und 52 Seiten galten als nicht
+ * lesbar. Zehn zugleich abgerufen, antworteten am selben Abend 44 davon in unter vier Sekunden.
+ */
+export const NEBENEINANDER = 10;
+
+/** `Promise.all` mit höchstens {@link NEBENEINANDER} zugleich, in der Reihenfolge der Liste. */
+export async function jedesMit(liste, tu) {
+  const ergebnis = [];
+  let naechstes = 0;
+  const arbeite = async () => {
+    while (naechstes < liste.length) {
+      const stelle = naechstes;
+      naechstes += 1;
+      ergebnis[stelle] = await tu(liste[stelle]);
+    }
+  };
+  await Promise.all(Array.from({ length: NEBENEINANDER }, arbeite));
+  return ergebnis;
+}
+
 /** Ältere Seiten sind in Latin-1 geschrieben; ohne das wäre „Öffnungszeiten" dort nicht zu finden. */
 function entziffert(bytes, art) {
   const genannt = /charset=["']?([\w-]+)/i.exec(art)?.[1] ?? /<meta[^>]+charset=["']?([\w-]+)/i.exec(Buffer.from(bytes.slice(0, 2048)).toString('latin1'))?.[1] ?? 'utf-8';
@@ -1001,7 +1022,7 @@ export async function laufe({ probe, heute, schluessel, hole = fetch, schlafe = 
   /** Die Vorschläge mit ihren Seiten, ohne KI; verworfen ist gleich, was keine Zeiten trägt. */
   const bereiteVor = async () => {
     const vorschlaege = await vorschlaegeAus(frageWikidata, stand, heute, probe ? PROBE_VORSCHLAEGE_JE_ART : undefined);
-    const mitSeite = await Promise.all(vorschlaege.map(async (ort) => ({ ...ort, ...(await seiteMitZeiten(mitStartseiten(ort.seiten), ort)) })));
+    const mitSeite = await jedesMit(vorschlaege, async (ort) => ({ ...ort, ...(await seiteMitZeiten(mitStartseiten(ort.seiten), ort)) }));
     return mitSeite.filter((ort) => {
       const grund = ort.grund ?? (ort.punkt !== null && kmZwischen(ort.koordinate, ort.punkt) > PUNKTE_KM ? 'zwei Koordinaten widersprechen sich' : null);
       if (grund !== null) verwirf(ort, grund);

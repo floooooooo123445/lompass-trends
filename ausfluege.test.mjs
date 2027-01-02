@@ -19,10 +19,12 @@ import {
   fragesteller,
   grundGegenZeiten,
   istOffen,
+  jedesMit,
   kasse,
   LAUF_MS,
   laufe,
   mitGemeinde,
+  NEBENEINANDER,
   nenntOrt,
   ORTE_MAX,
   orteAus,
@@ -631,4 +633,19 @@ test('eine Winterpause darf neben der Saison stehen, ein anderes Datum nicht', (
   };
   assert.equal(grund('2. November bis 31. März'), null);
   assert.equal(grund('15. November bis 31. März'), 'ein Datum der Seite fehlt');
+});
+
+test('der Lauf holt nicht alle Seiten zugleich und behält die Reihenfolge', async () => {
+  const liste = Array.from({ length: 3 * NEBENEINANDER + 1 }, (_, stelle) => stelle);
+  let offen = 0;
+  let meiste = 0;
+  const ergebnis = await jedesMit(liste, async (zahl) => {
+    offen += 1;
+    meiste = Math.max(meiste, offen);
+    await new Promise((fertig) => setTimeout(fertig, (zahl * 7) % 5));
+    offen -= 1;
+    return zahl * 2;
+  });
+  assert.deepEqual(ergebnis, liste.map((zahl) => zahl * 2));
+  assert.equal(meiste, NEBENEINANDER);
 });
